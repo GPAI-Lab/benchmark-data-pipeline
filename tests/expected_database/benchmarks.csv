@@ -53,7 +53,7 @@ e2a2cd9f-5017-552b-9a42-c18fa0451622,Furniture Assembly,Multimodal Understanding
 3ecbd533-f135-5b46-bf5c-d21ded89b961,GeoBench,Multimodal Understanding,0.0,,private,2025-03-01
 9933af01-a7db-544e-9e82-a1a7f7c1b291,HLE Diamond,Domain Specific Questions,0.048,,public,2026-09-22
 534366c9-d667-5dcb-9778-e42e12abc813,HellaSwag,Trivia & Commonsense QA,0.25,,public,2019-05-19
-bd4da3d5-8651-5b55-915f-3dafdc7078b9,InterCode-CTF,Cyber,0.0,,public,2023-10-30
+bd4da3d5-8651-5b55-915f-3dafdc7078b9,InterCode-CTF,Cyber,0.0,1.0,public,2023-10-30
 c6cec6f2-a484-5b21-9596-7fde61cebfda,LAB-Bench Cloning,Biology,0.2,,public,2024-07-14
 21b0d275-4fae-5a11-8245-350a5d2153b6,LAB-Bench LitQA2,Biology,0.2,,public,2024-07-14
 ecb27e9b-d4d1-5564-b301-e32b44b2ac4a,LAB-Bench Protocol,Biology,0.2,,public,2024-07-14
@@ -73,15 +73,15 @@ f43192c5-0d5d-5ccc-9fb5-9ed1a564be37,MMLU-Pro,Domain Specific Questions,0.1,,pub
 32fc225b-d9c1-530a-98c8-8177c5ea21d6,MultiChallenge,Advanced Language and Writing,0.0,,public,2025-01-29
 2e9865a8-a558-5da3-a6ef-86eec1783e17,MultiNRC,Advanced Language and Writing,0.0,,public,2025-07-23
 07cea571-1802-51ec-ab0b-9b7cf0fbd149,Mystery Game Puzzles,General Reasoning,0.0922,,private,2026-07-30
-bb413e20-4afc-5bb3-b3aa-cd3d1d4f5a42,NL2Bash,Cyber,0.0,,public,2018-02-25
+bb413e20-4afc-5bb3-b3aa-cd3d1d4f5a42,NL2Bash,Cyber,0.0,1.0,public,2018-02-25
 8c0e32d8-7d04-527e-97b0-41c4e5260b0e,OEIS Open Lite,Mathematics,0,,open_problems,2026-08-12
 b9ebbe3a-3aea-5306-a334-d3cf42d1db31,OSWorld,Agentic Computer Use,0.0,,public,2024-04-11
 060ceebd-37df-5852-832b-00bf08be0810,OSWorld 2.0,Agentic Computer Use,0.0,,public,2026-06-26
-cc417b11-5486-5d0f-8a3c-21db2f51b772,OTIS Mock AIME 2024-2025,Mathematics,0.001,,public,2024-12-19
+cc417b11-5486-5d0f-8a3c-21db2f51b772,OTIS Mock AIME 2024-2025,Mathematics,0.001,1.0,public,2024-12-19
 362fe089-970b-5a6d-b539-ab9245f63878,OpenBookQA,Trivia & Commonsense QA,0.25,,public,2018-09-08
 52dbd75e-8f17-5888-a0de-00593c63a0a0,PIQA,Trivia & Commonsense QA,0.5,,public,2019-11-26
 09d827ed-6ae3-5b60-8641-66a733170178,PostTrainBench v1.1,Autonomous SWE,0.075,,public,2026-03-11
-612673c9-c8bb-5f0a-b8f9-07f27a325173,ProofBench,Mathematics,0.0,,semi_private,2026-01-30
+612673c9-c8bb-5f0a-b8f9-07f27a325173,ProofBench,Mathematics,0.0,1.0,semi_private,2026-01-30
 8fc2ca29-9cf9-5b32-8ab5-0b871ab0bd5e,Remote Labor Index,Core AGI Progress,0.0,,semi_private,2025-10-29
 20b11c15-b9b8-553c-8115-d7b33508d624,SEAL Tool Use (Enterprise),Agentic Computer Use,0.0,,public,2024-09-19
 3fc71c52-e332-547b-9bc0-2d0f6573f39f,SWE Atlas,Autonomous SWE,0,,public,2026-03-04

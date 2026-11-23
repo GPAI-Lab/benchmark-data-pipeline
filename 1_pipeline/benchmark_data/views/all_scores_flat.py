@@ -2,7 +2,8 @@
 models the views carry (those with an empty `view_exclusion`).
 
 Multiaxis_ECI's `benchmarks_merged.csv` schema, plus `source_url`, the feed, and the benchmark's
-floor (`lower_bound`) and known ceiling (`ceiling`, empty when none is established). `source` is
+floor (`lower_bound`) and known ceiling (`ceiling`, empty when none is established), and the
+model's `reasoning_level` (the run's effort, empty when its name gives none). `source` is
 the fine label the feed publishes for the row (a leaderboard, a technical report), the feed's
 name when it publishes none.
 """

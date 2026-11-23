@@ -1,6 +1,7 @@
 """`3_views/dated_scores_flat.csv`: the scores of dated models, benchmark-forecasting's schema.
 
-Same columns as `all_scores_flat.csv` (floor as `lower_bound`, known `ceiling`); rows whose model
+Same columns as `all_scores_flat.csv` (floor as `lower_bound`, known `ceiling`, the run's
+`reasoning_level`); rows whose model
 has no `publication_date` are left out and reported.
 """
 

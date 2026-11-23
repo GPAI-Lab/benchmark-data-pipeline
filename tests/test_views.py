@@ -10,6 +10,7 @@ from benchmark_data.views import build_views
 MODELS = pandas.DataFrame({
     "model_id": ["m1", "m2"],
     "model_version": ["gpt-x_high", "ghost-1"],
+    "reasoning_level": ["high", ""],
     "organization": ["OpenAI", ""],
     "publication_date": ["2025-01-01", ""],
 })
@@ -40,6 +41,14 @@ def test_all_scores_keeps_every_score_and_dated_scores_only_dated_ones():
     assert dated["model_version"].tolist() == ["gpt-x_high"], "undated model left out"
     assert dated["lower_bound"].tolist() == [0.25] and dated["source"].tolist() == ["Paper"]
     assert human["benchmark"].tolist() == ["Bench"]
+
+
+def test_views_carry_the_effort_of_the_run():
+    """`reasoning_level` comes from the model's identity; a bare name has none."""
+    views = build_views(MODELS, BENCHMARKS, SCORES, HUMAN)
+    flat = views["all_scores_flat.csv"].set_index("model_version")
+    assert flat["reasoning_level"].to_dict() == {"ghost-1": "", "gpt-x_high": "high"}
+    assert views["dated_scores_flat.csv"]["reasoning_level"].tolist() == ["high"]
 
 
 def test_models_with_a_view_exclusion_stay_out_of_every_view():

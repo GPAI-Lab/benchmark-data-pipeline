@@ -42,9 +42,12 @@ MANIFEST_FILE = "build_manifest.json"  # written next to the tables, not part of
 VIEWS_DIR = ROOT / "3_views"
 EXPECTED_VIEWS_DIR = ROOT / "tests" / "expected_views"
 VIEW_FILES = ("all_scores_flat.csv", "dated_scores_flat.csv", "human_baselines.csv")
-# Both score views carry the benchmark's floor (`lower_bound`) and known ceiling (`ceiling`).
+# Both score views carry the benchmark's floor (`lower_bound`) and known ceiling (`ceiling`), and
+# the model's `reasoning_level` (the effort of the run, empty when the name gives none), so that a
+# consumer can set aside the runs at effort `none` or `low` without parsing model names.
 ALL_SCORES_COLS = ["model_version", "score", "release_date", "organization", "benchmark", "stderr",
-                   "source", "source_url", "feed", "category", "lower_bound", "ceiling"]
+                   "source", "source_url", "feed", "category", "lower_bound", "ceiling",
+                   "reasoning_level"]
 DATED_SCORES_COLS = ALL_SCORES_COLS
 VIEW_HUMAN_COLS = ["benchmark", "group", "score", "note", "source"]
 # feed -> coarse label, used when a row has no `source_label` of its own (a defensive fallback:
