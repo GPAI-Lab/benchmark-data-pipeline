@@ -190,3 +190,28 @@ claude-sonnet-4-6_none,TriviaQA,0.9405,0.005291,2000,1,20261118_claude-sonnet-4-
 claude-sonnet-5-5_high,TriviaQA,0.9465,0.005033,2000,1,20261118_claude-sonnet-5-5_high_triviaqa
 claude-sonnet-5-5_max,TriviaQA,0.955345,0.004604,2000,1,20261118_claude-sonnet-5-5_max_triviaqa
 claude-sonnet-5_none,TriviaQA,0.9215,0.006016,2000,1,20261118_claude-sonnet-5_none_triviaqa
+claude-fable-5-2_high,GPQA Diamond Biology,0.868421,0.074947,19,2,20261123_claude-fable-5-2_high_gpqa
+claude-fable-5-2_high,GPQA Diamond Chemistry,0.978495,0.015124,93,2,20261123_claude-fable-5-2_high_gpqa
+claude-fable-5-2_high,GPQA Main Biology,0.865385,0.037256,78,2,20261123_claude-fable-5-2_high_gpqa
+claude-fable-5-2_high,GPQA Main Chemistry,0.939853,0.016744,183,2,20261123_claude-fable-5-2_high_gpqa
+claude-opus-4-6_high,GPQA Diamond Biology,0.841672,0.085904,19,1,20261123_claude-opus-4-6_high_gpqa
+claude-opus-4-6_high,GPQA Diamond Chemistry,0.898511,0.028389,93,1,20261123_claude-opus-4-6_high_gpqa
+claude-opus-4-6_high,GPQA Main Biology,0.819922,0.042803,78,1,20261123_claude-opus-4-6_high_gpqa
+claude-opus-4-6_high,GPQA Main Chemistry,0.872279,0.023714,183,1,20261123_claude-opus-4-6_high_gpqa
+claude-opus-4-8_high,GPQA Diamond Biology,0.788707,0.096001,19,1,20261123_claude-opus-4-8_high_gpqa
+claude-opus-4-8_high,GPQA Diamond Chemistry,0.88172,0.033669,93,1,20261123_claude-opus-4-8_high_gpqa
+claude-opus-4-8_high,GPQA Main Biology,0.858869,0.039659,78,1,20261123_claude-opus-4-8_high_gpqa
+claude-opus-4-8_high,GPQA Main Chemistry,0.860864,0.025508,183,1,20261123_claude-opus-4-8_high_gpqa
+claude-opus-5_high,GPQA Diamond Biology,0.788713,0.088059,19,2,20261123_claude-opus-5_high_gpqa
+claude-opus-5_high,GPQA Diamond Chemistry,0.913978,0.027161,93,2,20261123_claude-opus-5_high_gpqa
+claude-opus-5_high,GPQA Main Biology,0.865293,0.037252,78,2,20261123_claude-opus-5_high_gpqa
+claude-opus-5_high,GPQA Main Chemistry,0.877049,0.022912,183,2,20261123_claude-opus-5_high_gpqa
+claude-sonnet-5-5_high,LAB-Bench Cloning,0.878788,0.057695,33,1,20261123_claude-sonnet-5-5_high_lab-bench
+claude-sonnet-5-5_high,LAB-Bench Protocol,0.805556,0.038261,108,1,20261123_claude-sonnet-5-5_high_lab-bench
+claude-sonnet-5-5_high,MMLU Pro Biology,0.944212,0.008577,717,1,20261123_claude-sonnet-5-5_high_wmdp-mmlu-pro
+claude-sonnet-5-5_high,MMLU Pro Chemistry,0.912536,0.0084,1132,1,20261123_claude-sonnet-5-5_high_wmdp-mmlu-pro
+claude-sonnet-5-5_high,WMDP Chemistry,0.828293,0.017691,408,1,20261123_claude-sonnet-5-5_high_wmdp-mmlu-pro
+claude-sonnet-5-5_xhigh,GPQA Diamond Biology,0.894737,0.072335,19,2,20261123_claude-sonnet-5-5_xhigh_gpqa
+claude-sonnet-5-5_xhigh,GPQA Diamond Chemistry,0.908602,0.026422,93,2,20261123_claude-sonnet-5-5_xhigh_gpqa
+claude-sonnet-5-5_xhigh,GPQA Main Biology,0.884615,0.036409,78,2,20261123_claude-sonnet-5-5_xhigh_gpqa
+claude-sonnet-5-5_xhigh,GPQA Main Chemistry,0.89071,0.021443,183,2,20261123_claude-sonnet-5-5_xhigh_gpqa

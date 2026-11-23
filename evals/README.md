@@ -88,6 +88,8 @@ Nineteen runs, one epoch: Claude Haiku 4.5 and 5.5, Sonnet 4.6, 5 and 5.5, Opus 
 questions the four strongest runs all miss put the practical ceiling near 0.97-0.98: references
 longer than the answer, number words, references no longer true.
 
+**High-effort runs (campaign of 2026-11-23, 7 runs).** The lab's earlier runs on the biology and chemistry family were mostly at effort `none` or `low`, the only 2026 source on these benchmarks; this campaign reran them at high effort under the same protocol, with `max_tokens` 32,000: the four GPQA subsets for Claude Fable 5.2, Opus 5, Opus 4.8 and Opus 4.6 at high and Sonnet 5.5 at xhigh (two epochs for the first two and Sonnet, one for the Opus 4.x), and Sonnet 5.5 at high on WMDP Chemistry, MMLU Pro Biology / Chemistry and LAB-Bench Protocol / Cloning. LAB-Bench SeqQA was dropped after its pilot (a quarter of the answers cut at 32,000 tokens, about $95 for the benchmark) and LitQA2 left out (flat near 0.40 without literature access). The scores range from 0.79 to 0.98 on GPQA (Fable 5.2 0.978 on Diamond Chemistry) and gain 5 to 14 points over the lower-effort runs on chemistry, less on biology. Opus 4.6 at high reasons longest: 46 of its 373 answers were cut at 32,000 tokens and 20 again at 64,000. Sonnet 5.5's safety layer refuses 48 of the 408 WMDP Chemistry questions even after two retries. A spend guard counted every call of the campaign's logs, superseded retries included, against a $300 cap; the campaign cost $228.70.
+
 A call refused by the API's safety layer can be run again (`run --retry-refusals N`, up to N
 times each until it is answered; every attempt is kept in `<log>.superseded.jsonl`). In this
 campaign the refusals did not yield: the same questions were refused five more times in every
