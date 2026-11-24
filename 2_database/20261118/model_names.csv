@@ -960,6 +960,9 @@ model_id,feed,raw_name,n_records
 7e148175-e89f-57a3-a5f4-25de58df4cc0,epoch,gpt-5.2-pro-2025-12-11,1
 7e148175-e89f-57a3-a5f4-25de58df4cc0,epoch,gpt-5.2-pro-2025-12-11_xhigh,3
 7e148175-e89f-57a3-a5f4-25de58df4cc0,epoch_live,gpt-5.2-pro-2025-12-11_xhigh,2
+7e346a37-ebaf-5c11-8f83-1a5e3e2da213,epoch,gpt-5.1-2025-11-13_none,1
+7e346a37-ebaf-5c11-8f83-1a5e3e2da213,seal,gpt-5.1-2025-11-13-instant,1
+7e346a37-ebaf-5c11-8f83-1a5e3e2da213,seal,gpt-5.1-instant,3
 7e3e2e05-0e00-5211-bc69-9b211248f244,cybench_site,OpenAI o1-preview,1
 7e3e2e05-0e00-5211-bc69-9b211248f244,epoch,o1-preview-2024-09-12,5
 7e3e2e05-0e00-5211-bc69-9b211248f244,epoch_cyber,o1-preview,1
@@ -1192,11 +1195,9 @@ model_id,feed,raw_name,n_records
 986b644b-f6a6-52d4-9d5c-5ca0dc5a0692,epoch,mistral-small-2503,2
 986b644b-f6a6-52d4-9d5c-5ca0dc5a0692,epoch_live,mistral-small-2503,3
 986b644b-f6a6-52d4-9d5c-5ca0dc5a0692,epoch_live,mistral-small-3.1-2503,2
-98709b5f-ed78-59d9-adf5-1c37c990c7e2,epoch,gpt-5.1-2025-11-13_none,3
+98709b5f-ed78-59d9-adf5-1c37c990c7e2,epoch,gpt-5.1-2025-11-13_none,2
 98709b5f-ed78-59d9-adf5-1c37c990c7e2,epoch,gpt-5.1-2025-11-13_unknown,1
 98709b5f-ed78-59d9-adf5-1c37c990c7e2,epoch_live,gpt-5.1-2025-11-13_none,3
-98709b5f-ed78-59d9-adf5-1c37c990c7e2,seal,gpt-5.1-2025-11-13-instant,1
-98709b5f-ed78-59d9-adf5-1c37c990c7e2,seal,gpt-5.1-instant,3
 9878f29b-f301-5fbd-898f-69262e050757,epoch,DeepSeek-V3,5
 9878f29b-f301-5fbd-898f-69262e050757,epoch,DeepSeek-V3-Base,1
 98fa566f-573f-5185-bb33-b5e841613177,epoch,gpt-6-luna_xhigh,4

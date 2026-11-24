@@ -212,6 +212,7 @@ gpt-5-nano,OpenAI,US
 gpt-5-pro,OpenAI,US
 gpt-5.1,OpenAI,US
 gpt-5.1-codex,OpenAI,US
+gpt-5.1-instant,OpenAI,US
 gpt-5.1-codex-max,OpenAI,US
 gpt-5.1-codex-mini,OpenAI,US
 gpt-5.2,OpenAI,US

@@ -1824,8 +1824,8 @@ gpt-4.5-preview-2025-02-27,0.0318,2025-02-27,OpenAI,EnigmaEval,0.0102,https://la
 gpt-4o-2024-11-20,0.008,2024-11-20,OpenAI,EnigmaEval,0.0044,https://labs.scale.com/leaderboard/enigma_eval,,epoch,General Reasoning,0.0,,
 gpt-5-2025-08-07,0.1047,2025-08-07,OpenAI,EnigmaEval,0.0174,https://labs.scale.com/leaderboard/enigma_eval,,epoch,General Reasoning,0.0,,
 gpt-5-mini-2025-08-07,0.081926,2025-08-07,OpenAI,EnigmaEval,0.0156,https://labs.scale.com/leaderboard/enigma_eval,,epoch,General Reasoning,0.0,,
-gpt-5.1-2025-11-13_none,0.0194,2025-11-12,OpenAI,EnigmaEval,0.0079,https://labs.scale.com/leaderboard/enigma_eval,,epoch,General Reasoning,0.0,,none
 gpt-5.1-2025-11-13_thinking,0.1123,2025-11-12,OpenAI,EnigmaEval,0.018,https://labs.scale.com/leaderboard/enigma_eval,,epoch,General Reasoning,0.0,,
+gpt-5.1-instant,0.0194,2025-11-12,OpenAI,EnigmaEval,0.0079,https://labs.scale.com/leaderboard/enigma_eval,,epoch,General Reasoning,0.0,,
 gpt-5.2-2025-12-11,0.1039,2025-12-11,OpenAI,EnigmaEval,0.0174,https://labs.scale.com/leaderboard/enigma_eval,,epoch,General Reasoning,0.0,,
 gpt-5.4-2026-03-05_xhigh,0.1596,2026-03-05,OpenAI,EnigmaEval,0.0209,https://labs.scale.com/leaderboard/enigma_eval,,epoch,General Reasoning,0.0,,xhigh
 gpt-5.6-sol_high,0.3712,2026-07-09,OpenAI,EnigmaEval,0.0279999999999999,https://labs.scale.com/leaderboard/enigma_eval,,epoch,General Reasoning,0.0,,high
@@ -4216,8 +4216,8 @@ gemma-4-E4B-it_thinking,0.43229999999999996,2026-04-02,Google DeepMind,MultiChal
 gpt-4.1-2025-04-14,0.3943,2025-04-14,OpenAI,MultiChallenge,,Scale SEAL (multichallenge),https://labs.scale.com/leaderboard/multichallenge,seal,Advanced Language and Writing,0.0,,
 gpt-5-2025-08-07_thinking,0.6319,2025-08-07,OpenAI,MultiChallenge,,Scale SEAL (multichallenge),https://labs.scale.com/leaderboard/multichallenge,seal,Advanced Language and Writing,0.0,,
 gpt-5-mini-2025-08-07_thinking,0.5899,2025-08-07,OpenAI,MultiChallenge,,Scale SEAL (multichallenge),https://labs.scale.com/leaderboard/multichallenge,seal,Advanced Language and Writing,0.0,,
-gpt-5.1-2025-11-13_none,0.5123,2025-11-12,OpenAI,MultiChallenge,,Scale SEAL (multichallenge),https://labs.scale.com/leaderboard/multichallenge,seal,Advanced Language and Writing,0.0,,none
 gpt-5.1-2025-11-13_thinking,0.6341,2025-11-12,OpenAI,MultiChallenge,,Scale SEAL (multichallenge),https://labs.scale.com/leaderboard/multichallenge,seal,Advanced Language and Writing,0.0,,
+gpt-5.1-instant,0.5123,2025-11-12,OpenAI,MultiChallenge,,Scale SEAL (multichallenge),https://labs.scale.com/leaderboard/multichallenge,seal,Advanced Language and Writing,0.0,,
 gpt-6.1-sol,0.8195,2026-09-29,OpenAI,MultiChallenge,,Scale SEAL (multichallenge),https://labs.scale.com/leaderboard/multichallenge,seal,Advanced Language and Writing,0.0,,
 gpt-6.1-terra,0.742,2026-10-26,OpenAI,MultiChallenge,,Scale SEAL (multichallenge),https://labs.scale.com/leaderboard/multichallenge,seal,Advanced Language and Writing,0.0,,
 gpt-oss-120b_medium,0.4534,2025-08-05,OpenAI,MultiChallenge,,Scale SEAL (multichallenge),https://labs.scale.com/leaderboard/multichallenge,seal,Advanced Language and Writing,0.0,,medium
@@ -4261,8 +4261,8 @@ gpt-4.1-2025-04-14,0.21230000000000002,2025-04-14,OpenAI,MultiNRC,,Scale SEAL (m
 gpt-4o-2024-08-06,0.1242,2024-08-06,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,
 gpt-5-2025-08-07,0.5213,2025-08-07,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,
 gpt-5-mini-2025-08-07,0.2389,2025-08-07,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,
-gpt-5.1-2025-11-13_none,0.18289999999999998,2025-11-12,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,none
 gpt-5.1-2025-11-13_thinking,0.49,2025-11-12,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,
+gpt-5.1-instant,0.18289999999999998,2025-11-12,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,
 gpt-5.2-2025-12-11,0.4218,2025-12-11,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,
 gpt-5.4-2026-03-05_xhigh,0.5829,2026-03-05,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,xhigh
 gpt-oss-120b_medium,0.1517,2025-08-05,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,medium
@@ -5519,8 +5519,8 @@ gemini-3.1-flash-lite,0.515049,2026-03-03,Google DeepMind,TutorBench,,Scale SEAL
 gemini-3.1-pro-preview_high,0.529926,2026-02-19,Google DeepMind,TutorBench,,Scale SEAL (tutorbench),https://labs.scale.com/leaderboard/tutorbench,seal,Advanced Language and Writing,0.0,,high
 gpt-4o-2024-08-06,0.36119999999999997,2024-08-06,OpenAI,TutorBench,,Scale SEAL (tutorbench),https://labs.scale.com/leaderboard/tutorbench,seal,Advanced Language and Writing,0.0,,
 gpt-5-2025-08-07,0.5533,2025-08-07,OpenAI,TutorBench,,Scale SEAL (tutorbench),https://labs.scale.com/leaderboard/tutorbench,seal,Advanced Language and Writing,0.0,,
-gpt-5.1-2025-11-13_none,0.49079999999999996,2025-11-12,OpenAI,TutorBench,,Scale SEAL (tutorbench),https://labs.scale.com/leaderboard/tutorbench,seal,Advanced Language and Writing,0.0,,none
 gpt-5.1-2025-11-13_thinking,0.540871,2025-11-12,OpenAI,TutorBench,,Scale SEAL (tutorbench),https://labs.scale.com/leaderboard/tutorbench,seal,Advanced Language and Writing,0.0,,
+gpt-5.1-instant,0.49079999999999996,2025-11-12,OpenAI,TutorBench,,Scale SEAL (tutorbench),https://labs.scale.com/leaderboard/tutorbench,seal,Advanced Language and Writing,0.0,,
 gpt-5.2-2025-12-11,0.5349470000000001,2025-12-11,OpenAI,TutorBench,,Scale SEAL (tutorbench),https://labs.scale.com/leaderboard/tutorbench,seal,Advanced Language and Writing,0.0,,
 kimi-k2.5_thinking,0.545605,2026-01-27,Moonshot,TutorBench,,Scale SEAL (tutorbench),https://labs.scale.com/leaderboard/tutorbench,seal,Advanced Language and Writing,0.0,,
 muse-spark,0.6855,2026-04-08,Meta AI,TutorBench,,Scale SEAL (tutorbench),https://labs.scale.com/leaderboard/tutorbench,seal,Advanced Language and Writing,0.0,,
@@ -5611,8 +5611,8 @@ gpt-4o-2024-08-06,0.3494,2024-08-06,OpenAI,Visual Task Assessment (VISTA),,Scale
 gpt-4o-2024-11-20,0.3799,2024-11-20,OpenAI,Visual Task Assessment (VISTA),,Scale SEAL (visual_language_understanding),https://labs.scale.com/leaderboard/visual_language_understanding,seal,Multimodal Understanding,0.0,,
 gpt-5-2025-08-07,0.49689999999999995,2025-08-07,OpenAI,Visual Task Assessment (VISTA),,Scale SEAL (visual_language_understanding),https://labs.scale.com/leaderboard/visual_language_understanding,seal,Multimodal Understanding,0.0,,
 gpt-5-mini-2025-08-07,0.5039,2025-08-07,OpenAI,Visual Task Assessment (VISTA),,Scale SEAL (visual_language_understanding),https://labs.scale.com/leaderboard/visual_language_understanding,seal,Multimodal Understanding,0.0,,
-gpt-5.1-2025-11-13_none,0.34869999999999995,2025-11-12,OpenAI,Visual Task Assessment (VISTA),,Scale SEAL (visual_language_understanding),https://labs.scale.com/leaderboard/visual_language_understanding,seal,Multimodal Understanding,0.0,,none
 gpt-5.1-2025-11-13_thinking,0.4382,2025-11-12,OpenAI,Visual Task Assessment (VISTA),,Scale SEAL (visual_language_understanding),https://labs.scale.com/leaderboard/visual_language_understanding,seal,Multimodal Understanding,0.0,,
+gpt-5.1-instant,0.34869999999999995,2025-11-12,OpenAI,Visual Task Assessment (VISTA),,Scale SEAL (visual_language_understanding),https://labs.scale.com/leaderboard/visual_language_understanding,seal,Multimodal Understanding,0.0,,
 gpt-5.2-2025-12-11,0.46619999999999995,2025-12-11,OpenAI,Visual Task Assessment (VISTA),,Scale SEAL (visual_language_understanding),https://labs.scale.com/leaderboard/visual_language_understanding,seal,Multimodal Understanding,0.0,,
 gpt-5.4-2026-03-05_xhigh,0.5089,2026-03-05,OpenAI,Visual Task Assessment (VISTA),,Scale SEAL (visual_language_understanding),https://labs.scale.com/leaderboard/visual_language_understanding,seal,Multimodal Understanding,0.0,,xhigh
 kimi-k2.5_thinking,0.41859999999999997,2026-01-27,Moonshot,Visual Task Assessment (VISTA),,Scale SEAL (visual_language_understanding),https://labs.scale.com/leaderboard/visual_language_understanding,seal,Multimodal Understanding,0.0,,

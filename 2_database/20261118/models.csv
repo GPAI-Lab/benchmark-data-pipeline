@@ -625,6 +625,7 @@ f9ff8b2a-1259-5d7c-9b73-3b95e51e007f,gpt-5.1-codex,,,,,gpt-5.1-codex,OpenAI,US,2
 c3b40471-1007-557f-9c53-252fc8f2ca2f,gpt-5.1-codex-max,high,,,,gpt-5.1-codex-max_high,OpenAI,US,2025-11-19,,
 c3d4b93f-2fab-51f2-b32e-600e2484857f,gpt-5.1-codex-max,xhigh,,,,gpt-5.1-codex-max_xhigh,OpenAI,US,2025-11-19,,
 0e3d9ad1-e24a-5113-a4ac-57ce6dc8a779,gpt-5.1-codex-mini,,,,,gpt-5.1-codex-mini,OpenAI,US,2025-11-12,,
+7e346a37-ebaf-5c11-8f83-1a5e3e2da213,gpt-5.1-instant,,,,,gpt-5.1-instant,OpenAI,US,2025-11-12,,
 68d306f4-b122-5f89-9d4a-63530ced57ca,gpt-5.2,,,2025-12-11,,gpt-5.2-2025-12-11,OpenAI,US,2025-12-11,,
 9d1a843b-0188-5431-8f7e-0187f70ab91b,gpt-5.2,high,,2025-12-11,,gpt-5.2-2025-12-11_high,OpenAI,US,2025-12-11,,
 714d0db5-0da1-5474-a61a-75d12b959ea6,gpt-5.2,low,,2025-12-11,,gpt-5.2-2025-12-11_low,OpenAI,US,2025-12-11,,

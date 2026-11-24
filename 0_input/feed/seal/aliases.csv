@@ -181,9 +181,9 @@ gpt-5-pro,gpt-5-pro,,,2025-10-06,,,Scale SEAL alias (round 2: new boards)
 gpt-5-pro-2025-10-06,gpt-5-pro,,,2025-10-06,,,"Scale SEAL alias (effort-less -> _unknown/_none, user-approved)"
 gpt-5-thinking,gpt-5,,,2025-08-07,thinking,,LiveBench short form; sole GPT-5 base
 gpt-5.1 (high),gpt-5.1,high,,2025-11-13,,,"Scale SEAL alias (auto, verified checkpoint)"
-gpt-5.1-2025-11-13-instant,gpt-5.1,none,,2025-11-13,,,"Scale SEAL alias (effort-less -> _unknown/_none, user-approved)"
+gpt-5.1-2025-11-13-instant,gpt-5.1-instant,,,,,,"Scale SEAL alias: GPT-5.1 Instant (gpt-5.1-chat-latest), a model of its own beside GPT-5.1 Thinking (the API's gpt-5.1, whose reasoning_effort none is not Instant; OpenAI's GPT-5.1 system card addendum names gpt-5.1-instant and gpt-5.1-thinking), kept apart as gpt-5.5-instant is (user, 2026-11-24)"
 gpt-5.1-2025-11-13-thinking,gpt-5.1,,,2025-11-13,thinking,,LiveBench thinking → _unknown effort
-gpt-5.1-instant,gpt-5.1,none,,2025-11-13,,,"Scale SEAL alias (effort-less -> _unknown/_none, user-approved)"
+gpt-5.1-instant,gpt-5.1-instant,,,,,,"Scale SEAL alias: GPT-5.1 Instant (gpt-5.1-chat-latest), a model of its own beside GPT-5.1 Thinking (the API's gpt-5.1, whose reasoning_effort none is not Instant; OpenAI's GPT-5.1 system card addendum names gpt-5.1-instant and gpt-5.1-thinking), kept apart as gpt-5.5-instant is (user, 2026-11-24)"
 gpt-5.1-thinking,gpt-5.1,,,2025-11-13,thinking,,LiveBench short form; sole GPT-5.1
 gpt-5.2,gpt-5.2,,,2025-12-11,,,"Scale SEAL alias (effort-less -> _unknown/_none, user-approved)"
 GPT-5.2 (Codex) xhigh,gpt-5.2,xhigh,,2025-12-11,,Codex,"Scale SEAL agentic board: model (harness) effort; effort-less -> no effort stated. '(Codex)' is the native Codex CLI scaffold, not the gpt-5.x-codex model (Scale: 'GPT-5.5 in Codex', 'its native Codex'; harness label alongside Claude Code / Gemini CLI / mini-SWE-agent). Validated 2026-09-04 | snapshot 2025-12-11 = the sole GPT-5.2 snapshot (2026-09-07)"
