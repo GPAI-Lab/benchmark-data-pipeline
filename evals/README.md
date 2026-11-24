@@ -91,6 +91,8 @@ longer than the answer, number words, references no longer true.
 
 **LAB-Bench SeqQA at medium effort (2026-11-23).** SeqQA asks for sequence work (open reading frames, restriction sites, primers) that, without tools, the model must do in its reasoning, so its score depends strongly on the effort: on the first 20 questions Claude Sonnet 5.5 gives up at medium and guesses (0.30) but gets 13 right at high, while Sonnet 4.6, Opus 4.8, Sonnet 5 and Haiku 5.5 at medium all work the sequences out, at $0.18 to $0.48 per question for the first three. Claude Haiku 5.5 at medium was run in full (0.879, the best SeqQA score so far, against 0.835 at low and 0.713 without thinking). Rows of this benchmark at different efforts are not comparable; the `reasoning_level` column of the views tells them apart.
 
+**SeqQA, more intermediate points (2026-11-24).** Claude Sonnet 5 at medium scores 0.882 (0.714 without thinking). The late-2025 models, which do not support adaptive thinking, ran with a 16,000-token thinking budget (regime `16K`, as RAND ran Claude 3.7 Sonnet): Claude Opus 4.5 scores 0.855 and Claude Haiku 4.5 0.605, no better than without thinking (0.600). In the views a budget run shows at a level (`config.BUDGET_LEVELS`: low from 1,000 tokens, medium from 4,000, high from 16,000, xhigh from 32,000), or at its model's default effort when the model also takes one (Opus 4.5: high). A run where the model gives up and guesses, as Sonnet 5.5 does at medium, is not packaged.
+
 A call refused by the API's safety layer can be run again (`run --retry-refusals N`, up to N
 times each until it is answered; every attempt is kept in `<log>.superseded.jsonl`). In this
 campaign the refusals did not yield: the same questions were refused five more times in every

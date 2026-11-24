@@ -51,6 +51,45 @@ def test_views_carry_the_effort_of_the_run():
     assert views["dated_scores_flat.csv"]["reasoning_level"].tolist() == ["high"]
 
 
+def test_a_thinking_budget_shows_as_the_level_it_stands_for():
+    """`_16K` and the like: thresholds at 1, 4, 16 and 32 thousand tokens; an effort level wins."""
+    budgets = ["", "500", "1000", "8000", "15000", "16000", "32000", "128000", "16000"]
+    levels = ["", "", "", "", "", "", "", "", "max"]
+    n = len(budgets)
+    models = pandas.DataFrame({
+        "model_id": [f"m{i}" for i in range(n)], "model_version": [f"m{i}" for i in range(n)],
+        "reasoning_level": levels, "reasoning_tokens": budgets, "organization": [""] * n,
+        "publication_date": ["2025-01-01"] * n,
+    })
+    scores = pandas.DataFrame({
+        "model_id": list(models["model_id"]), "benchmark_id": ["b1"] * n, "score": [0.5] * n,
+        "stderr": [""] * n, "harness": [""] * n, "feed": ["epoch"] * n, "source_label": ["P"] * n,
+        "source_url": [""] * n,
+    })
+    flat = build_views(models, BENCHMARKS, scores, HUMAN)["all_scores_flat.csv"]
+    assert flat.set_index("model_version")["reasoning_level"].to_dict() == {
+        "m0": "", "m1": "", "m2": "low", "m3": "medium", "m4": "medium", "m5": "high",
+        "m6": "xhigh", "m7": "xhigh", "m8": "max"}
+
+
+def test_a_budget_run_of_a_model_with_an_effort_parameter_shows_its_default_effort():
+    """Opus 4.5 at 64K ran at the API's default effort (high), not at the 64K threshold (xhigh)."""
+    models = pandas.DataFrame({
+        "model_id": ["a", "b", "c"], "model_version": ["opus45_64K", "opus45_8K", "sonnet4_64K"],
+        "base_model": ["claude-opus-4-5", "claude-opus-4-5", "claude-sonnet-4"],
+        "reasoning_level": ["", "", ""], "reasoning_tokens": ["64000", "8000", "64000"],
+        "organization": [""] * 3, "publication_date": ["2025-01-01"] * 3,
+    })
+    scores = pandas.DataFrame({
+        "model_id": ["a", "b", "c"], "benchmark_id": ["b1"] * 3, "score": [0.5] * 3,
+        "stderr": [""] * 3, "harness": [""] * 3, "feed": ["epoch"] * 3, "source_label": ["P"] * 3,
+        "source_url": [""] * 3,
+    })
+    flat = build_views(models, BENCHMARKS, scores, HUMAN)["all_scores_flat.csv"]
+    assert flat.set_index("model_version")["reasoning_level"].to_dict() == {
+        "opus45_64K": "high", "opus45_8K": "high", "sonnet4_64K": "xhigh"}
+
+
 def test_models_with_a_view_exclusion_stay_out_of_every_view():
     models = MODELS.assign(view_exclusion=["parallel_compute", ""])
     views = build_views(models, BENCHMARKS, SCORES, HUMAN)

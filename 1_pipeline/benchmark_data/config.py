@@ -45,6 +45,19 @@ VIEW_FILES = ("all_scores_flat.csv", "dated_scores_flat.csv", "human_baselines.c
 # Both score views carry the benchmark's floor (`lower_bound`) and known ceiling (`ceiling`), and
 # the model's `reasoning_level` (the effort of the run, empty when the name gives none), so that a
 # consumer can set aside the runs at effort `none` or `low` without parsing model names.
+# A run with a thinking budget instead of an effort (`_16K`, kept apart in the model's identity as
+# `reasoning_tokens`) shows in the views at the level of the largest threshold its budget reaches
+# (user, 2026-11-24): cuts between the budgets of the Gemini API's OpenAI compatibility table (low
+# and minimal 1,024, medium 8,192, high 24,576), extended to xhigh. No provider publishes such a
+# table for Claude; a budget under 1,000 tokens keeps an empty level.
+BUDGET_LEVELS = ((32000, "xhigh"), (16000, "high"), (4000, "medium"), (1000, "low"))
+# Models that take an effort parameter beside a thinking budget: a budget run of these ran at an
+# effort, the API's default (high) when the source states none, and shows at that effort, not at
+# its budget's threshold (user, 2026-11-24; Anthropic's Opus 4.5 announcement: "64K thinking
+# budget [...] default effort (high)"). A run at another stated effort is filed under that effort
+# (score_variant_fixes.csv, as ARC Prize's Opus 4.6 runs at four efforts under a 120K budget).
+BUDGET_EFFORT_DEFAULT = {"claude-opus-4-5": "high", "claude-opus-4-6": "high",
+                         "claude-sonnet-4-6": "high"}
 ALL_SCORES_COLS = ["model_version", "score", "release_date", "organization", "benchmark", "stderr",
                    "source", "source_url", "feed", "category", "lower_bound", "ceiling",
                    "reasoning_level"]
