@@ -143,7 +143,7 @@ model_id,feed,raw_name,n_records
 1388d389-3167-59f5-aa48-7d3b32868f2c,epoch,claude-fable-5-2_xhigh,6
 13ea1847-2d93-567a-935a-e4e808f135e6,epoch,gemini-4-carbon_low,2
 143a5aec-9f98-55c5-b07f-a36915e8d63e,epoch,claude-sonnet-5_medium,5
-143a5aec-9f98-55c5-b07f-a36915e8d63e,gpai_runs,claude-sonnet-5_medium,4
+143a5aec-9f98-55c5-b07f-a36915e8d63e,gpai_runs,claude-sonnet-5_medium,5
 1447b6d6-8bb6-52df-8618-5c417da09424,epoch,mistral-medium-2604,1
 15214b67-6ac6-523f-9dfc-1ec10ed7d16a,epoch,gemini-2.5-flash,9
 15214b67-6ac6-523f-9dfc-1ec10ed7d16a,kaggle,gemini-2.5-flash,1
@@ -578,6 +578,7 @@ model_id,feed,raw_name,n_records
 515946bc-a14f-50af-b015-26a251ba217d,epoch_live,grok-2-1212,3
 515946bc-a14f-50af-b015-26a251ba217d,kaggle,grok-2-1212,3
 51741aba-80cc-5b59-aecf-1d4ce989ca10,epoch,claude-haiku-4-5-20251001_16K,3
+51741aba-80cc-5b59-aecf-1d4ce989ca10,gpai_runs,claude-haiku-4-5-20251001_16K,1
 51c31692-a527-5743-9a3a-b467a7376832,epoch,grok-4.20-0309-reasoning,1
 51c31692-a527-5743-9a3a-b467a7376832,epoch_live,grok-4.20-0309-reasoning,5
 51ecf54c-193e-5223-ac0b-917993054698,epoch,claude-opus-4-6_120K,2
@@ -744,6 +745,7 @@ model_id,feed,raw_name,n_records
 64be3d5b-560f-5e10-8c99-4e38826f14eb,epoch_live,gemini-3.1-pro-preview_medium,1
 65249d2d-fadd-58c8-b559-1ffa3367ebf2,epoch,claude-opus-4-5-20251101_16K,4
 65249d2d-fadd-58c8-b559-1ffa3367ebf2,epoch_live,claude-opus-4-5-20251101_16K,2
+65249d2d-fadd-58c8-b559-1ffa3367ebf2,gpai_runs,claude-opus-4-5-20251101_16K,1
 6525d03f-1974-5cc0-a63b-28545e91d9e9,epoch,claude-haiku-4-5-20251001_32K,2
 6525d03f-1974-5cc0-a63b-28545e91d9e9,epoch_live,claude-haiku-4-5-20251001_32K,4
 65358498-733e-5bde-b04c-37aab5a87744,epoch,grok-4-1,1

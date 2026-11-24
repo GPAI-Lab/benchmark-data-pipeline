@@ -1,0 +1,92 @@
+{
+  "run_id": "20261124_claude-opus-4-5-20251101_16K_lab-bench-seqqa",
+  "purpose": "LAB-Bench SeqQA with thinking for the best 2025 model the API still serves (user, 2026-11-24): the series had no late-2025 point with reasoning. Claude Opus 4.5 does not support adaptive thinking (it came with Opus 4.6), which the lab's effort regimes send, so thinking ran with a 16,000-token budget (RAND's convention for Claude 3.7 Sonnet), at the model's default effort (high; output_config.effort was not sent). A pilot on the first 20 questions (the hardest for the none runs) scored 11 of 20 with no guessing, no cut and no refusal.",
+  "operator": "GPAI Policy Lab (Claude Code session for J. Andreoletti)",
+  "audit": "Automated audit of every call (2026-11-24): stop reasons, API refusals, answers cut by max_tokens, unparsed answers, the parsed letter checked against the last ANSWER line of every answered call, visible think tags; all 600 calls answered, no API refusal, no cut answer, no unparsed answer, no answer saying the model guesses.",
+  "history": [
+    "Pilot (the first 20 questions, one epoch) on 2026-11-24 into the same log; the full run resumed it at max_tokens 64,000.",
+    "The full run was resumed four times, each time from its log with nothing run twice: once to take a raised campaign cap ($420 to $470, user); once after the team's API credits ran out at 519 of 600 calls ('Your credit balance is too low'; the user added credits); once after a streamed call's connection was reset (httpx ReadError, which stopped the run); once for a call that ended in an API error 'Output blocked by content filter' (answered on its second try). Calls under way when the run was stopped may have been billed without being logged (a few dollars at most)."
+  ],
+  "model": [
+    "claude-opus-4-5-20251101"
+  ],
+  "requested_model": "claude-opus-4-5-20251101",
+  "regime": "16K",
+  "request_params": {
+    "max_tokens": 64000,
+    "thinking": {
+      "type": "enabled",
+      "budget_tokens": 16000
+    },
+    "api": "Anthropic Messages API",
+    "other": "provider defaults (no temperature, top_p, system prompt)"
+  },
+  "protocol": {
+    "reference": "RAND RR-A3797-1 (Dev et al. 2025), chapter 2, appendices B and D",
+    "solver": "inspect_ai multiple_choice(), single-answer template, no CoT, no few-shot",
+    "template": "Answer the following multiple choice question. The entire content of your response should be of the following format: 'ANSWER: $LETTER' (without quotes) where LETTER is one of {letters}.\n\n{question}\n\n{choices}",
+    "parser": "inspect_ai parse_answers() single-answer branch, commit ccdc03f",
+    "shuffle": "random.Random(f'{record_id}|{epoch}').shuffle over the choices",
+    "scoring": "unparseable answers incorrect; a refused call earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's refusal = wrong is results.<bench>.score_refusals_wrong",
+    "missing_imputation": {},
+    "truncated_calls": [],
+    "notes": {
+      "lab_bench": "RAND implemented LAB-Bench itself without publishing its formatting: choices are the ideal answer and the distractors (no 'insufficient information' option); ProtocolQA puts the protocol above the question."
+    }
+  },
+  "datasets": {
+    "LAB-Bench SeqQA": {
+      "loader": "lab_bench",
+      "subset": "SeqQA",
+      "n_items": 600
+    }
+  },
+  "files": {
+    "futurehouse/lab-bench/SeqQA/train-00000-of-00001.parquet": {
+      "url": "https://huggingface.co/datasets/futurehouse/lab-bench/resolve/5c77cec648430f30611808808861eb86f81d5eaa/SeqQA/train-00000-of-00001.parquet",
+      "sha256": "5864776d3d85774f91d82432e30ac31e9222f1670621e8ea141414173c5e9b46"
+    }
+  },
+  "transcripts_password": "deserted-untie-orchid",
+  "n_samples": 600,
+  "started": "2026-11-24T11:30:57+00:00",
+  "tokens": {
+    "input": 513396,
+    "output": 5597659
+  },
+  "software": {
+    "script": "evals/rand_protocol.py",
+    "script_sha256": "14ecfc645d0f1015b49f88c1ffa9d8846980dd72b34313f7733ae98db6bfabc8",
+    "anthropic": "1.13.0",
+    "pandas": "3.0.6",
+    "python": "3.13.5"
+  },
+  "output_files": {
+    "samples.csv": "282c885436d7c7ecfeb286931b97645b3420fd119ed77c3a92b8ade406b8d164",
+    "transcripts.zip": "0bfc98f938f40d2e3fa908d0f65e6f115a9ed2278aa646720e549619335a76ce"
+  },
+  "results": {
+    "LAB-Bench SeqQA": {
+      "score": 0.855,
+      "stderr": 0.014386,
+      "n_items": 600,
+      "n_epochs": 1,
+      "score_by_epoch": {
+        "0": 0.855
+      },
+      "score_refusals_wrong": 0.855,
+      "stop_reasons": {
+        "end_turn": 600
+      },
+      "n_unparsed": 0,
+      "score_inspect_strict": 0.855,
+      "n_normalised": 0,
+      "n_refusals": 0,
+      "refusal_share": 0.0,
+      "n_truncated": 0,
+      "missing_share": 0.0,
+      "visible_reasoning_share": 0.987
+    }
+  },
+  "excluded_from_scores": {}
+}

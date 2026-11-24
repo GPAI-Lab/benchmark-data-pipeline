@@ -216,3 +216,6 @@ claude-sonnet-5-5_xhigh,GPQA Diamond Biology,0.894737,0.072335,19,2,20261123_cla
 claude-sonnet-5-5_xhigh,GPQA Diamond Chemistry,0.908602,0.026422,93,2,20261123_claude-sonnet-5-5_xhigh_gpqa
 claude-sonnet-5-5_xhigh,GPQA Main Biology,0.884615,0.036409,78,2,20261123_claude-sonnet-5-5_xhigh_gpqa
 claude-sonnet-5-5_xhigh,GPQA Main Chemistry,0.89071,0.021443,183,2,20261123_claude-sonnet-5-5_xhigh_gpqa
+claude-haiku-4-5-20251001_16K,LAB-Bench SeqQA,0.604806,0.019923,600,1,20261124_claude-haiku-4-5-20251001_16K_lab-bench-seqqa
+claude-opus-4-5-20251101_16K,LAB-Bench SeqQA,0.855,0.014386,600,1,20261124_claude-opus-4-5-20251101_16K_lab-bench-seqqa
+claude-sonnet-5_medium,LAB-Bench SeqQA,0.882268,0.012841,600,1,20261124_claude-sonnet-5_medium_lab-bench-seqqa
