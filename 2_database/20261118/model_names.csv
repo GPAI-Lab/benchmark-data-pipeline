@@ -1706,7 +1706,7 @@ d451030c-63c6-5b8d-92be-ce8e50f33834,seal,deepseek-v3p1,1
 d4d5de40-e4f4-55be-b270-a7ed2853072a,epoch,gpt-5.4-mini-2026-03-17_medium,2
 d4d5de40-e4f4-55be-b270-a7ed2853072a,epoch_live,gpt-5.4-mini-2026-03-17_medium,1
 d531bc5f-8094-533a-bddb-ac7c79d5c309,epoch,claude-haiku-5-5_medium,5
-d531bc5f-8094-533a-bddb-ac7c79d5c309,gpai_runs,claude-haiku-5-5_medium,7
+d531bc5f-8094-533a-bddb-ac7c79d5c309,gpai_runs,claude-haiku-5-5_medium,8
 d556ebec-cf6d-5fb5-94c1-802d8592b6d9,epoch,mistral-small-2409,1
 d5702354-30a4-5ddb-af1b-5eaff61d36f5,epoch,inkling-small,1
 d5702354-30a4-5ddb-af1b-5eaff61d36f5,seal,Inkling-small,2

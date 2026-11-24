@@ -1,7 +1,7 @@
 {
   "schema_version": "2.3",
-  "built_at": "2026-11-23T19:37:28+01:00",
-  "git_commit": "3e07ad46fab1d72f6b911b021bcd238e70bdd8ea",
+  "built_at": "2026-11-23T21:56:30+01:00",
+  "git_commit": "3a7ab25a8ea7722c6680e56125860a1505f20905",
   "feeds": {
     "0_input/feed/board_rows/board_rows.csv": {
       "byte_size": 3472,
@@ -1269,7 +1269,7 @@
   "rows": {
     "models.csv": 1043,
     "benchmarks.csv": 103,
-    "scores.csv": 6072,
+    "scores.csv": 6073,
     "human_baselines.csv": 56,
     "model_names.csv": 2019,
     "excluded_benchmarks.csv": 53
