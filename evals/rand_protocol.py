@@ -255,7 +255,13 @@ TRIVIAQA_TEMPLATE = (
 TRIVIAQA_FULL = 7993
 TRIVIAQA_DRAW = "TriviaQA rc.wikipedia.nocontext validation, 2000 of 7993"
 LETTERS = "ABCDEFGHIJ"
+# The budget of the first campaigns: logged calls without a max_tokens field ran at it, and a call
+# above it is streamed (no HTTP timeout).
 MAX_TOKENS = 16000
+# Default budget of `run` (user, 2026-11-23): cut calls are run again at a larger budget anyway,
+# so starting at 64,000 saves the tokens of the first, cut attempt (about $45 of the $229
+# campaign of 2026-11-23, where 57 calls cut at 32,000 were run again at 64,000).
+DEFAULT_MAX_TOKENS = 64000
 # Calls with no answer to score: refusals by the API's safety layer, and answers cut by their
 # max_tokens budget (user, 2026-10-15: a cut answer is a measurement gap, reported, never scored
 # wrong). Refusals depend on the question (the same ones are refused in every epoch) and fall on
@@ -835,6 +841,18 @@ def impute_missing(samples: list[dict], run_id: str) -> dict:
     return out
 
 
+def budgets(rows: list[dict]) -> dict:
+    """The run's output budget for the manifest: `max_tokens`, the budget most calls ran at, and
+    `max_tokens_retries`, the larger budgets of calls run again (the budget of each call is in
+    samples.csv). Logged calls without a budget ran at the first campaigns' MAX_TOKENS."""
+    n = Counter(int(r.get("max_tokens") or MAX_TOKENS) for r in rows)
+    main = n.most_common(1)[0][0]
+    out = {"max_tokens": main}
+    if more := sorted(b for b in n if b > main):
+        out["max_tokens_retries"] = more
+    return out
+
+
 def summarize(samples: list[dict]) -> dict:
     """Per benchmark: mean credit over questions and epochs, stderr clustered by question."""
     out = {}
@@ -941,7 +959,7 @@ def package(args) -> None:
     manifest.update(
         model=sorted({r["model"] for r in raw}),
         requested_model=args.model, regime=args.regime,
-        request_params={"max_tokens": MAX_TOKENS,
+        request_params={**budgets(raw),
                         **regime_params(args.regime, provider_of(args.model)),
                         "api": {"openai": "OpenAI Responses API (max_output_tokens)",
                                 "anthropic": "Anthropic Messages API"}[provider_of(args.model)],
@@ -1036,8 +1054,9 @@ def main() -> None:
     r.add_argument("--out", required=True)
     r.add_argument("--workers", type=int, default=8)
     r.add_argument("--limit", type=int, help="first N questions per benchmark (a cost pilot)")
-    r.add_argument("--max-tokens", type=int, default=MAX_TOKENS,
-                   help="output budget, thinking included; above 16,000 the call is streamed")
+    r.add_argument("--max-tokens", type=int, default=DEFAULT_MAX_TOKENS,
+                   help="output budget, thinking included (default 64,000); above 16,000 the "
+                        "call is streamed")
     r.add_argument("--retry-truncated", action="store_true",
                    help="run again only the logged calls cut at a smaller max_tokens")
     r.add_argument("--retry-refusals", type=int, default=0, metavar="N",

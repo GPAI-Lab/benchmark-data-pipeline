@@ -13,7 +13,7 @@
   "requested_model": "claude-sonnet-5-5",
   "regime": "xhigh",
   "request_params": {
-    "max_tokens": 16000,
+    "max_tokens": 32000,
     "thinking": {
       "type": "adaptive"
     },

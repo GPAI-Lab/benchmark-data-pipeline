@@ -15,7 +15,10 @@
   "requested_model": "claude-opus-5",
   "regime": "high",
   "request_params": {
-    "max_tokens": 16000,
+    "max_tokens": 32000,
+    "max_tokens_retries": [
+      64000
+    ],
     "thinking": {
       "type": "adaptive"
     },

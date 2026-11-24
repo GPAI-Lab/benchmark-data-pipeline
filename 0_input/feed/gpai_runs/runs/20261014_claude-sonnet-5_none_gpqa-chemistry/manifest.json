@@ -18,6 +18,9 @@
   "regime": "none",
   "request_params": {
     "max_tokens": 16000,
+    "max_tokens_retries": [
+      32000
+    ],
     "thinking": {
       "type": "disabled"
     },

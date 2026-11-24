@@ -194,6 +194,7 @@ claude-fable-5-2_high,GPQA Diamond Biology,0.868421,0.074947,19,2,20261123_claud
 claude-fable-5-2_high,GPQA Diamond Chemistry,0.978495,0.015124,93,2,20261123_claude-fable-5-2_high_gpqa
 claude-fable-5-2_high,GPQA Main Biology,0.865385,0.037256,78,2,20261123_claude-fable-5-2_high_gpqa
 claude-fable-5-2_high,GPQA Main Chemistry,0.939853,0.016744,183,2,20261123_claude-fable-5-2_high_gpqa
+claude-haiku-5-5_medium,LAB-Bench SeqQA,0.878796,0.013266,600,1,20261123_claude-haiku-5-5_medium_lab-bench-seqqa
 claude-opus-4-6_high,GPQA Diamond Biology,0.841672,0.085904,19,1,20261123_claude-opus-4-6_high_gpqa
 claude-opus-4-6_high,GPQA Diamond Chemistry,0.898511,0.028389,93,1,20261123_claude-opus-4-6_high_gpqa
 claude-opus-4-6_high,GPQA Main Biology,0.819922,0.042803,78,1,20261123_claude-opus-4-6_high_gpqa

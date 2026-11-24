@@ -36,8 +36,7 @@ chapter 2 and appendices B and D), so that a new row is on the same footing as R
 - inspect_ai's `multiple_choice()` single-answer template, verbatim, and its answer parser
   (commit `ccdc03f`): no chain-of-thought instruction, no few-shot examples;
 - the choices shuffled, per question and epoch (`random.Random(f"{record_id}|{epoch}")`);
-- provider defaults for every sampling parameter; `max_tokens` 16,000 by default, thinking
-  included (`--max-tokens` raises it, streamed above 16,000); RAND's Inspect default is not stated;
+- provider defaults for every sampling parameter; `max_tokens` 64,000 by default since 2026-11-23, thinking included (16,000 for the earlier campaigns; `--max-tokens` sets it, streamed above 16,000); cut calls are run again at a larger budget anyway, so starting at 64,000 saves the tokens of the first, cut attempt (user, 2026-11-23; use a smaller budget only for a run whose cut calls will not be run again); RAND's Inspect default is not stated;
 - unparseable answers scored incorrect; refusals and answers cut at `max_tokens` are not scored
   (see below);
 - one departure from Inspect's parser, for answers that are unambiguous but that it misses: the
@@ -89,6 +88,8 @@ questions the four strongest runs all miss put the practical ceiling near 0.97-0
 longer than the answer, number words, references no longer true.
 
 **High-effort runs (campaign of 2026-11-23, 7 runs).** The lab's earlier runs on the biology and chemistry family were mostly at effort `none` or `low`, the only 2026 source on these benchmarks; this campaign reran them at high effort under the same protocol, with `max_tokens` 32,000: the four GPQA subsets for Claude Fable 5.2, Opus 5, Opus 4.8 and Opus 4.6 at high and Sonnet 5.5 at xhigh (two epochs for the first two and Sonnet, one for the Opus 4.x), and Sonnet 5.5 at high on WMDP Chemistry, MMLU Pro Biology / Chemistry and LAB-Bench Protocol / Cloning. LAB-Bench SeqQA was dropped after its pilot (a quarter of the answers cut at 32,000 tokens, about $95 for the benchmark) and LitQA2 left out (flat near 0.40 without literature access). The scores range from 0.79 to 0.98 on GPQA (Fable 5.2 0.978 on Diamond Chemistry) and gain 5 to 14 points over the lower-effort runs on chemistry, less on biology. Opus 4.6 at high reasons longest: 46 of its 373 answers were cut at 32,000 tokens and 20 again at 64,000. Sonnet 5.5's safety layer refuses 48 of the 408 WMDP Chemistry questions even after two retries. A spend guard counted every call of the campaign's logs, superseded retries included, against a $300 cap; the campaign cost $228.70.
+
+**LAB-Bench SeqQA at medium effort (2026-11-23).** SeqQA asks for sequence work (open reading frames, restriction sites, primers) that, without tools, the model must do in its reasoning, so its score depends strongly on the effort: on the first 20 questions Claude Sonnet 5.5 gives up at medium and guesses (0.30) but gets 13 right at high, while Sonnet 4.6, Opus 4.8, Sonnet 5 and Haiku 5.5 at medium all work the sequences out, at $0.18 to $0.48 per question for the first three. Claude Haiku 5.5 at medium was run in full (0.879, the best SeqQA score so far, against 0.835 at low and 0.713 without thinking). Rows of this benchmark at different efforts are not comparable; the `reasoning_level` column of the views tells them apart.
 
 A call refused by the API's safety layer can be run again (`run --retry-refusals N`, up to N
 times each until it is answered; every attempt is kept in `<log>.superseded.jsonl`). In this

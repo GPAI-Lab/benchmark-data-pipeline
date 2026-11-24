@@ -14,7 +14,10 @@
   "requested_model": "claude-haiku-5-5",
   "regime": "max",
   "request_params": {
-    "max_tokens": 16000,
+    "max_tokens": 32000,
+    "max_tokens_retries": [
+      64000
+    ],
     "thinking": {
       "type": "adaptive"
     },
