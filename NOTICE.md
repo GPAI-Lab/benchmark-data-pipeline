@@ -31,4 +31,4 @@ If you redistribute those scores, attribute Scale AI and confirm the current ter
 
 > Benchmark scores aggregated from Epoch AI (CC-BY 4.0), Kaggle Open Benchmarks (Apache 2.0),
 > RAND RR-A3797-1 (Dev et al. 2025), Scale AI SEAL, the Cybench leaderboard and the lab's own
-> runs, via the General-Purpose AI Policy Lab `benchmark-data-pipeline` (CC-BY-4.0).
+> runs, via the General-Purpose AI Lab `benchmark-data-pipeline` (CC-BY-4.0).
