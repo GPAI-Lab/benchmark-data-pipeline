@@ -1,4 +1,5 @@
 Model version,Score,Release date,Organization,Country,Training compute (FLOP),Training compute notes,Name,id
+gemini-4-neon_unknown,16843.41,2026-11-18,Google DeepMind,United States of America,,,Gemini 4 Neon,recN6kHWGy5V2JLkG
 gemini-4-carbon_unknown,16484.20666666667,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon,recgYseBc2iH5xCmj
 gpt-6-astra_unknown,15514.701666666668,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
 
