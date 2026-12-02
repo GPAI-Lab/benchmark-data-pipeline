@@ -14,21 +14,21 @@
     "url": "https://cybench.github.io/data/leaderboard.csv"
   },
   "0_input/feed/epoch (benchmark_data.zip)": {
-    "byte_size": 2319593,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "3fa5b70f699de29ac94b681967bb65e97b521349ae72f502bd09fe895f23bc23",
+    "byte_size": 2354616,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "b86675cb747f347734b1471f4fae1d1d1fab403f16ada99be9ca9fa3eaecaf4a",
     "url": "https://epoch.ai/data/benchmark_data.zip"
   },
   "0_input/feed/epoch_cyber/cyber_benchmarks.csv": {
     "byte_size": 29804,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
     "sha256": "e96dd58a9d9a23a1963047e5e72510e9acdd46d8049cea52c7c44d620f3dcd96",
     "url": "https://epoch.ai/data/cyber/processed_data_for_eci.csv"
   },
   "0_input/feed/epoch_live/epoch_live_benchmarks.csv": {
-    "byte_size": 4122966,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "c0eec13287a08a4cf0f9ef6ead131b5fe39a58326aa5c17589a8e6aad9a70175",
+    "byte_size": 4233345,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "f519276148e687ec15df220a9259ae61485d289d979350fa40bffc3d1c16bd15",
     "url": "https://epoch.ai/data/benchmarks.csv"
   },
   "0_input/feed/gpai_runs/runs/20261014_claude-haiku-4-5-20251001_none_gpqa-biology/manifest.json": {
@@ -1081,28 +1081,427 @@
     "sha256": "1eb5de334e83112e64a4d5c27163d60495360b43b5924b9fd84109906aa05d14",
     "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261112_claude-sonnet-5-5_max_commonsense/transcripts.zip"
   },
-  "0_input/feed/gpai_runs/scores.csv": {
-    "byte_size": 17967,
+  "0_input/feed/gpai_runs/runs/20261118_claude-fable-5-2_low_triviaqa/manifest.json": {
+    "byte_size": 6676,
     "fetched_at": "own run",
     "note": "GPAI Policy Lab measurement, see the run's manifest.json",
-    "sha256": "ebb92794cc13027356cc502620e500b4ab1e3bc0e9449fc031bbd5e1cfdf505b",
+    "sha256": "66056e269abe8013c8fa89709272e45578df9661d78069b5522b170000eb057c",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-fable-5-2_low_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-fable-5-2_low_triviaqa/samples.csv": {
+    "byte_size": 533079,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "cffee81e22b517bb9af5fd030000d6bc32d6020234446590fd2fc9ca0e4ef6da",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-fable-5-2_low_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-fable-5-2_low_triviaqa/transcripts.zip": {
+    "byte_size": 130895,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "b12c6a5a2141e0d62b16fd22b30dec400b9c2e3b21b86517b7e1ab9c368e640e",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-fable-5-2_low_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-4-5-20251001_none_triviaqa/manifest.json": {
+    "byte_size": 6361,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "b8d2788ff2706259522ff2d33da9402a1b98d1c2fe2c3378ad56325000bd60e3",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-4-5-20251001_none_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-4-5-20251001_none_triviaqa/samples.csv": {
+    "byte_size": 550396,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "5c6020a8b582a70a5c2c3ba70be34ac8151a65082a1f23bbb415edc34c69eb49",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-4-5-20251001_none_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-4-5-20251001_none_triviaqa/transcripts.zip": {
+    "byte_size": 122582,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "d9e9354cdfdc8b1155fcbce929703cf14d44ba9f983ed49fc856b25a690a1762",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-4-5-20251001_none_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_max_triviaqa/manifest.json": {
+    "byte_size": 11261,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "63e1c424a7c6aef5156cfb7cd9ccef43a121143e8f89330584fd390109449009",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_max_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_max_triviaqa/samples.csv": {
+    "byte_size": 535168,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "24dd6fb943e16292e8aaa3f74de526bdb14e0c9099ee6ba9f02bc32b58d65dc4",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_max_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_max_triviaqa/transcripts.zip": {
+    "byte_size": 130182,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "8fcff0904e7a1671a59cb92dc0a424d70b5da7fa3a5237d3f25e42e2be64bf6d",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_max_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_medium_triviaqa/manifest.json": {
+    "byte_size": 6398,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "a08920ae0fa7ea07d62f389f61fcfd892ab649f54038cee458836a3ecee219f0",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_medium_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_medium_triviaqa/samples.csv": {
+    "byte_size": 534767,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "e94b190ec9c3dd71c8cb984b76268c288e73bd545adc68c1f3543a191a56299d",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_medium_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_medium_triviaqa/transcripts.zip": {
+    "byte_size": 127175,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "daaae5095053e9d0e85e31f481b158ad2f911f64d8dbbbf4962a4b093012eccd",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_medium_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_none_triviaqa/manifest.json": {
+    "byte_size": 6341,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "a87e504e426cf040691da5db1a6d2f385979ecf0bf61ba01b1846cb646993a53",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_none_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_none_triviaqa/samples.csv": {
+    "byte_size": 536281,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "a6c04ee2c7e38f3f9d80ec1347351eac5a038010105775094097b05c3bdaf79f",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_none_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_none_triviaqa/transcripts.zip": {
+    "byte_size": 133193,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "7283eead5f15384fc0328b92189fd0750df05d4e6625d2d3e4a64bf2870698c3",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-haiku-5-5_none_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-5-20251101_none_triviaqa/manifest.json": {
+    "byte_size": 6616,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "968abb2f26c49d4fa77877bb7887df54283700c354cc909ac2fe7d955d0ba7b0",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-5-20251101_none_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-5-20251101_none_triviaqa/samples.csv": {
+    "byte_size": 544921,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "53c6871075be52a6c3561bd9fb0ce6625e2dc10d9fdde0a7405d15ac90ddd808",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-5-20251101_none_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-5-20251101_none_triviaqa/transcripts.zip": {
+    "byte_size": 121393,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "f515f43eb6c93f8b4635240040c6a81ca023a88c4293f5e59189ea0571f9f45d",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-5-20251101_none_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_medium_triviaqa/manifest.json": {
+    "byte_size": 6396,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "c237c11e3d1dc3c681643731299a1b649acb677c570526bb75b9655f58bbb223",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_medium_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_medium_triviaqa/samples.csv": {
+    "byte_size": 527275,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "0abc18508649a2f9af81986953f8b6392b884cc90c3a1f6df1f753e2618a820b",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_medium_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_medium_triviaqa/transcripts.zip": {
+    "byte_size": 121791,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "272006406ab147f7f3fec5c26010d467c8b4dd7a5987fd3bc00134b02979d796",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_medium_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_none_triviaqa/manifest.json": {
+    "byte_size": 6620,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "5bcf6ce27d440f7fd6836b83810b98adbb1e9c2de3d7f8c9f65097e36ca64053",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_none_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_none_triviaqa/samples.csv": {
+    "byte_size": 527626,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "4f6bc98eb547f095e54273a31f24d1e90edc448d3006af46520f7e74b8fff01e",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_none_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_none_triviaqa/transcripts.zip": {
+    "byte_size": 122746,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "30f99f298cee40e05c15381bb81ab8f12aca8a6ae0323c7af4a27658b8d483d5",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-6_none_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-7_none_triviaqa/manifest.json": {
+    "byte_size": 6335,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "6e0356648ed8a93e0cd30f44f645bddb65232404092b1f0ea1d4c89eb402468c",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-7_none_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-7_none_triviaqa/samples.csv": {
+    "byte_size": 529484,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "47a59bb27a868e59419e4b01f8f08300c00b132578a86b5e2560cc3e3f4b019e",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-7_none_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-7_none_triviaqa/transcripts.zip": {
+    "byte_size": 119492,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "ee795648f228645d37bd566ed07c17b9996c901d89a37f35cae364c7d55f6ee4",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-7_none_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_medium_triviaqa/manifest.json": {
+    "byte_size": 6392,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "f0e3438e66b0a483557fd26e9bf806687ea0f4146d94638b6c96813d8876def9",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_medium_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_medium_triviaqa/samples.csv": {
+    "byte_size": 530627,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "d12d8abcc694f969aac8645788490dda15bfb0102df0329b04f315b69c904011",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_medium_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_medium_triviaqa/transcripts.zip": {
+    "byte_size": 121098,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "45dba051f9638b48da2b2702a8fb84539b60b5028d4c31024e28aff96433c17d",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_medium_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_none_triviaqa/manifest.json": {
+    "byte_size": 6333,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "ab6e68b1be26caf0d5daf0d3423ebe2de84fadf67ace2586133020d9f2bd5049",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_none_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_none_triviaqa/samples.csv": {
+    "byte_size": 530203,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "15e24d6003ad20320de6704009af7e5a001d51413e9d9a2f59a847fd33108e6c",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_none_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_none_triviaqa/transcripts.zip": {
+    "byte_size": 120527,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "76a52c60b9829777981d4637c251ea2ae44af7c5e5b70e487c504198ce42097f",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-4-8_none_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_low_triviaqa/manifest.json": {
+    "byte_size": 6387,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "f68640472adb53cbef2055cf1622dcdd08565f2db416d2b0f300776388fdd9d1",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_low_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_low_triviaqa/samples.csv": {
+    "byte_size": 531697,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "adb44c5ee2cfaadfab7be89cd9d0f6d04aaba13b5c0055a47fbd14e41104cb8d",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_low_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_low_triviaqa/transcripts.zip": {
+    "byte_size": 122683,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "d7340e164e92cb93d6ebb21c462394d03f239c01caaab5b36346446c8550faa3",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_low_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_max_triviaqa/manifest.json": {
+    "byte_size": 8160,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "ddfc3353604e834811a7e7d28702dc6ae51e48a43d4663859b9a30b68707b8e3",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_max_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_max_triviaqa/samples.csv": {
+    "byte_size": 532942,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "cd5c0d9c5b6bfa869b04f9c60de81ade5bad4dd08eeaa138c11c2d71a255d0bc",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_max_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_max_triviaqa/transcripts.zip": {
+    "byte_size": 127155,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "1b342baa876da0ce670ae9fd93a68b4229a6d33a7a22b9d260179a4ba06d3028",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_max_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_medium_triviaqa/manifest.json": {
+    "byte_size": 6392,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "0e4357c0bfa4cbc1182c888f8cd1c3ab01ded7bc173d40c1c370409e083cd9ef",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_medium_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_medium_triviaqa/samples.csv": {
+    "byte_size": 532313,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "16a46d1a2efc0e6e9bd1cb664e70f1fb0cddd4ed75d3eac52cdfc6aff6dcc7f1",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_medium_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_medium_triviaqa/transcripts.zip": {
+    "byte_size": 123506,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "1f7803f861920b2c4351a42faba6f2c2c1c64548acc54797182473ef9acf79fa",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5-5_medium_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5_none_triviaqa/manifest.json": {
+    "byte_size": 7887,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "8d41b520f5e4204e6a68ab7cae76bda0ed907a244660516a4d1a72111bb8d8a0",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5_none_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5_none_triviaqa/samples.csv": {
+    "byte_size": 529382,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "404add172facca5b411944c4748d741f236b92a0a714d69e2c1acdd2830fbb63",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5_none_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-opus-5_none_triviaqa/transcripts.zip": {
+    "byte_size": 133031,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "8ce2844f70d62165dc7300ee08be181c080bfd025c33e0ab91daf68bb3be1957",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-opus-5_none_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-4-6_none_triviaqa/manifest.json": {
+    "byte_size": 6343,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "0037653b2d0a7c9fa29ac601aab8b9e8e1b3ea2005c96525952007ded6b91f9c",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-4-6_none_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-4-6_none_triviaqa/samples.csv": {
+    "byte_size": 533700,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "5649be1b6c197638be9cc61727aa33ea2700425549b776df41f34911c2cd6a81",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-4-6_none_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-4-6_none_triviaqa/transcripts.zip": {
+    "byte_size": 124622,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "23f3c325716fe99370fc82f037a63f93b134b92464a1b997cbcde3d1f4c565bc",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-4-6_none_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_high_triviaqa/manifest.json": {
+    "byte_size": 6397,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "91c7b5f784cd344c061a57cecf166053bc91f0a2f0e3c790e4d9c0cde93cfa7b",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_high_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_high_triviaqa/samples.csv": {
+    "byte_size": 537464,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "e3ed5db05681014073e1401ed381facde4653da7b5b6b79a65fe9ae0884e9caf",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_high_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_high_triviaqa/transcripts.zip": {
+    "byte_size": 139616,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "b168dd982099b010fbb2348ecbdae0ff7752e000a0549d3d4829c4976dd08932",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_high_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_max_triviaqa/manifest.json": {
+    "byte_size": 8301,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "378a751eb8c97d5a0eaacfbb3552c95b1d840dd52954560afc1e7f0ae714953d",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_max_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_max_triviaqa/samples.csv": {
+    "byte_size": 536159,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "4941801e2db5dba69ce44ec741fec19df3aa43c87020e719d460ba007af57248",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_max_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_max_triviaqa/transcripts.zip": {
+    "byte_size": 127213,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "27c8550fb1684dd2d3745bd115861bababaf62c46e2254aeea7bd5dcac84960f",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5-5_max_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5_none_triviaqa/manifest.json": {
+    "byte_size": 6338,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "48a0bd007e156d7592cf6e53bd0c284bb95f00ba3ba3073830e60a50517bd71e",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5_none_triviaqa/manifest.json"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5_none_triviaqa/samples.csv": {
+    "byte_size": 531179,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "5be38d39dbdde709ee2ec8f65d1de834b54a2fadf24254435f87efa50780beee",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5_none_triviaqa/samples.csv"
+  },
+  "0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5_none_triviaqa/transcripts.zip": {
+    "byte_size": 121489,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "4229209836cf8e7031c102d9b5d62573b2e5c9bef5228b0259941ea88820b132",
+    "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/runs/20261118_claude-sonnet-5_none_triviaqa/transcripts.zip"
+  },
+  "0_input/feed/gpai_runs/scores.csv": {
+    "byte_size": 19775,
+    "fetched_at": "own run",
+    "note": "GPAI Policy Lab measurement, see the run's manifest.json",
+    "sha256": "eaaa6aeafe98e6c09c129cd9e9f3380726ee38893764d4aabca26034b850140a",
     "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/scores.csv"
   },
   "0_input/feed/kaggle/deepmind_simpleqa-verified.json": {
-    "byte_size": 79311,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "f192c73fa90388e00de33925ab6a8efc3afd58c265def286eb1a39607cc2882c",
+    "byte_size": 80734,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "80157cfd9efc1f9a3f14ea9bba00ffa29af3405778006b3dab620a562899297b",
     "url": "https://www.kaggle.com/api/v1/benchmarks/deepmind/simpleqa-verified/leaderboard"
   },
   "0_input/feed/kaggle/open-benchmarks_mmlu-pro.json": {
-    "byte_size": 87899,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "2d36cc1d601107413f6e2ccc13b4d6e7c3f091233a546a55b5fc1b0968deab21",
+    "byte_size": 89285,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "baa9200486b4f9f1e0c76c5f487d7e4ab4fd26f3dd08fe0b34eff0493312c012",
     "url": "https://www.kaggle.com/api/v1/benchmarks/open-benchmarks/mmlu-pro/leaderboard"
   },
   "0_input/feed/kaggle/open-benchmarks_mmlu.json": {
     "byte_size": 83292,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
     "sha256": "1d96997bd6822ee3734282c58ba903dbc169f1a8897238ee3226b858650ddf4e",
     "url": "https://www.kaggle.com/api/v1/benchmarks/open-benchmarks/mmlu/leaderboard"
   },
@@ -1114,129 +1513,129 @@
     "url": "https://www.rand.org/pubs/research_reports/RRA3797-1.html"
   },
   "0_input/feed/seal/audiomc.html": {
-    "byte_size": 125296,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "875590bd7c7a8922a9744eb0145dd010f78fbc344636877640eb92f5f8aef795",
+    "byte_size": 132843,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "b79edf880f4570bbd3b13e69140f41ab2cfaf1d4942fa3a4ab3a7ee000f33031",
     "url": "https://labs.scale.com/leaderboard/audiomc"
   },
   "0_input/feed/seal/drugdiscoverybench.html": {
-    "byte_size": 139949,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "6db27dc62eeaa1f494e030fa6a2b772541afe1b3c14dbce774a85a31ba03bc8a",
+    "byte_size": 181596,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "4a1b9bda5978b2afd6455a350fe9e637c037c93a132d8e45a50a14a272554d3e",
     "url": "https://labs.scale.com/leaderboard/drugdiscoverybench"
   },
   "0_input/feed/seal/hil.html": {
-    "byte_size": 144934,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "c1cd95d764391571ebc4dbc561737444275d438d4cab1631a745fa7f9dd53d63",
+    "byte_size": 161406,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "7c1f10c71188475639b54126615cd07a8e0fc1a8dd154b3411791ec044d7640e",
     "url": "https://labs.scale.com/leaderboard/hil"
   },
   "0_input/feed/seal/hle-diamond.html": {
-    "byte_size": 119079,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "e4c1913d9b8b142cb185a8c7f5086f3ba4952d41753730d5d57dac9d1fb6e473",
+    "byte_size": 151548,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "2cdf4f8699bce70149a45d36ce69bdace5202293274f3359593d9687a0216952",
     "url": "https://labs.scale.com/leaderboard/hle-diamond"
   },
   "0_input/feed/seal/instruction_following.html": {
-    "byte_size": 120114,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "cd84e7fa84015fb4ec5d958723668f8e96364cc03d270ce19f97c6fc47bd185e",
+    "byte_size": 121738,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "1ad96fdcec07eda420ce9acaa57b9f72516eef94b1be6c1f0de96dae4b66c682",
     "url": "https://labs.scale.com/leaderboard/instruction_following"
   },
   "0_input/feed/seal/mcp_atlas.html": {
-    "byte_size": 209736,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "37d9b10ffc82cbed21a00c35e4f0b9b05d8a1178994a00a34dccd961aacaf708",
+    "byte_size": 212630,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "56c50240fbb6b9cc93230b803e05787832843b31f66d499be0b896faa60faf32",
     "url": "https://labs.scale.com/leaderboard/mcp_atlas"
   },
   "0_input/feed/seal/multichallenge.html": {
-    "byte_size": 147058,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "0186114eb2c7cfc3f38b7c96976fd086b1b87e70b97839dfe36bcc6ff0ad7c8f",
+    "byte_size": 158435,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "bb306931b0e96d5ea6dde7daebd7196840862ee08e0d526b1ecaaa39aabe5617",
     "url": "https://labs.scale.com/leaderboard/multichallenge"
   },
   "0_input/feed/seal/multinrc.html": {
-    "byte_size": 168130,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "04b3405f19f536610b30cc283b1bf5841a03022d73694911129eeb19735a44e1",
+    "byte_size": 169754,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "a5806542ba72502031bebc207bb97378d1e45a79e5bbecf11df5b80ccb03c6b6",
     "url": "https://labs.scale.com/leaderboard/multinrc"
   },
   "0_input/feed/seal/prbench-finance.html": {
-    "byte_size": 144590,
-    "fetched_at": "2026-11-12T15:31:42.731198+00:00",
-    "sha256": "e5e28f93fa724eb8229515e89ac75d4dfe6d0e629122e479b372b20d8de952fc",
+    "byte_size": 205590,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "299464b65c820391b6075e3b3ba974c37d222c2912179897bf92f3e262ec5ac0",
     "url": "https://labs.scale.com/leaderboard/prbench-finance"
   },
   "0_input/feed/seal/prbench-legal.html": {
-    "byte_size": 155813,
-    "fetched_at": "2026-11-12T15:31:42.731198+00:00",
-    "sha256": "b270173a848c7763cda70cee47a19a247f038d9c32bd14e0d989c7ae7d93f017",
+    "byte_size": 208930,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "31264f32bd48a43dbd819073fd9b95b891abe5cff4d5c51aca44477a9303fdc7",
     "url": "https://labs.scale.com/leaderboard/prbench-legal"
   },
   "0_input/feed/seal/rli.html": {
-    "byte_size": 119967,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "700992df7474b722999a10697d381a94a7453650ebb294bc6c97902f2e79d878",
+    "byte_size": 124212,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "0a4d17edda5ba29162d40ace0f3b77817104678f595f0254715f6bee5d5d3363",
     "url": "https://labs.scale.com/leaderboard/rli"
   },
   "0_input/feed/seal/swe_bench_pro_private.html": {
-    "byte_size": 153435,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "1891c8cbc2573145ce121b77464c69f96f937a9030d897faca49e6921139ec97",
+    "byte_size": 155368,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "f13cd8e8e53b9c504ab914b3e36f4d9b5b992c5527f185ddb67089fa65c21f8a",
     "url": "https://labs.scale.com/leaderboard/swe_bench_pro_private"
   },
   "0_input/feed/seal/swe_bench_pro_public.html": {
-    "byte_size": 153435,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "99b9bbd36b75412031ca8a1f3a0a92dbc4594ff6f9867fcbb705fd6c106fd246",
+    "byte_size": 155368,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "8087bb49a7d1285c7ffcf18a27a6f6ea05a488edb860c6bc9278cdf507f75a71",
     "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public"
   },
   "0_input/feed/seal/swe_bench_pro_public_v2.html": {
-    "byte_size": 147211,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "f6151717c73bee59ccb16b3de7ace4f887f3f04ca9c025e33add911f6f05c8d9",
+    "byte_size": 149764,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "07d4429f0aa49626b8b44297690852ee39e3ef3932c6cc898034c063ed29ef0e",
     "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
   },
   "0_input/feed/seal/sweatlas-qna.html": {
-    "byte_size": 150390,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "9634ef36d62c5e7b0fc13206e01cbe832f80acbb26f3078058c232cf795d1191",
+    "byte_size": 152014,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "3db72e58591cb106bece6f47505f0e75fcbd9e4822b0477113388378ae7296f6",
     "url": "https://labs.scale.com/leaderboard/sweatlas-qna"
   },
   "0_input/feed/seal/sweatlas-refactoring.html": {
-    "byte_size": 158514,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "18c3c0c7943b21a9629938619cc883f74c37898239eac508c954dad91cf1344f",
+    "byte_size": 160138,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "03b0965de4b86a918c2955419911e52e6994d83fd9f34a309c230ba64d429699",
     "url": "https://labs.scale.com/leaderboard/sweatlas-refactoring"
   },
   "0_input/feed/seal/sweatlas-tw.html": {
-    "byte_size": 167446,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "e43d3be7c0a0ba0493c499bfb0b6177a492a1b2e7367801ec4d9406d42f2392c",
+    "byte_size": 169070,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "a3f5cff8f25e6e97dbedc0ef42dd54adf52a5775ed57d96b1790ad1bbf08d272",
     "url": "https://labs.scale.com/leaderboard/sweatlas-tw"
   },
   "0_input/feed/seal/tool_use_enterprise.html": {
-    "byte_size": 176746,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "67df744837d667c8974b9124cb62fe499ff4a78bb7eb738c4fbdd40ad7dc4cf1",
+    "byte_size": 178370,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "e2fde051f86d0bb747ac09938a640606678543586314522cba2c6699f52c057d",
     "url": "https://labs.scale.com/leaderboard/tool_use_enterprise"
   },
   "0_input/feed/seal/tutorbench.html": {
-    "byte_size": 136683,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "1d8dc7273088cbbf6c90f9df38100aaaefad4e3faf7340eaf0bebec73543cc2e",
+    "byte_size": 138307,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "cea784c64e8d7de4a6681c6fb1dbe883c19d024331ff84e24ed5dd8d6477d288",
     "url": "https://labs.scale.com/leaderboard/tutorbench"
   },
   "0_input/feed/seal/visual_language_understanding.html": {
-    "byte_size": 233277,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "6255cfc422fcb56e07bd4253f95c90210b3d7b49211b8513fc54ff245ba401b3",
+    "byte_size": 234901,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "e609aa46cc16604503158d61f2d2ae9817e63bd00c53ad41ba6e7c70ae6e4aa8",
     "url": "https://labs.scale.com/leaderboard/visual_language_understanding"
   },
   "0_input/feed/seal/vtb.html": {
-    "byte_size": 118051,
-    "fetched_at": "2026-11-18T09:34:16.070447+00:00",
-    "sha256": "d7c0e1dcb2c1a9af266ee7e5255fe841153b4bda5c2cee94c7f9074a4360ae6e",
+    "byte_size": 119675,
+    "fetched_at": "2026-12-02T02:27:25.749122+00:00",
+    "sha256": "1d89de253626223d5cde51ae5a8252297a49210c96d8c43ddebc7d55ad6cf435",
     "url": "https://labs.scale.com/leaderboard/vtb"
   }
 }

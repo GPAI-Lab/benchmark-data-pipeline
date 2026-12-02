@@ -5,6 +5,7 @@ gpt-6-astra_unknown,0.20829999999999999,2026-09-03,OpenAI,United States of Ameri
 
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
 https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",GPT 6 Astra,,recgQnocVAluxtaGu
+gemini-4-carbon_unknown,0.2,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon,,reci788xd0MkJyCDu
 claude-fable-5-1_unknown,0.17920000000000003,2026-09-01,Anthropic,United States of America,,,Fable 5.1,,recjGFecys5ECoyQg
 gemini-4-argon_unknown,0.17079999999999998,2026-10-13,Google DeepMind,United States of America,,,Gemini Argon 4,,recn7rYNMvwHrvYKu
 claude-fable-5,0.161,2026-06-09,Anthropic,United States of America,,,Fable-5,,recuSPVAbyN1m9xpA

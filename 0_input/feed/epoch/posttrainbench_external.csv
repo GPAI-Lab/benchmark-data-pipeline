@@ -2,17 +2,20 @@ Model version,Scaffold,Average (%),Release date,Organization,Country,Training co
 claude-fable-5-1_max,Claude Code,0.4465,2026-09-01,Anthropic,United States of America,,,Fable 5.1 (Max),,rec1kqTNNvACEHSJR
 claude-fable-5-2_max,Claude Code,0.4464,2026-11-09,Anthropic,United States of America,,,Fable 5.2 (Max),,recHPSXIQt8doB4k3
 claude-opus-5-5_max,Claude Code,0.438,2026-09-22,Anthropic,United States of America,,,Opus 5.5 (Max),,reclah1CJ5EejhuPm
+gpt-6.2-astra_max,Codex CLI,0.4349,2026-11-17,OpenAI,United States of America,,,GPT 6.2 (Astra) (Max),,rec8iIL765ZtjzR5m
 gpt-6-astra_max,Codex CLI,0.41880000000000006,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
 
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
 https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",GPT 6 (Astra) (Max),,receLNeWeSFudcutj
 gemini-4-carbon_high,OpenCode,0.4098,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon (High),,recKJp9pNzRLNjPDt
+gemini-4-neon_xhigh,OpenCode,0.4061,2026-11-18,Google DeepMind,United States of America,,,Gemini 4 Neon (xHigh),,recC0x2OTvu6qmof1
 gemini-4-argon_high,OpenCode,0.4044,2026-10-13,Google DeepMind,United States of America,,,Gemini 4 Argon (High),,recy0GqmfRc5Z14ye
 gpt-6.1-sol_max,Codex CLI,0.3879,2026-09-29,OpenAI,United States of America,,,GPT 6.1 (Sol) (Max),,recJmRif9M9c55oXO
 claude-fable-5_max,Claude Code,0.37270000000000003,2026-06-09,Anthropic,United States of America,,,Fable 5 (Max),0.0174,recP6ZrDsWrdqbEmt
 glm-5.3-flash_max,Claude Code,0.3679,2026-08-20,Z.ai (Zhipu AI),China,3.24e+24,"6 * 18e9 active parameters * 30e12 tokens = 3.24e24 FLOP. 
 
 https://docs.z.ai/guides/vlm/glm-5.3-flash says ""Combined with our latest 30T-token multimodal pre-training corpus, these changes let GLM-5.3-Flash produce more intelligence with less compute."", which is not definitive in saying that all 30T tokens were used exactly once; likely confidence.",GLM 5.3 Flash (Max),,recl9oLhS82JHTooB
+qwen4-max_xhigh,Qwen Code,0.36719999999999997,2026-11-16,Alibaba,China,,,Qwen4 Max (xHigh),,rec8mqHMlKMFU1CYF
 claude-opus-5_unknown,Claude Code,0.3566,2026-07-24,Anthropic,United States of America,,,Opus 5,0.0138,recxqR2bWuWATTQi2
 glm-5.3_max,Claude Code,0.34520000000000006,2026-08-14,Z.ai (Zhipu AI),China,,,GLM 5.3 (Max),,recB09qVR1v9Pl4ab
 kimi-k3_unknown,Claude Code,0.3148,2026-07-16,Moonshot,China,2.0001e+25,"Based on peer models such as Kimi K2.6 and DeepSeek V4 Pro, plausibly was trained on roughly 30T tokens (likely between 15T and 60T). Using the heuristic that C = 6ND, 30T pretraining tokens would imply ~1.9e25 FLOP. This is a somewhat uncertain estimate (more uncertain than estimates based on disclosed active params and token counts, but comparable to estimates based on disclosed GPU-hours).

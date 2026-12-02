@@ -1,4 +1,6 @@
 Model version,mean_score,Best score (across scorers),Release date,Organization,Country,Training compute (FLOP),Training compute notes,stderr,Log viewer,Logs,Started at,id
+gemini-4-neon_xhigh,0.07352941176470588,0.07352941176470588,2026-11-18,Google DeepMind,United States of America,,,0.03188665499421401,,,2026-11-20T20:15:40.000Z,gem4neon-xh-bloom68-72owyabc3jtrx646
+gemini-4-hydrogen_xhigh,0.029411764705882353,0.029411764705882353,2026-11-12,Google DeepMind,United States of America,,,0.020641471370515793,,,2026-11-19T08:15:59.000Z,gem4hydrogen-xh-bloom68-4xocsoq6ac9ylwg4
 gemini-4-carbon_high,0.0294,0.0294,2026-11-10,Google DeepMind,United States of America,,,0.0206,,,2026-11-07T03:14:00.000Z,dQsbXWwGRriSS42sDsjQw6
 gpt-6.2-astra_max,0.10294117647058823,0.10294117647058823,2026-11-17,OpenAI,United States of America,,,0.03712509925760679,,,2026-10-28T19:06:00.000Z,b68p-ep-01-hownocyynwpj07cl
 gemini-4-argon_high,0.014705882352941176,0.014705882352941176,2026-10-13,Google DeepMind,United States of America,,,0.014705882352941176,,,2026-10-20T17:29:42.000Z,bloom68-nhb6jkzaqrdr7pf8
