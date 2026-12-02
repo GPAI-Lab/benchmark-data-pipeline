@@ -4,6 +4,7 @@ gpt-6-astra_max,proximus,0.6550757455882352,0.73,0.5511,0.8695,0.483100000000000
 
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
 https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",GPT-6 Astra,,,,,https://www.frontierswe.com/,
+gemini-4-neon_unknown,proximus,0.624277823529412,0.703,0.5356000000000001,0.7814,0.4966,0.5727000000000001,96.13,13.25,Mean@5,2026-11-18,Google DeepMind,United States of America,,,Gemini 4 Neon,,,,,https://www.frontierswe.com/,
 claude-opus-5-5_max,proximus,0.623309882352941,0.7152,0.5199,0.8039000000000001,0.4529,0.5733,98.87,14.25,Mean@5,2026-09-22,Anthropic,United States of America,,,Claude Opus 5.5,,,,,https://www.frontierswe.com/,
 claude-sonnet-5-5_max,proximus,0.618892994117647,0.7169,0.5093,0.8109999999999999,0.4806,0.5452,110.45,16.01,Mean@5,2026-09-28,Anthropic,United States of America,,,Claude Sonnet 5.5,,,,,https://www.frontierswe.com/,
 gemini-4-carbon_high,proximus,0.6119949235294118,0.6668999999999999,0.5617,0.7681,0.3815,0.5920000000000001,61.93,12.58,Mean@5,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon,,,,,https://www.frontierswe.com/,
@@ -13,6 +14,7 @@ gemini-4-hydrogen_high,proximus,0.5311297705882353,0.6125,0.4534,0.6823,0.331599
 claude-opus-5_max,proximus,0.5201176764705882,0.6065,0.3912,0.7053,0.3779,0.42490000000000006,196.71,16.07,Mean@5,2026-07-24,Anthropic,United States of America,,,Claude Opus 5,,,,,https://www.frontierswe.com/,
 claude-fable-5_max,proximus,0.4696449352941177,0.6177,0.33899999999999997,0.6369,0.3369,0.4045,301.28,15.82,Mean@5,2026-06-09,Anthropic,United States of America,,,Claude Fable 5,,,,,https://www.frontierswe.com/,
 claude-haiku-5-5_max,proximus,0.4376868294117648,0.5275,0.34490000000000004,0.5432,0.2872,0.37460000000000004,20.55,12.42,Mean@5,2026-10-07,Anthropic,United States of America,,,Claude Haiku 5.5,,,,,https://www.frontierswe.com/,
+muse-wonder-1.0_max,proximus,0.40244164705882357,0.4991,0.2943,0.5203,0.21780000000000002,0.34630000000000005,99.65,11.4,Mean@5,2026-10-12,Meta AI,United States of America,,,Muse Wonder,,,,,https://www.frontierswe.com/,
 gpt-5.6-sol_max,proximus,0.3220246705882353,0.44170000000000004,0.222,0.40390000000000004,0.22010000000000002,0.282,179.64,8.6,Mean@5,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Sol,,,,,https://www.frontierswe.com/,
 glm-5.3_max,proximus,0.3018186411764705,0.40640000000000004,0.1772,0.3465,0.2056,0.2556,97.22,17.09,Mean@5,2026-08-14,Z.ai (Zhipu AI),China,,,GLM-5.3,,,,,https://www.frontierswe.com/,
 grok-4.7_xhigh,proximus,0.2950476117647059,0.4106,0.1587,0.3639,0.1822,0.23760000000000003,318.77,12.06,Mean@5,2026-09-21,xAI,United States of America,,,Grok 4.7,,,,,https://www.frontierswe.com/,

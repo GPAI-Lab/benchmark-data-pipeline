@@ -42,3 +42,5 @@ gpt-6.1-terra_unknown,0.4208242950108459,0.733,2026-10-26,OpenAI,United States o
 gpt-6.1-sol_unknown,0.43167028199566154,0.738,2026-09-29,OpenAI,United States of America,,,GPT-6.1 Sol,0.008,https://andonlabs.com/evals/blueprint-bench-2,
 muse-wonder-1.0_unknown,0.31670281995661614,0.685,2026-10-12,Meta AI,United States of America,,,Muse Wonder,0.011,https://andonlabs.com/evals/blueprint-bench-2,
 claude-fable-5-2_unknown,0.5661605206073753,0.8,2026-11-09,Anthropic,United States of America,,,Claude Fable 5.2,0.011,https://andonlabs.com/evals/blueprint-bench-2,
+gpt-6.2-astra_unknown,0.6138828633405639,0.822,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Astra,0.006,https://andonlabs.com/evals/blueprint-bench-2,
+gpt-6.2-sol_unknown,0.5704989154013016,0.802,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol,0.006,https://andonlabs.com/evals/blueprint-bench-2,

@@ -17,6 +17,15 @@ gemini-4-argon_medium,0.985,2026-10-13,Google DeepMind,United States of America,
 gemini-4-argon_high,0.985,2026-10-13,Google DeepMind,United States of America,,,Gemini 4 Argon (High),,https://arcprize.org/leaderboard,,,recguygHYW2l1K4Gz
 claude-fable-5-2_xhigh,0.985,2026-11-09,Anthropic,United States of America,,,Claude Fable 5.2 (XHigh),,https://arcprize.org/leaderboard,,,rec9xXHJBtfLXV7Rm
 gemini-4-carbon_medium,0.985,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon (Medium),,https://arcprize.org/leaderboard,,,recbFDEBFtELUJG2Z
+gpt-6.2-astra_max,0.985,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Astra (Max),,https://arcprize.org/leaderboard,,,recDQ7UwQFp2TVlBg
+gpt-6.2-astra_high,0.985,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Astra (High),,https://arcprize.org/leaderboard,,,recPMNCTNzanJ0cCD
+gpt-6.2-astra_xhigh,0.985,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Astra (XHigh),,https://arcprize.org/leaderboard,,,recW9NqL7WdllJANW
+gpt-6.2-astra_low,0.985,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Astra (Low),,https://arcprize.org/leaderboard,,,recZHI3YBsgtvhxiy
+gpt-6.2-astra_medium,0.985,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Astra (Medium),,https://arcprize.org/leaderboard,,,recwbqKpI7cGwtBaT
+gemini-4-hydrogen_xhigh,0.985,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen (XHigh),,https://arcprize.org/leaderboard,,,recLBeNBbrIIGzQ16
+gemini-4-hydrogen_high,0.985,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen (High),,https://arcprize.org/leaderboard,,,recoSAqiIgiNWSaih
+gemini-4-neon_medium,0.985,2026-11-18,Google DeepMind,United States of America,,,Gemini 4 Neon (Medium),,https://arcprize.org/leaderboard,,,rec1r5vx5wRkiSwVL
+gemini-4-neon_low,0.985,2026-11-18,Google DeepMind,United States of America,,,Gemini 4 Neon (Low),,https://arcprize.org/leaderboard,,,recOgDu2MhNiMvVHJ
 gemini-3.1-pro-preview,0.98,2026-02-19,Google DeepMind,United States of America,,,Gemini 3.1 Pro (Preview),0.5223,ARC Prize Leaderboard,https://arcprize.org/leaderboard,,recVzc3uOYbFmIWtV
 gpt-5.6-sol_xhigh,0.975,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Sol (xHigh),0.4,https://arcprize.org/leaderboard,,,recrNPlnXllOt0Hvg
 claude-opus-5_max,0.975,2026-07-24,Anthropic,United States of America,,,Claude Opus 5 (High),,https://arcprize.org/leaderboard,,,recSq1VCkt6IwLBGs
@@ -40,7 +49,10 @@ claude-fable-5-2_max,0.975,2026-11-09,Anthropic,United States of America,,,Claud
 claude-fable-5-2_medium,0.975,2026-11-09,Anthropic,United States of America,,,Claude Fable 5.2 (Medium),,https://arcprize.org/leaderboard,,,recLHViTF7CVGh2Qm
 claude-fable-5-2_high,0.975,2026-11-09,Anthropic,United States of America,,,Claude Fable 5.2 (High),,https://arcprize.org/leaderboard,,,recxAnhBWNNgfzekL
 gemini-4-carbon_high,0.975,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon (High),,https://arcprize.org/leaderboard,,,reckSpVRX0QX6WSPD
+gpt-6.2-sol_max,0.975,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol (Max),,https://arcprize.org/leaderboard,,,reccYb71RSEeyeLZJ
+gpt-6.2-sol_high,0.975,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol (High),,https://arcprize.org/leaderboard,,,recdc7ct93FlQChTR
 gpt-5.6-sol_high,0.97,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Sol (High),0.3,https://arcprize.org/leaderboard,,,recCdwY3IG6HNCGGJ
+gpt-6.2-sol_xhigh,0.97,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol (XHigh),,https://arcprize.org/leaderboard,,,rec0dhaPi60soJwBy
 gpt-5.5-pro_high,0.965,2026-04-23,OpenAI,United States of America,,,GPT-5.5 Pro (High),4.53,https://arcprize.org/leaderboard,,,recl8K2yYdGuM18Vy
 gpt-5.6-sol_max,0.965,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Sol (Max),0.54,https://arcprize.org/leaderboard,,,recQ2TSIxubhoK4nZ
 gpt-5.6-terra_max,0.965,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Terra (Max),0.55,https://arcprize.org/leaderboard,,,recabQE8jIZy7XTnk
@@ -58,6 +70,7 @@ inkling-2-small_xhigh,0.965,2026-11-05,Thinking Machines,United States of Americ
 
 
 Hardware quantity is at least 2048, which was the count used for the RL run.",Inkling 2 Small (XHigh),,https://arcprize.org/leaderboard,,,recW8Oi5PyiBstjGX
+gemini-4-neon_high,0.965,2026-11-18,Google DeepMind,United States of America,,,Gemini 4 Neon (High),,https://arcprize.org/leaderboard,,,recQvr4gN1MVcttWO
 ,0.96,,,,,,Gemini 3 Deep Think (2/26),13.62,,,,recTh8A2nzouwtoS4
 gemini-3-deep-think-preview,0.96,2026-02-12,Google DeepMind,United States of America,,,Gemini 3 Deep Think (2/26),,https://arcprize.org/leaderboard,,,recB6y5fhltz222iF
 claude-fable-5-1_high,0.96,2026-09-01,Anthropic,United States of America,,,Claude Fable 5.1 (High),,https://arcprize.org/leaderboard,,,rec6sj6eIQNzR0HJq
@@ -65,6 +78,7 @@ claude-fable-5_high,0.9550000000000001,2026-06-09,Anthropic,United States of Ame
 gemini-3.7-flash_high,0.9550000000000001,2026-08-13,Google DeepMind,United States of America,,,Gemini 3.7 Flash (High),,https://arcprize.org/leaderboard,,,recsY80edOvxj4oOR
 gpt-6-sol_max,0.9550000000000001,2026-09-22,OpenAI,United States of America,,,GPT-6 Sol (Max),,https://arcprize.org/leaderboard,,,rectIHDdOk1NRtKSn
 gpt-6.1-sol_medium,0.9550000000000001,2026-09-29,OpenAI,United States of America,,,GPT-6.1 Sol (Medium),,https://arcprize.org/leaderboard,,,recrBpf66NQy8mN4T
+gemini-4-hydrogen_medium,0.9550000000000001,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen (Medium),,https://arcprize.org/leaderboard,,,recw5vsuFu7GpgLGM
 gpt-5.5_xhigh,0.9500000000000001,2026-04-23,OpenAI,United States of America,,,GPT-5.5 (xHigh),0.73,https://arcprize.org/leaderboard,,,recAosypqreZ8jmIT
 gpt-5.5-pro_xhigh,0.9500000000000001,2026-04-23,OpenAI,United States of America,,,GPT-5.5 Pro (xHigh),4.52,https://arcprize.org/leaderboard,,,recrLBN8ncVRXcY2G
 gpt-5.5-pro_xhigh,0.9500000000000001,2026-04-23,OpenAI,United States of America,,,GPT-5.5 Pro (XHigh),,https://arcprize.org/leaderboard,,,rec9O8ndiJV4IzmHu
@@ -80,6 +94,7 @@ deepseek-v4.1-flash_max,0.9450000000000001,2026-09-09,DeepSeek,China,4.32e+24,"(
 ",DeepSeek V4.1 Flash (Max),,https://arcprize.org/leaderboard,,,rec03PZkQa0xvTemg
 deepseek-v4.1-flash-1017_high,0.9450000000000001,2026-10-17,DeepSeek,China,,A,DeepSeek V4.1 Flash 1017 (High),,https://arcprize.org/leaderboard,,,recekcid5JP3pqa9K
 claude-fable-5-2_low,0.9450000000000001,2026-11-09,Anthropic,United States of America,,,Claude Fable 5.2 (Low),,https://arcprize.org/leaderboard,,,rec0lA3mF1nxPQOos
+gpt-6.2-sol_medium,0.9450000000000001,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol (Medium),,https://arcprize.org/leaderboard,,,recJKPUzkvBbtD02X
 gpt-5.6-terra_xhigh,0.9400000000000001,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Terra (xHigh),0.26,https://arcprize.org/leaderboard,,,recZAbgf19TPU7sN1
 claude-opus-4-6_120K,0.9400000000000001,2026-02-05,Anthropic,United States of America,,,"Claude Opus 4.6 (120K, High)",,https://arcprize.org/leaderboard,,,recazrzN9UYUSV1iu
 gpt-5.6-terra_xhigh,0.9400000000000001,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Terra (XHigh),,https://arcprize.org/leaderboard,,,recUgeEiFE9fXQL3Z
@@ -153,6 +168,7 @@ deepseek-v4-flash-0731_high,0.87,2026-07-31,DeepSeek,China,2.496e+24,"From https
 6 * 13e9 active parameters * 32e12 tokens = 2.496E24 for pre-training",DeepSeek V4 Flash 0731 (High),,https://arcprize.org/leaderboard,,,rec3H90U0FFYQCSXb
 grok-4.6_xhigh,0.87,2026-08-12,xAI,United States of America,,,Grok 4.6 (XHigh),,https://arcprize.org/leaderboard,,,recs712JyZ2vRzQvO
 grok-4.6_high,0.87,2026-08-12,xAI,United States of America,,,Grok 4.6 (High),,https://arcprize.org/leaderboard,,,recwvQT7NkltiBYPm
+gemini-4-hydrogen_low,0.87,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen (Low),,https://arcprize.org/leaderboard,,,reckqnqn5Uy3SJV8n
 gpt-6-luna_max,0.8666666666666667,2026-09-22,OpenAI,United States of America,,,GPT-6 Luna (Max),,https://arcprize.org/leaderboard,,,recZNbMuT1pjom7Jn
 kimi-k3_high,0.8666666666666666,2026-07-16,Moonshot,China,2.0001e+25,"Based on peer models such as Kimi K2.6 and DeepSeek V4 Pro, plausibly was trained on roughly 30T tokens (likely between 15T and 60T). Using the heuristic that C = 6ND, 30T pretraining tokens would imply ~1.9e25 FLOP. This is a somewhat uncertain estimate (more uncertain than estimates based on disclosed active params and token counts, but comparable to estimates based on disclosed GPU-hours).
 
@@ -173,10 +189,12 @@ grok-4.5_high,0.8567,2026-07-08,xAI,United States of America,,,Grok 4.5 (High),0
 gemini-4-carbon_low,0.855,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon (Low),,https://arcprize.org/leaderboard,,,rec0IyrbM3uN10GSI
 gemini-3.7-flash_low,0.8516666666666666,2026-08-13,Google DeepMind,United States of America,,,Gemini 3.7 Flash (Low),,https://arcprize.org/leaderboard,,,recIL73XKtvNVD7Om
 gemini-3-flash-preview,0.8467,2025-12-17,Google DeepMind,United States of America,,,Gemini 3 Flash Preview (High),0.1743,ARC Prize Leaderboard,https://arcprize.org/leaderboard,,recc51QLAwOR4KjmP
+inkling-2-mini_xhigh,0.845,2026-11-20,Thinking Machines,United States of America,,,Inkling 2 Mini (XHigh),,https://arcprize.org/leaderboard,,,reczBKUVEETO4Y1qh
 inkling-small_xhigh,0.84,2026-07-15,Thinking Machines,United States of America,,,Inkling Small (XHigh),,https://arcprize.org/leaderboard,,,rec19KlLfCM7UpqBJ
 deepseek-v4-flash-0731_low,0.84,2026-07-31,DeepSeek,China,2.496e+24,"From https://api-docs.deepseek.com/updates/: ""DeepSeek-V4-Flash-0731 keeps the same model architecture and size as DeepSeek-V4-Flash-Preview, and was only re-post-trained.""
 
 6 * 13e9 active parameters * 32e12 tokens = 2.496E24 for pre-training",DeepSeek V4 Flash 0731 (Low),,https://arcprize.org/leaderboard,,,recgsyaqI99Ziz4t5
+gpt-6.2-sol_low,0.84,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol (Low),,https://arcprize.org/leaderboard,,,recKHNZuA927JGN77
 gpt-6-sol_medium,0.8366666666666666,2026-09-22,OpenAI,United States of America,,,GPT-6 Sol (Medium),,https://arcprize.org/leaderboard,,,recQm0cv8CM03fnzk
 gemini-3.6-flash_medium,0.8316666666666666,2026-07-21,Google DeepMind,United States of America,,,Gemini 3.6 Flash (Medium),,https://arcprize.org/leaderboard,,,reczMZaXZ861qN6Hg
 claude-haiku-5-5_high,0.8150000000000001,2026-10-07,Anthropic,United States of America,,,Claude Haiku 5.5 (High),,https://arcprize.org/leaderboard,,,reczdLUkMttxTvtM9

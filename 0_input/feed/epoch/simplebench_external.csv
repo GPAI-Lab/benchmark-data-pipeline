@@ -1,7 +1,9 @@
 Model version,Score (AVG@5),Release date,Organization,Country,Training compute (FLOP),Training compute notes,Source,Source link (site from table),Notes,id
 claude-fable-5-2_unknown,0.9490000000000001,2026-11-09,Anthropic,United States of America,,,https://simple-bench.com/,,,recN3mZP1yRX5gFSK
+gemini-4-neon_unknown,0.9440000000000001,2026-11-18,Google DeepMind,United States of America,,,https://simple-bench.com/,,,recbPninPo45f6Vpe
 gemini-4-carbon_unknown,0.9259999999999999,2026-11-10,Google DeepMind,United States of America,,,https://simple-bench.com/,,,recU9rQyUS6sy1xC5
 gemini-4-argon_unknown,0.917,2026-10-13,Google DeepMind,United States of America,,,https://simple-bench.com/,,,recH0IFVXmo0dBpeA
+gemini-4-hydrogen_unknown,0.917,2026-11-12,Google DeepMind,United States of America,,,https://simple-bench.com/,,,recYJOfpfFlmcNJXt
 claude-opus-5-5_unknown,0.8840000000000001,2026-09-22,Anthropic,United States of America,,,https://simple-bench.com/,,,recuBLiEEJqdQ4TYm
 claude-fable-5-1_unknown,0.866,2026-09-01,Anthropic,United States of America,,,https://simple-bench.com/,,,recbHeicSjfR8H2d0
 gpt-6-astra_promax,0.865,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
@@ -18,6 +20,8 @@ claude-fable-5_max,0.8190000000000001,2026-06-09,Anthropic,United States of Amer
 muse-spark-1.3_unknown,0.818,2026-09-02,Meta AI,United States of America,,,https://simple-bench.com/,,,reclm8RIH7ET2FdN3
 claude-opus-5_unknown,0.8059999999999999,2026-07-24,Anthropic,United States of America,,,https://lmcouncil.ai/benchmarks,,,recrn9TfQ9EAU0tm6
 gemini-3.1-pro-preview,0.7959999999999999,2026-02-19,Google DeepMind,United States of America,,,https://lmcouncil.ai/benchmarks,https://simple-bench.com/,,recgewVkDueXvkVnM
+gpt-6.2-astra_promax,0.792,2026-11-17,OpenAI,United States of America,,,https://simple-bench.com/,,,rec4tFw65PnV16Am8
+gpt-6.2-astra_unknown,0.773,2026-11-17,OpenAI,United States of America,,,https://simple-bench.com/,,,recNJbGgE2NzeWWcx
 gpt-5.5-pro_unknown,0.7690000000000001,2026-04-23,OpenAI,United States of America,,,https://lmcouncil.ai/benchmarks,https://lmcouncil.ai/benchmarks,,recCDyGH0xqsGV5P3
 gpt-5.5-pro_high,0.7690000000000001,2026-04-23,OpenAI,United States of America,,,SimpleBench Leaderboard,,,recjW01mLP3BOi97I
 gemini-3.5-flash_unknown,0.767,2026-05-19,Google DeepMind,United States of America,,,SimpleBench Leaderboard,,,recT00msMRRERjlhG
@@ -33,6 +37,7 @@ gpt-5.6-sol_proxhigh,0.7170000000000001,2026-07-09,OpenAI,United States of Ameri
 gpt-5.6-sol_prounknown,0.717,2026-07-09,OpenAI,United States of America,,,SimpleBench Leaderboard,,,recF9cVAXsbbbYZfc
 qwen3.7-max,0.7040000000000001,2026-05-19,Alibaba,China,,,SimpleBench Leaderboard,,,recoFFvBl4kIhe27W
 grok-4.5_unknown,0.7000000000000001,2026-07-08,xAI,United States of America,,,https://lmcouncil.ai/benchmarks,,,recvoyWD46brAhdsp
+gpt-6.2-sol_unknown,0.6990000000000001,2026-11-17,OpenAI,United States of America,,,https://simple-bench.com/,,,recQbyyitfCkdzIAQ
 gpt-5.5_unknown,0.6900000000000001,2026-04-23,OpenAI,United States of America,,,https://lmcouncil.ai/benchmarks,https://lmcouncil.ai/benchmarks,,recjiKXnBPSb5IusO
 claude-opus-4-6,0.6759999999999999,2026-02-05,Anthropic,United States of America,,,https://lmcouncil.ai/benchmarks,https://simple-bench.com/,,rec730nvcPbPg0QuS
 deepseek-v4.1-flash_unknown,0.667,2026-09-09,DeepSeek,China,4.32e+24,"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP

@@ -56,6 +56,10 @@ SEAL_TABLE = {
     # Both SWE-Bench Pro pages carry the Public and the Private table (benchmarks excluded today).
     'swe_bench_pro_public':          'Public',
     'swe_bench_pro_private':         'Private',
+    # Both PRBench pages carry the Finance and the Legal table since late November 2026
+    # (benchmarks excluded today): each page reads its own.
+    'prbench-finance':               'Finance',
+    'prbench-legal':                 'Legal',
 }
 
 # Boards set aside, with the reason.
@@ -75,6 +79,11 @@ _SCORE_SCALE = 100  # scores are published on 100
 BOARD_URL = "https://labs.scale.com/leaderboard/{}"
 
 
+# Scalar keys a table may carry between its `label` and its `entries` (Scale added
+# `"absoluteScale": false` in late November 2026, which emptied the boards read by label).
+_SCALAR_KEYS = r'(?:\s*"\w+"\s*:\s*(?:true|false|null|-?[\d.eE+-]+|"(?:[^"\\]|\\.)*")\s*,)*'
+
+
 def _page_text(html: str) -> str:
     """The page's data: the Next.js streaming chunks, decoded and joined."""
     decoded = []
@@ -89,8 +98,8 @@ def _page_text(html: str) -> str:
 def table_labels(html: str) -> list[str]:
     """The labels of the page's labelled tables (`{"key": ..., "label": ..., "entries": [...]}`),
     in page order: more than one means the board is split into variants."""
-    return re.findall(r'"label"\s*:\s*("(?:[^"\\]|\\.)*")\s*,\s*"entries"\s*:\s*\[\s*\{\s*"model"',
-                      _page_text(html))
+    return re.findall(r'"label"\s*:\s*("(?:[^"\\]|\\.)*")\s*,' + _SCALAR_KEYS
+                      + r'\s*"entries"\s*:\s*\[\s*\{\s*"model"', _page_text(html))
 
 
 def seal_entries(html: str, label: str | tuple[str, ...] | None = None) -> list[dict]:
@@ -128,7 +137,8 @@ def seal_entries(html: str, label: str | tuple[str, ...] | None = None) -> list[
         if arr and isinstance(arr[0], dict) and "model" in arr[0]:
             arrays.append(arr)
             if label is not None and re.search(r'"label"\s*:\s*' + re.escape(json.dumps(label))
-                                               + r'\s*,\s*$', text[max(0, m.start() - 200):m.start()]):
+                                               + r'\s*,' + _SCALAR_KEYS + r'\s*$',
+                                               text[max(0, m.start() - 300):m.start()]):
                 labelled.append(arr)
     if label is not None:
         return max(labelled, key=len) if labelled else []

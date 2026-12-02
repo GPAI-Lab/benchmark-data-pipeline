@@ -39,7 +39,7 @@ beam-1.0_medium,Beam 1.0,2026-10-05,Beam 1.0 (medium),Reflection,United States o
 beam-1.0_unknown,Beam 1.0,2026-10-05,Beam 1.0 (unknown),Reflection,United States of America,Open weights (unrestricted),3.2844e+24
 beam-1.0_xhigh,Beam 1.0,2026-10-05,Beam 1.0 (xhigh),Reflection,United States of America,Open weights (unrestricted),3.2844e+24
 blip2-opt-2.7b,BLIP-2 (Q-Former),2023-02-06,,Salesforce Research,United States of America,Open weights (unrestricted),1.20000000001e+21
-bloom,BLOOM-176B,2022-07-06,,"Hugging Face,BigScience","United States of America,France",Open weights (restricted use),3.65664e+23
+bloom,BLOOM-176B,2022-07-06,,"Hugging Face,BigScience","France,United States of America",Open weights (restricted use),3.65664e+23
 ByteVideoLLM-14B,ByteVideoLLM-14B,2024-10-13,,,,,
 c4ai-command-a-03-2025,Cohere Command A,2025-03-13,,Cohere,Canada,Open weights (non-commercial),
 c4ai-command-r-08-2024,c4ai-command-r-08-2024,2024-08-30,,,,,
@@ -338,7 +338,7 @@ deepseek-v4.1-flash-1017_medium,DeepSeek V4.1 Flash 1017,2026-10-17,DeepSeek V4.
 deepseek-v4.1-flash-1017_none,DeepSeek V4.1 Flash 1017,2026-10-17,DeepSeek V4.1 Flash 1017 (none),DeepSeek,China,Open weights (unrestricted),
 deepseek-v4.1-flash-1017_unknown,DeepSeek V4.1 Flash 1017,2026-10-17,DeepSeek V4.1 Flash 1017 (unknown),DeepSeek,China,Open weights (unrestricted),
 deepseek/deepseek-v3.2,DeepSeek-V3.2,2025-12-01,DeepSeek-V3.2 (Thinking; Novita),DeepSeek,China,Open weights (unrestricted),4.2e+24
-devstral-small-2505,Devstral Small,2025-05-21,,"Mistral AI,All Hands AI","United States of America,France",Open weights (unrestricted),
+devstral-small-2505,Devstral Small,2025-05-21,,"Mistral AI,All Hands AI","France,United States of America",Open weights (unrestricted),
 devstral-small-2512,Devstral Small 2,2025-12-09,Devstral Small 2,Mistral AI,France,Open weights (unrestricted),
 dolly-v2-12b,Dolly 2.0-12b,2023-04-11,,Databricks,United States of America,Open weights (unrestricted),
 doubao-pro-32k,Doubao-pro,2024-10-28,,ByteDance,China,API access,2.505e+25
@@ -369,7 +369,7 @@ doubao-seed-evolving_none,Doubao Seed Evolving (Nov 2026),2026-11-02,"Doubao See
 doubao-seed-evolving_unknown,Doubao Seed Evolving (Nov 2026),2026-11-02,"Doubao Seed Evolving (Nov 2026, unknown)",ByteDance,China,API access,
 Dracarys2-72B-Instruct,Dracarys2-72B-Instruct,2024-09-30,,,,,
 Dracarys2-Llama-3.1-70B-Instruct,Dracarys2-Llama-3.1-70B-Instruct,2024-08-14,,,,,
-Eurus-2-7B-PRIME,Eurus-2-7B-PRIME,2024-12-31,,"Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute","China,United States of America",Open weights (unrestricted),4.01915904e+20
+Eurus-2-7B-PRIME,Eurus-2-7B-PRIME,2024-12-31,,"Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute","United States of America,China",Open weights (unrestricted),4.01915904e+20
 EXAONE-Deep-32B,EXAONE Deep 32B,2025-03-18,,LG AI Research,South Korea,Open weights (non-commercial),1.26e+24
 falcon-7b,Falcon-7B,2023-04-24,,Technology Innovation Institute,United Arab Emirates,Open weights (unrestricted),6.3e+22
 falcon-11b,Falcon 2 11B,2024-05-09,Falcon 2-11B,Technology Innovation Institute,United Arab Emirates,Open weights (restricted use),3.6e+23
@@ -482,6 +482,11 @@ gemini-4-hydrogen_low,Gemini 4 Hydrogen,2026-11-12,Gemini 4 Hydrogen (low),Googl
 gemini-4-hydrogen_medium,Gemini 4 Hydrogen,2026-11-12,Gemini 4 Hydrogen (medium),Google DeepMind,United States of America,API access,
 gemini-4-hydrogen_unknown,Gemini 4 Hydrogen,2026-11-12,Gemini 4 Hydrogen (unknown),Google DeepMind,United States of America,API access,
 gemini-4-hydrogen_xhigh,Gemini 4 Hydrogen,2026-11-12,Gemini 4 Hydrogen (xhigh),Google DeepMind,United States of America,API access,
+gemini-4-neon_high,Gemini 4 Neon,2026-11-18,Gemini 4 Neon (high),Google DeepMind,United States of America,API access,
+gemini-4-neon_low,Gemini 4 Neon,2026-11-18,Gemini 4 Neon (low),Google DeepMind,United States of America,API access,
+gemini-4-neon_medium,Gemini 4 Neon,2026-11-18,Gemini 4 Neon (medium),Google DeepMind,United States of America,API access,
+gemini-4-neon_unknown,Gemini 4 Neon,2026-11-18,Gemini 4 Neon (unknown),Google DeepMind,United States of America,API access,
+gemini-4-neon_xhigh,Gemini 4 Neon,2026-11-18,Gemini 4 Neon (xhigh),Google DeepMind,United States of America,API access,
 gemini-exp-1206,Gemini 2.0 Flash (Dec 2024),2024-12-06,,"Google DeepMind,Google",United States of America,API access,
 gemini-robotics-er-1.5-preview,gemini-robotics-er-1.5-preview,2025-09-26,,,,,
 gemini-robotics-er-1.6-preview,Gemini Robotics-ER 1.6,2026-04-14,Gemini Robotics-ER 1.6 Preview,Google,United States of America,API access,
@@ -698,14 +703,20 @@ gpt-6.1-terra_medium,GPT-6.1 Terra,2026-10-26,GPT-6.1 Terra (medium),OpenAI,Unit
 gpt-6.1-terra_none,GPT-6.1 Terra,2026-10-26,GPT-6.1 Terra (none),OpenAI,United States of America,API access,
 gpt-6.1-terra_unknown,GPT-6.1 Terra,2026-10-26,GPT-6.1 Terra (unknown thinking),OpenAI,United States of America,API access,
 gpt-6.1-terra_xhigh,GPT-6.1 Terra,2026-10-26,GPT-6.1 Terra (xhigh),OpenAI,United States of America,API access,
+gpt-6.2-astra_high,GPT-6.2 Astra,2026-11-17,GPT-6.2 Astra (high),OpenAI,United States of America,API access,
+gpt-6.2-astra_low,GPT-6.2 Astra,2026-11-17,GPT-6.2 Astra (low),OpenAI,United States of America,API access,
 gpt-6.2-astra_max,GPT-6.2 Astra,2026-11-17,GPT-6.2 Astra (max),OpenAI,United States of America,API access,
+gpt-6.2-astra_medium,GPT-6.2 Astra,2026-11-17,GPT-6.2 Astra (medium),OpenAI,United States of America,API access,
+gpt-6.2-astra_promax,GPT-6.2 Astra,2026-11-17,"GPT-6.2 Astra (pro, max)",OpenAI,United States of America,API access,
+gpt-6.2-astra_unknown,GPT-6.2 Astra,2026-11-17,GPT-6.2 Astra (unknown thinking),OpenAI,United States of America,API access,
+gpt-6.2-astra_xhigh,GPT-6.2 Astra,2026-11-17,GPT-6.2 Astra (xhigh),OpenAI,United States of America,API access,
 gpt-6.2-sol_high,GPT-6.2 Sol,2026-11-17,GPT-6.2 Sol (high),OpenAI,United States of America,API access,
 gpt-6.2-sol_low,GPT-6.2 Sol,2026-11-17,GPT-6.2 Sol (low),OpenAI,United States of America,API access,
 gpt-6.2-sol_max,GPT-6.2 Sol,2026-11-17,GPT-6.2 Sol (max),OpenAI,United States of America,API access,
 gpt-6.2-sol_medium,GPT-6.2 Sol,2026-11-17,GPT-6.2 Sol (medium),OpenAI,United States of America,API access,
 gpt-6.2-sol_unknown,GPT-6.2 Sol,2026-11-17,GPT-6.2 Sol (unknown thinking),OpenAI,United States of America,API access,
 gpt-6.2-sol_xhigh,GPT-6.2 Sol,2026-11-17,GPT-6.2 Sol (xhigh),OpenAI,United States of America,API access,
-gpt-j-6b,GPT-J-6B,2021-08-05,,"EleutherAI,LAION","United States of America,Germany",Open weights (unrestricted),1.5e+22
+gpt-j-6b,GPT-J-6B,2021-08-05,,"EleutherAI,LAION","Germany,United States of America",Open weights (unrestricted),1.5e+22
 gpt-neo-2.7B,GPT-Neo-2.7B,2021-03-30,,EleutherAI,United States of America,Open weights (unrestricted),7.9e+21
 gpt-neox-20b,GPT-NeoX-20B,2022-04-07,,EleutherAI,United States of America,Open weights (unrestricted),9.31627008e+22
 gpt-oss-20b,gpt-oss-20b,2025-08-05,,OpenAI,United States of America,Open weights (unrestricted),5.49e+23
@@ -770,6 +781,12 @@ Inflection-1,Inflection-1,2023-06-22,,Inflection AI,United States of America,Hos
 Inkling,Inkling,2026-07-15,Inkling,Thinking Machines,United States of America,Open weights (unrestricted),1.1e+25
 Inkling_high,Inkling,2026-07-15,Inkling (high),Thinking Machines,United States of America,Open weights (unrestricted),1.1e+25
 Inkling_xhigh,Inkling,2026-07-15,Inkling (xhigh),Thinking Machines,United States of America,Open weights (unrestricted),1.1e+25
+inkling-2-mini_high,Inkling 2 Mini,2026-11-20,Inkling 2 Mini (high),Thinking Machines,United States of America,Open weights (unrestricted),
+inkling-2-mini_low,Inkling 2 Mini,2026-11-20,Inkling 2 Mini (low),Thinking Machines,United States of America,Open weights (unrestricted),
+inkling-2-mini_medium,Inkling 2 Mini,2026-11-20,Inkling 2 Mini (medium),Thinking Machines,United States of America,Open weights (unrestricted),
+inkling-2-mini_minimal,Inkling 2 Mini,2026-11-20,Inkling 2 Mini (minimal),Thinking Machines,United States of America,Open weights (unrestricted),
+inkling-2-mini_unknown,Inkling 2 Mini,2026-11-20,Inkling 2 Mini (unknown),Thinking Machines,United States of America,Open weights (unrestricted),
+inkling-2-mini_xhigh,Inkling 2 Mini,2026-11-20,Inkling 2 Mini (xhigh),Thinking Machines,United States of America,Open weights (unrestricted),
 inkling-2-small_unknown,Inkling 2 Small,2026-11-05,Inkling 2 Small (unknown),Thinking Machines,United States of America,Open weights (unrestricted),2.13418e+23
 inkling-2-small_xhigh,Inkling 2 Small,2026-11-05,Inkling 2 Small (xhigh),Thinking Machines,United States of America,Open weights (unrestricted),2.13418e+23
 inkling-small,Inkling-Small,2026-07-15,Inkling Small,Thinking Machines,United States of America,Open weights (unrestricted),
@@ -789,7 +806,7 @@ internlm-chat-20b,internlm-chat-20b,2023-09-17,,,,,
 InternVL-Chat-V1-5,InternVL-Chat-V1-5,2024-04-18,,,,,
 InternVL-Chat-ViT-6B-Vicuna-7B,InternVL-Chat-ViT-6B-Vicuna-7B,2023-12-25,,,,,
 InternVL-Chat-ViT-6B-Vicuna-13B,InternVL-Chat-ViT-6B-Vicuna-13B,2024-08-16,,,,,
-InternVL2_5-78B,InternVL2_5-78B,2024-12-06,,"Shanghai AI Lab,SenseTime,Tsinghua University,Nanjing University,Fudan University,Chinese University of Hong Kong (CUHK),Shanghai Jiao Tong University","China,Hong Kong",Open weights (restricted use),
+InternVL2_5-78B,InternVL2_5-78B,2024-12-06,,"Shanghai AI Lab,SenseTime,Tsinghua University,Nanjing University,Fudan University,Chinese University of Hong Kong (CUHK),Shanghai Jiao Tong University","Hong Kong,China",Open weights (restricted use),
 InternVL2-40B,InternVL2-40B,2024-07-08,,Shanghai AI Lab,China,Open weights (unrestricted),
 jev-1.14.0,Jev,2026-10-14,Jev 1.14,TypeSafe.ai,United States of America,API access,
 kangaroo,kangaroo,2024-11-13,,,,,
@@ -1169,6 +1186,11 @@ qwen3.8-max_unknown,Qwen 3.8 Max,2026-08-02,Qwen3.8 Max (unknown),Alibaba,China,
 qwen3.8-max_xhigh,Qwen 3.8 Max,2026-08-02,Qwen3.8 Max (xhigh),Alibaba,China,API access,
 qwen3.8-max-0902_unknown,Qwen3.8 Max (0902),2026-09-01,Qwen3.8 Max (0902) (unknown),Alibaba,China,API access,
 qwen3.8-max-0902_xhigh,Qwen3.8 Max (0902),2026-09-01,Qwen3.8 Max (0902) (xhigh),Alibaba,China,API access,
+qwen4-max_high,Qwen4-Max,2026-11-16,Qwen4-Max (high),Alibaba,China,API access,
+qwen4-max_low,Qwen4-Max,2026-11-16,Qwen4-Max (low),Alibaba,China,API access,
+qwen4-max_none,Qwen4-Max,2026-11-16,Qwen4-Max (none),Alibaba,China,API access,
+qwen4-max_unknown,Qwen4-Max,2026-11-16,Qwen4-Max (unknown),Alibaba,China,API access,
+qwen4-max_xhigh,Qwen4-Max,2026-11-16,Qwen4-Max (xhigh),Alibaba,China,API access,
 QwQ-32B,QwQ-32B,2025-03-05,,Alibaba,China,Open weights (unrestricted),3.51e+24
 QwQ-32B (16K thinking),QwQ-32B,2025-03-05,,Alibaba,China,Open weights (unrestricted),3.51e+24
 QwQ-32B-Preview,QwQ-32B-Preview,2024-11-28,,Alibaba,China,Open weights (unrestricted),3.51e+24
@@ -1186,6 +1208,11 @@ s1-32B,s1,2025-01-14,,"Stanford University,University of Washington,Allen Instit
 seed-1.6,Doubao-Seed-1.6,2025-06-11,Doubao-Seed-1.6 (thinking),ByteDance,China,API access,
 seed-1.6_none,Doubao-Seed-1.6,2025-06-11,Doubao-Seed-1.6 (no thinking),ByteDance,China,API access,
 seed-1.6_unknown,Doubao-Seed-1.6,2025-06-11,Doubao-Seed-1.6 (unknown),ByteDance,China,API access,
+seed-1.8_high,Doubao Seed 1.8,2025-12-18,Doubao Seed 1.8 (high),ByteDance,China,API access,
+seed-1.8_low,Doubao Seed 1.8,2025-12-18,Doubao Seed 1.8 (low),ByteDance,China,API access,
+seed-1.8_medium,Doubao Seed 1.8,2025-12-18,Doubao Seed 1.8 (medium),ByteDance,China,API access,
+seed-1.8_minimal,Doubao Seed 1.8,2025-12-18,Doubao Seed 1.8 (minimal),ByteDance,China,API access,
+seed-1.8_unknown,Doubao Seed 1.8,2025-12-18,Doubao Seed 1.8 (unknown),ByteDance,China,API access,
 seed-oss-36b-instruct,seed-oss-36b-instruct,2025-08-20,,,,,
 sharegpt4video-8b,sharegpt4video-8b,2024-05-27,,,,,
 SliME-Llama3-8B,SliME-Llama3-8B,2024-06-02,,,,,
