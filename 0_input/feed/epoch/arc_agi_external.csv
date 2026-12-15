@@ -92,7 +92,7 @@ gpt-5.4-pro-2026-03-05_xhigh,0.9450000000000001,2026-03-05,OpenAI,United States 
 claude-fable-5-1_medium,0.9450000000000001,2026-09-01,Anthropic,United States of America,,,Claude Fable 5.1 (Medium),,https://arcprize.org/leaderboard,,,rec3AzR8j5g4enMwx
 deepseek-v4.1-flash_max,0.9450000000000001,2026-09-09,DeepSeek,China,4.32e+24,"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP
 ",DeepSeek V4.1 Flash (Max),,https://arcprize.org/leaderboard,,,rec03PZkQa0xvTemg
-deepseek-v4.1-flash-1017_high,0.9450000000000001,2026-10-17,DeepSeek,China,,A,DeepSeek V4.1 Flash 1017 (High),,https://arcprize.org/leaderboard,,,recekcid5JP3pqa9K
+deepseek-v4.1-flash-1017_high,0.9450000000000001,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,DeepSeek V4.1 Flash 1017 (High),,https://arcprize.org/leaderboard,,,recekcid5JP3pqa9K
 claude-fable-5-2_low,0.9450000000000001,2026-11-09,Anthropic,United States of America,,,Claude Fable 5.2 (Low),,https://arcprize.org/leaderboard,,,rec0lA3mF1nxPQOos
 gpt-6.2-sol_medium,0.9450000000000001,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol (Medium),,https://arcprize.org/leaderboard,,,recJKPUzkvBbtD02X
 gpt-5.6-terra_xhigh,0.9400000000000001,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Terra (xHigh),0.26,https://arcprize.org/leaderboard,,,recZAbgf19TPU7sN1
@@ -104,7 +104,7 @@ gpt-5.4-2026-03-05_xhigh,0.9367000000000001,2026-03-05,OpenAI,United States of A
 claude-opus-4-7_high,0.935,2026-04-16,Anthropic,United States of America,,,Claude Opus 4.7 (High),1.41,,,,recsAZge7JFpmZUCV
 claude-opus-4-7_high,0.935,2026-04-16,Anthropic,United States of America,,,Claude 4.7 (High),,https://arcprize.org/leaderboard,,,recGPGem5qYI7gRl4
 gpt-6.1-sol_low,0.935,2026-09-29,OpenAI,United States of America,,,GPT-6.1 Sol (Low),,https://arcprize.org/leaderboard,,,recumwttgXcWDbT5w
-deepseek-v4.1-flash-1017_max,0.935,2026-10-17,DeepSeek,China,,A,DeepSeek V4.1 Flash 1017 (Max),,https://arcprize.org/leaderboard,,,rectlq2FfZ6wgFgwo
+deepseek-v4.1-flash-1017_max,0.935,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,DeepSeek V4.1 Flash 1017 (Max),,https://arcprize.org/leaderboard,,,rectlq2FfZ6wgFgwo
 claude-opus-4-6_120K,0.93,2026-02-05,Anthropic,United States of America,,,"Claude Opus 4.6 (120K, Max)",,https://arcprize.org/leaderboard,,,recM43lOIaRtUf1mn
 gpt-5.4-2026-03-05_high,0.9267000000000001,2026-03-05,OpenAI,United States of America,,,GPT-5.4 (High),0.37,,,,recggD3Y6D88kSVaH
 gpt-6-sol_xhigh,0.9266666666666666,2026-09-22,OpenAI,United States of America,,,GPT-6 Sol (XHigh),,https://arcprize.org/leaderboard,,,recsCTOwUeAFAOimV
@@ -120,7 +120,7 @@ claude-opus-4-6_120K,0.92,2026-02-05,Anthropic,United States of America,,,"Claud
 claude-opus-4-7_max,0.92,2026-04-16,Anthropic,United States of America,,,Claude 4.7 (Max),,https://arcprize.org/leaderboard,,,rec0Zi0OrdC9mEo7f
 claude-sonnet-5-5_high,0.92,2026-09-28,Anthropic,United States of America,,,Claude Sonnet 5.5 (High),,https://arcprize.org/leaderboard,,,rec4YxsA76vMi6HeI
 claude-opus-4-8_medium,0.915,2026-05-28,Anthropic,United States of America,,,Claude Opus 4.8 (Medium),0.9115,https://arcprize.org/leaderboard,,,recOGBDeWlb8DCkFv
-deepseek-v4.1-flash-1017_low,0.915,2026-10-17,DeepSeek,China,,A,DeepSeek V4.1 Flash 1017 (Low),,https://arcprize.org/leaderboard,,,recs4bRzWCI5sqJNL
+deepseek-v4.1-flash-1017_low,0.915,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,DeepSeek V4.1 Flash 1017 (Low),,https://arcprize.org/leaderboard,,,recs4bRzWCI5sqJNL
 gemini-3.6-flash_high,0.9116666666666666,2026-07-21,Google DeepMind,United States of America,,,Gemini 3.6 Flash (High),,https://arcprize.org/leaderboard,,,recwFpri94sXuU76A
 gemini-3.7-flash_medium,0.9116666666666666,2026-08-13,Google DeepMind,United States of America,,,Gemini 3.7 Flash (Medium),,https://arcprize.org/leaderboard,,,recfGdSHF9DQEv10q
 claude-opus-4-7_low,0.91,2026-04-16,Anthropic,United States of America,,,Claude 4.7 (Low),0.76,https://arcprize.org/leaderboard,,,recQXzhqc6WDcJWp6
@@ -442,7 +442,7 @@ https://docs.google.com/document/d/1V2jIk365LnhH4WDoCw5dYJjZr1Htw8IHaK1noMf5Y48/
 magistral-medium-2506,0.0591,2025-06-10,Mistral AI,France,,,Magistral Medium,0.108,,,,recq9HDi3QWg3tymY
 gpt-5.1-2025-11-13_none,0.058300000000000005,2025-11-13,OpenAI,United States of America,,"Almost certainly > 1e25
 ","GPT-5.1 (Thinking, None)",0.0338,,,,recvFAXe18z3JQjOe
-deepseek-v4.1-flash-1017_none,0.05666666666666667,2026-10-17,DeepSeek,China,,A,DeepSeek V4.1 Flash 1017 (None),,https://arcprize.org/leaderboard,,,recFmnjnet9YbEfpj
+deepseek-v4.1-flash-1017_none,0.05666666666666667,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,DeepSeek V4.1 Flash 1017 (None),,https://arcprize.org/leaderboard,,,recFmnjnet9YbEfpj
 gpt-4.1-2025-04-14,0.055,2025-04-14,OpenAI,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,GPT-4.1,0.039,ARC Prize Leaderboard,https://arcprize.org/leaderboard,,rec3x5nkdnWzgTzeC
 grok-3,0.055,2025-04-09,xAI,United States of America,3.5e+26,"Estimate based on a cluster of 80,000 H100s per the xai website and an estimated training time of approximately three months.
 

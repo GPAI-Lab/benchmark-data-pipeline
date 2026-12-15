@@ -38,6 +38,7 @@ LIVE_TASK_SPEC = {
 
 # Tasks set aside, with the reason.
 LIVE_TASK_SKIP = {
+    'EBR-bench (before practice)':           "EBR-bench's score before the practice phase, on the same runs; Epoch keeps it out of the ECI. One series per benchmark: the EBR-bench task is kept (2026-12-15)",
     'FrontierMath-2025-02-28-Public':        '10-problem public split; the information would be manufactured by the clip at the bounds',
     'FrontierMath-Tier-4-2025-07-01-Public': '2-problem public split; only 3 distinct values',
     'SimpleQA Verified (anti-abstention)':   'protocol variant of SimpleQA Verified (abstention disallowed), same items; one series per benchmark',

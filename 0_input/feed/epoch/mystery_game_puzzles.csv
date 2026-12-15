@@ -1,4 +1,14 @@
 Model version,mean_score,Best score (across scorers),Release date,Organization,Country,Training compute (FLOP),Training compute notes,stderr,Log viewer,Logs,Started at,id
+gpt-6.3-astra_max,0.97,0.97,2026-12-11,OpenAI,United States of America,,,0.01714466079977653,,,2026-12-12T16:44:15.000Z,KHJs76o9j2A3T6LN8ufyqj
+muse-ember-1.1_max,0.33,0.33,2026-12-08,Meta AI,United States of America,,,0.04725815626252608,,,2026-12-11T09:39:06.000Z,VfedwCWFqXCyvNsVSKsfue
+gemma-4-31B-it-self-hosted,0.11,0.11,2026-04-02,Google DeepMind,United States of America,,,0.031446603773522014,,,2026-12-10T22:47:43.000Z,JHzK6PDuzmgGWLnjj9UQC9
+hy4-fp8-modal_high,0.38,0.38,2026-11-04,Tencent,China,,"Not estimated: no pretraining token count, hardware, or training time disclosed in HF model card. System card PDF may have them but could not be read by automated fetch.",0.04878317312145633,,,2026-12-09T22:57:20.000Z,4gePc8GkkHGB3R8RZJoJwM
+Qwen4-35B-A3B_xhigh,0.26,0.26,2026-12-04,Alibaba,China,,,0.0440844002276808,,,2026-12-08T21:56:48.000Z,7HpKVXiuy3WL6Ea6i7xuQT
+flint,0.09,0.09,2026-10-21,Recursive,,,,0.02876234912646613,,,2026-12-03T20:09:02.000Z,TgcY72tnqsPdfHAEokETeC
+flint-int4-gguf,0.13,0.13,2026-10-21,Recursive,,,,0.03379976689896311,,,2026-12-03T19:45:27.000Z,GQd9T6W62u9QPtaPBLRYLG
+glm-5.4_max,0.43,0.43,2026-11-23,Z.ai (Zhipu AI),China,,,0.0497569851956243,,,2026-12-03T16:41:52.000Z,HG9zJiQg8vf4vhQUt2DF5y
+Ergo,0.41,0.41,2026-12-01,Amazon,United States of America,,,0.04943110704237103,,,2026-12-02T13:30:17.000Z,RmNZHmtYQnqtBn4ChmKA72
+qwen3.8-27b_xhigh,0.17,0.17,2026-08-14,Alibaba,China,,,0.03775251680686369,,,2026-12-01T16:20:27.000Z,6LRyGTbPSwzBVx6afbWKDm
 gpt-6.2-sol_max,0.93,0.93,2026-11-17,OpenAI,United States of America,,,0.02564323999762428,,,2026-11-27T20:58:34.000Z,m32RDVeTqTBFgagpQpz826
 qwen4-max_xhigh,0.36,0.36,2026-11-16,Alibaba,China,,,0.048241815132442176,,,2026-11-20T18:07:43.000Z,8simJX6sBUqgsZDwjw3o68
 gemini-4-neon_xhigh,0.85,0.85,2026-11-18,Google DeepMind,United States of America,,,0.03588702812826367,,,2026-11-19T21:24:50.000Z,mJRYugfe4i489xxrkjRLtK
@@ -21,7 +31,7 @@ For post-training, RL involved 162.5 billion output tokens during rollouts for R
 MFU is reported against bf16 spec, but report mentions FP8 in the pretraining without clarifying the primary format.",0.04020151261036849,,,2026-11-02T13:47:17.000Z,bsKLyeEUqxgEFd9ZV6PfSx
 gpt-6.2-astra_max,0.95,0.95,2026-11-17,OpenAI,United States of America,,,0.021904291355759033,,,2026-10-27T18:46:38.000Z,D4NL69H6YLLnWHWPasQrBR
 gpt-6.1-terra_max,0.74,0.74,2026-10-26,OpenAI,United States of America,,,0.04408440022768081,,,2026-10-26T20:00:37.000Z,Q4Sr4fBBypw9WQDkuk9RMN
-deepseek-v4.1-flash-1017_max,0.49,0.49,2026-10-17,DeepSeek,China,,A,0.05024183937956914,,,2026-10-19T22:39:00.000Z,GLNTwoU6njn58DbPF9cbxb
+deepseek-v4.1-flash-1017_max,0.49,0.49,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,0.05024183937956914,,,2026-10-19T22:39:00.000Z,GLNTwoU6njn58DbPF9cbxb
 muse-wonder-1.0_max,0.51,0.51,2026-10-12,Meta AI,United States of America,,,0.05024183937956913,,,2026-10-14T16:17:18.000Z,gmscEuzbtZeUeFUFZMZiAV
 mistral-large-4-0_high,0.17,0.17,2026-10-06,Mistral AI,France,1.24e+25,"From tech report: ""Mistral Large 4 was pretrained on 3,840 NVIDIA GB200 GPUs in a Mistral data center near Paris.
 Our internal training stack is built on PyTorch and CUDA. Pretraining took 45 days, or about 4.15 million GPU-hours, with a model FLOPs utilization (MFU) of 36% and a goodput of 94.1%. Webmeasure MFU against peak hardware BF16 FLOP/s, include matrix-multiplication and attention

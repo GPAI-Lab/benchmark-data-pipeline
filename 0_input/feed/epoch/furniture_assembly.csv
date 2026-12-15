@@ -1,4 +1,10 @@
 Model version,mean_score,Best score (across scorers),Release date,Organization,Country,Training compute (FLOP),Training compute notes,stderr,Log viewer,Logs,Started at,id
+gpt-6.3-astra_max,0.8916666666666667,0.8916666666666667,2026-12-11,OpenAI,United States of America,,,0.03958054554560084,,,2026-12-11T23:07:10.000Z,Y6mYeUHY3FT4Nhjjd6sRtc
+muse-ember-1.1_max,0.525,0.525,2026-12-08,Meta AI,United States of America,,,0.06446761548504555,,,2026-12-10T22:55:19.000Z,XS7idP6Wiiqx7NexLxmER4
+hy4-fp8-modal_high,0.39166666666666666,0.39166666666666666,2026-11-04,Tencent,China,,"Not estimated: no pretraining token count, hardware, or training time disclosed in HF model card. System card PDF may have them but could not be read by automated fetch.",0.06185876325418332,,,2026-12-10T05:25:10.000Z,3CtyMaade57gKmHdSa4fkv
+Qwen4-35B-A3B_xhigh,0.2916666666666667,0.2916666666666667,2026-12-04,Alibaba,China,,,0.0585749636393263,,,2026-12-08T21:46:43.000Z,3RCeYgRG2KGKor2PbrrUzG
+glm-5.4_max,0.23333333333333334,0.23333333333333334,2026-11-23,Z.ai (Zhipu AI),China,,,0.05376590116477416,,,2026-12-03T16:42:04.000Z,XXmgPUoYCR4wfao87v8Fmo
+qwen3.8-27b_xhigh,0.15,0.15,2026-08-14,Alibaba,China,,,0.04494189594687161,,,2026-12-01T16:20:35.000Z,LV2z7yNMmdoaDrKUABQdiK
 inkling-2-mini_xhigh,0.175,0.175,2026-11-20,Thinking Machines,United States of America,,,0.048748460789839625,,,2026-12-01T15:48:07.000Z,gvUq8yZQshp46c9sQAHwtK
 gpt-6.2-sol_max,0.9083333333333333,0.9083333333333333,2026-11-17,OpenAI,United States of America,,,0.03661462665551036,,,2026-11-27T20:58:30.000Z,93DuzfVqt2cCFSshduufMX
 qwen4-max_xhigh,0.3416666666666667,0.3416666666666667,2026-11-16,Alibaba,China,,,0.06000431560123094,,,2026-11-20T18:07:55.000Z,kMmqVC2ykQbP458ZheJkuv
@@ -62,7 +68,7 @@ claude-opus-5_max,0.6083333333333333,0.6083333333333333,2026-07-24,Anthropic,Uni
 claude-opus-4-8_max,0.425,0.425,2026-05-28,Anthropic,United States of America,,,0.06380695638890652,,,2026-09-10T20:23:25.000Z,mTRwnGKK2QWHrovdPrrMbJ
 claude-opus-4-7_max,0.3333333333333333,0.3333333333333333,2026-04-16,Anthropic,United States of America,,,0.06137164119322156,,,2026-09-10T20:23:16.000Z,NPkiPtHFjjYvdXoG2LLg7A
 claude-opus-4-6_max,0.2833333333333333,0.2833333333333333,2026-02-05,Anthropic,United States of America,,,0.05866531842313124,,,2026-09-10T20:22:53.000Z,4Jq9M5CbuWMyxRHHxavMwA
-claude-opus-4-5-20251101_64K,0.2833333333333333,0.2833333333333333,2025-11-24,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,0.05866531842313124,,,2026-09-10T20:22:43.000Z,E3gZb5amR7rcoRkqUGeQRG
+claude-opus-4-5-20251101_60K,0.2833333333333333,0.2833333333333333,2025-11-24,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,0.05866531842313124,,,2026-09-10T20:22:43.000Z,E3gZb5amR7rcoRkqUGeQRG
 gpt-5.6-luna_max,0.425,0.425,2026-07-09,OpenAI,United States of America,,,0.06380695638890652,,,2026-09-10T20:22:42.000Z,UPAoeCG9AhQYyxCGc8C7Eq
 gpt-6-astra_max,0.8,0.8,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
 

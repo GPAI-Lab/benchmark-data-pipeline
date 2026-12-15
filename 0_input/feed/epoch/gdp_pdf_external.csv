@@ -44,3 +44,4 @@ gemini-4-neon_high,0.534,2026-11-18,Google DeepMind,United States of America,,,G
 claude-fable-5-2_max,0.518,2026-11-09,Anthropic,United States of America,,,Claude Fable 5.2 (Adaptive/Max),Anthropic,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,,recxPAyOJSNi0XNn0
 gpt-6.2-astra_max,0.49200000000000005,2026-11-17,OpenAI,United States of America,,,GPT 6.2 Astra (Max reasoning),OpenAI,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,,recEQg4tW6YOLQBjZ
 gpt-6.2-sol_max,0.488,2026-11-17,OpenAI,United States of America,,,GPT 6.2 Sol (Max reasoning),OpenAI,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,,recbtTCv0lWsW1eIv
+gpt-6.3-astra_max,0.5529999999999999,2026-12-11,OpenAI,United States of America,,,GPT 6.3 Astra (Max reasoning),OpenAI,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,,rec7S3W72THn1gHrW

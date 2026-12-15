@@ -1,4 +1,6 @@
 Model version,mean_score,Best score (across scorers),Release date,Organization,Country,Training compute (FLOP),Training compute notes,stderr,Log viewer,Logs,Started at,id
+gpt-6.3-astra_max,1.0,1.0,2026-12-11,OpenAI,United States of America,,,0.0,,,2026-12-11T23:12:07.000Z,hdqPtpHmN8xhsy9xxHyKVy
+hy4-fp8-modal_high,0.42857142857142855,0.42857142857142855,2026-11-04,Tencent,China,,"Not estimated: no pretraining token count, hardware, or training time disclosed in HF model card. System card PDF may have them but could not be read by automated fetch.",0.02608202654786506,,,2026-12-10T05:24:41.000Z,UaY3FEV9kNZNecBvi7pq6n
 gpt-6.2-sol_max,0.6761904761904762,0.6761904761904762,2026-11-17,OpenAI,United States of America,,,0.027766437594501422,,,2026-11-27T21:00:17.000Z,ji8jgMXrA6Qi5xb3kLBcy9
 qwen4-max_xhigh,0.39999999999999997,0.39999999999999997,2026-11-16,Alibaba,China,,,0.02857142857142857,,,2026-11-21T20:39:13.000Z,ABXhrAyb7iy97kejN8U5jr
 gemini-4-neon_xhigh,0.980952380952381,0.980952380952381,2026-11-18,Google DeepMind,United States of America,,,0.011664236870396099,,,2026-11-19T22:21:33.000Z,GZkNcLrqhgysFJgkGAofNw
@@ -48,8 +50,8 @@ gpt-5.2-2025-12-11_xhigh,0.230159,0.230159,2025-12-11,OpenAI,United States of Am
 qwen3.7-max,0.09523809523809523,0.09523809523809523,2026-05-19,Alibaba,China,,,,,,2026-06-25T01:53:10.000Z,YJY5Dm2gEioHP2ExmTadqG
 gpt-5.4-2026-03-05_xhigh,0.253968,0.253968,2026-03-05,OpenAI,United States of America,,,,,,2026-06-25T01:47:13.000Z,RNXPxRZ4vMiwbspiqETy8B
 gemini-3.5-flash_high,0.047619047619047616,0.047619047619047616,2026-05-19,Google DeepMind,United States of America,,,,,,2026-06-25T01:46:45.000Z,7QDCZBGyG6w6BxE3gw6Gbv
-claude-opus-4-5-20251101_128K,0.14285714285714285,0.14285714285714285,2025-11-24,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,,,,2026-06-25T01:45:41.000Z,eTTktoMp5sTthdSqVkLTST
+claude-opus-4-5-20251101_48K,0.14285714285714285,0.14285714285714285,2025-11-24,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,,,,2026-06-25T01:45:41.000Z,eTTktoMp5sTthdSqVkLTST
 kimi-k2.6,0.023809523809523808,0.023809523809523808,2026-04-20,Moonshot,China,,,,,,2026-06-25T01:44:03.000Z,QwcSB4hQADcMNQg7EXmaGP
-claude-sonnet-4-5-20250929,0.023809523809523808,0.023809523809523808,2025-09-29,Anthropic,United States of America,,,,,,2026-06-25T01:43:43.000Z,cUQEu2ysx4CcVJHi9KtzjQ
-claude-opus-4-1-20250805,0.079365,0.079365,2025-08-05,Anthropic,United States of America,,,,,,2026-06-25T01:43:14.000Z,NMncsmkDVG6ZmNufPxNs2m
+claude-sonnet-4-5-20250929_48K,0.023809523809523808,0.023809523809523808,2025-09-29,Anthropic,United States of America,,,,,,2026-06-25T01:43:43.000Z,cUQEu2ysx4CcVJHi9KtzjQ
+claude-opus-4-1-20250805_24K,0.079365,0.079365,2025-08-05,Anthropic,United States of America,,,,,,2026-06-25T01:43:14.000Z,NMncsmkDVG6ZmNufPxNs2m
 gemini-3.1-pro-preview,0.14285714285714285,0.14285714285714285,2026-02-19,Google DeepMind,United States of America,,,,,,2026-06-25T01:42:49.000Z,GYNraPqbBYhqqAyhYzJfQ7

@@ -89,7 +89,7 @@ inkling-2-small_xhigh,0.8166666666666668,2026-11-05,Thinking Machines,United Sta
 Hardware quantity is at least 2048, which was the count used for the RL run.",Inkling 2 Small (XHigh),,,recYWcludiINkAj6d
 claude-fable-5-1_low,0.7833333333333333,2026-09-01,Anthropic,United States of America,,,Claude Fable 5.1 (Low),,,recgGXbNz9PP5hyy2
 gpt-6-sol_xhigh,0.7805555555555556,2026-09-22,OpenAI,United States of America,,,GPT-6 Sol (XHigh),,,recaxpOe7WYYOhEHv
-deepseek-v4.1-flash-1017_max,0.7805555555555556,2026-10-17,DeepSeek,China,,A,DeepSeek V4.1 Flash 1017 (Max),,,rec9NCKuywR6qBoJK
+deepseek-v4.1-flash-1017_max,0.7805555555555556,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,DeepSeek V4.1 Flash 1017 (Max),,,rec9NCKuywR6qBoJK
 gemini-3.8-flash_low,0.775,2026-09-02,Google DeepMind,United States of America,,,Gemini 3.8 Flash (Low),,,rec2uPyplc1lZ8CVH
 gemini-3.1-pro-preview,0.771,2026-02-19,Google DeepMind,United States of America,,,Gemini 3.1 Pro (Preview,0.9622,,recqiypjdc93Zi185
 gemini-3.1-pro-preview,0.7708,2026-02-19,Google DeepMind,United States of America,,,Gemini 3.1 Pro (Preview),0.9622,,recbE2tiH9D8MeBaF
@@ -101,7 +101,7 @@ gpt-5.6-terra_xhigh,0.7417,2026-07-09,OpenAI,United States of America,,,GPT-5.6 
 gpt-5.6-terra_xhigh,0.7417,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Terra (XHigh),,,recU58jwAC2hZugaR
 gpt-5.4-2026-03-05_xhigh,0.7395,2026-03-05,OpenAI,United States of America,,,GPT-5.4 (xHigh),1.52,,receOCJkifwiw4KJD
 gpt-5.4-2026-03-05_xhigh,0.7395,2026-03-05,OpenAI,United States of America,,,GPT-5.4 (XHigh),,,recfpKIv4dsidnQCJ
-deepseek-v4.1-flash-1017_low,0.7361111111111112,2026-10-17,DeepSeek,China,,A,DeepSeek V4.1 Flash 1017 (Low),,,recD4KDkVs2d7BZCu
+deepseek-v4.1-flash-1017_low,0.7361111111111112,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,DeepSeek V4.1 Flash 1017 (Low),,,recD4KDkVs2d7BZCu
 deepseek-v4.1-flash_max,0.7291666666666666,2026-09-09,DeepSeek,China,4.32e+24,"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP
 ",DeepSeek V4.1 Flash (Max),,,rec8JvXW85spVMfgN
 gemini-3.5-flash_high,0.7208,2026-05-19,Google DeepMind,United States of America,,,Gemini 3.5 Flash (High),0.8503,,recTdKZ1IRjGsKQDv
@@ -112,7 +112,7 @@ claude-opus-5-5_low,0.7013888888888891,2026-09-22,Anthropic,United States of Ame
 claude-opus-4-6_120K,0.6917,2026-02-05,Anthropic,United States of America,,,"Claude Opus 4.6 (120K, High)",,,recudCqZO2yzH6CbV
 gpt-6-sol_high,0.6888888888888888,2026-09-22,OpenAI,United States of America,,,GPT-6 Sol (High),,,recd2qURgAkummpTb
 claude-opus-4-6_120K,0.6875,2026-02-05,Anthropic,United States of America,,,"Claude Opus 4.6 (120K, Max)",,,recZU5GRhR5s7GfZQ
-deepseek-v4.1-flash-1017_high,0.6861111111111113,2026-10-17,DeepSeek,China,,A,DeepSeek V4.1 Flash 1017 (High),,,recY4v2mzQ9GJNQlK
+deepseek-v4.1-flash-1017_high,0.6861111111111113,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,DeepSeek V4.1 Flash 1017 (High),,,recY4v2mzQ9GJNQlK
 claude-opus-4-7_high,0.6833,2026-04-16,Anthropic,United States of America,,,Claude 4.7 (High),,,recvk5AeE5Go58i7M
 claude-opus-4-7_high,0.683,2026-04-16,Anthropic,United States of America,,,Claude Opus 4.7 (High),3.17,,recPv91tJnBXcqcnw
 gpt-5.4-2026-03-05_high,0.675,2026-03-05,OpenAI,United States of America,,,GPT-5.4 (High),1.02,,recSSPRQPLhYElikJ
@@ -349,7 +349,7 @@ claude-sonnet-4-20250514_8K,0.0212,2025-05-22,Anthropic,United States of America
 deepseek-v4-flash-0731_none,0.020833333333333332,2026-07-31,DeepSeek,China,2.496e+24,"From https://api-docs.deepseek.com/updates/: ""DeepSeek-V4-Flash-0731 keeps the same model architecture and size as DeepSeek-V4-Flash-Preview, and was only re-post-trained.""
 
 6 * 13e9 active parameters * 32e12 tokens = 2.496E24 for pre-training",DeepSeek V4 Flash 0731 (None),,,recNIbGpTiROaJXNN
-deepseek-v4.1-flash-1017_none,0.020833333333333332,2026-10-17,DeepSeek,China,,A,DeepSeek V4.1 Flash 1017 (None),,,reclJO3ciVSnMtOx9
+deepseek-v4.1-flash-1017_none,0.020833333333333332,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,DeepSeek V4.1 Flash 1017 (None),,,reclJO3ciVSnMtOx9
 o3-mini-2025-01-31_medium,0.020800000000000003,2025-01-31,OpenAI,United States of America,,"We can’t make a precise estimate, but seems unlikely to exceed 10^25 FLOP. We think active parameter count is 10-30B. This would require >55T tokens to reach 10^25 FLOP at the large size, i.e. well beyond 10x overtraining relative to Chinchilla.",o3-mini (Medium),0.2843,,rec3DBzjmVooH06Du
 o3-pro-2025-06-10_low,0.020500000000000004,2025-06-10,OpenAI,United States of America,,,o3-Pro (Low),2.2293,,recOPdwHvGY12QF3a
 o3-2025-04-16_low,0.0199,2025-04-16,OpenAI,United States of America,,,o3 (Low),0.2343,,recQRWOdhT4RaKHDF

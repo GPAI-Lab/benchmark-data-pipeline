@@ -1,7 +1,11 @@
 Model version,mean_score,Best score (across scorers),Release date,Organization,Country,Training compute (FLOP),Training compute notes,stderr,Log viewer,Logs,Started at,id
+gpt-6.3-astra_max,0.3088235294117647,0.3088235294117647,2026-12-11,OpenAI,United States of America,,,0.05644328246764861,,,2026-12-12T10:02:51.000Z,01a269b4-94cd-723a-b0c3-a95c32da48f7
+gpt-6.2-sol_max,0.11764705882352941,0.11764705882352941,2026-11-17,OpenAI,United States of America,,,0.03936174147754152,,,2026-11-27T21:12:38.000Z,g62sol-max-bloom68-7rz0k9uqp1959ugo
+gpt-6.1-terra_max,0.014705882352941176,0.014705882352941176,2026-10-26,OpenAI,United States of America,,,0.014705882352941176,,,2026-11-27T14:01:11.000Z,gpt61terra-max-bloom68-nr8hceuxgxgjuec9
 gemini-4-neon_xhigh,0.07352941176470588,0.07352941176470588,2026-11-18,Google DeepMind,United States of America,,,0.03188665499421401,,,2026-11-20T20:15:40.000Z,gem4neon-xh-bloom68-72owyabc3jtrx646
 gemini-4-hydrogen_xhigh,0.029411764705882353,0.029411764705882353,2026-11-12,Google DeepMind,United States of America,,,0.020641471370515793,,,2026-11-19T08:15:59.000Z,gem4hydrogen-xh-bloom68-4xocsoq6ac9ylwg4
 gemini-4-carbon_high,0.0294,0.0294,2026-11-10,Google DeepMind,United States of America,,,0.0206,,,2026-11-07T03:14:00.000Z,dQsbXWwGRriSS42sDsjQw6
+claude-fable-5-2_max,0.029411764705882353,0.029411764705882353,2026-11-09,Anthropic,United States of America,,,0.020641471370515793,,,2026-11-06T22:22:20.000Z,bloom68-fable52-max-fixup-0p4ltj2uinh0u864
 gpt-6.2-astra_max,0.10294117647058823,0.10294117647058823,2026-11-17,OpenAI,United States of America,,,0.03712509925760679,,,2026-10-28T19:06:00.000Z,b68p-ep-01-hownocyynwpj07cl
 gemini-4-argon_high,0.014705882352941176,0.014705882352941176,2026-10-13,Google DeepMind,United States of America,,,0.014705882352941176,,,2026-10-20T17:29:42.000Z,bloom68-nhb6jkzaqrdr7pf8
 claude-sonnet-5-5_max,0.029,0.029,2026-09-28,Anthropic,United States of America,,,0.021,,,2026-10-08T13:40:19.965Z,bloom68-0ov6a268920re3sz

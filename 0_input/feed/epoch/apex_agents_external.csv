@@ -4,12 +4,13 @@ gemini-4-neon_xhigh,0.8290000000000001,2026-11-18,Google DeepMind,United States 
 gemini-4-neon_high,0.8270000000000001,2026-11-18,Google DeepMind,United States of America,,,Gemini 4 Neon (High),4.6,0.888,3.6,,rec0gHY2LSfDKLVDo
 gemini-4-argon_unknown,0.8240000000000001,2026-10-13,Google DeepMind,United States of America,,,Gemini 4 Argon,4.3,0.8740000000000001,3.3,,recythOL2ifqR8nCk
 claude-fable-5-2_unknown,0.8009999999999999,2026-11-09,Anthropic,United States of America,,,Fable 5.2,4.7,0.876,3.5,,recmFuByjziezsQSg
+gpt-6.3-astra_unknown,0.799,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra,4.6,0.8890000000000001,3.2,,recXMA7Ua1pKiGU5E
 gemini-4-hydrogen_unknown,0.78,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen,4.8,0.84,4.0,,recfzAt5lQ5OslWod
 claude-sonnet-5-5_max,0.755,2026-09-28,Anthropic,United States of America,,,Sonnet 5.5 [claude-sonnet-5-5],4.7,0.8370000000000001,3.6,,recwsmBXqLEgJjkrE
 claude-opus-5-5_max,0.735,2026-09-22,Anthropic,United States of America,,,Opus 5.5 [claude-opus-5-5],4.9,0.813,4.0,,rec6TErVzXnuNRUoV
 gpt-6.2-astra_max,0.7220000000000001,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Astra,5.2,0.8390000000000001,3.6,,recsqgjVWEICCIkzD
 grok-4.7_unknown,0.7000000000000001,2026-09-21,xAI,United States of America,,,Grok 4.7,5.1,0.804,4.0,,recMu2uHBeJH8IVe8
-deepseek-v4.1-flash-1017_max,0.698,2026-10-17,DeepSeek,China,,A,DeepSeek-V4.1-Flash-1017,4.9,0.794,3.9,,rec4h0kAzxLz00RFT
+deepseek-v4.1-flash-1017_max,0.698,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,DeepSeek-V4.1-Flash-1017,4.9,0.794,3.9,,rec4h0kAzxLz00RFT
 claude-fable-5-1_unknown,0.6859999999999999,2026-09-01,Anthropic,United States of America,,,Fable 5.1 [claude-fable-5.1],4.9,0.7709999999999999,4.3,,reciHu2R0cgIa9tz3
 gpt-6.1-terra_max,0.6829999999999999,2026-10-26,OpenAI,United States of America,,,GPT-6.1 Terra,5.2,0.793,4.1,,recbZ5jYnCHQNhXed
 gemini-3.7-flash_unknown,0.6779999999999999,2026-08-13,Google DeepMind,United States of America,,,Gemini 3.7 Flash,5.1,0.794,3.8,,recW38cKLjAptrWAQ

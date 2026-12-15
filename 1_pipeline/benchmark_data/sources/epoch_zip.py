@@ -33,6 +33,7 @@ FILE_SPEC = {
     'cl_bench_life_external.csv':         ('CL-bench Life', 'Overall', 1.0),
     'common_sense_qa_2_external.csv':     ('CSQA2', 'Score', 1.0),
     'critpt_external.csv':                ('CritPt', 'Accuracy', 1.0),
+    'critpt_v2_external.csv':             ('CritPt v2', 'Accuracy', 1.0),
     'cursorbench_external.csv':           ('CursorBench', 'Score', 1.0),
     'cybench_external.csv':               ('Cybench', 'Unguided % Solved', 1.0),
     'deepresearchbench_external.csv':     ('DeepResearch Bench', 'Average score', 1.0),

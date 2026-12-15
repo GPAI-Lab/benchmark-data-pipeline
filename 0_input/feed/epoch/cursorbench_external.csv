@@ -52,3 +52,8 @@ muse-spark-1.3_low,0.275,Low,1.13,20673,58,2026-09-02,Meta AI,United States of A
 gemini-4-hydrogen_low,0.239,Low,0.28,10497,22,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen Low,51,https://cursor.com/cursorbench,
 gpt-5.6-sol_low,0.23,Low,0.98,5206,22,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Sol Low,52,https://cursor.com/cursorbench,
 muse-spark-1.3_minimal,0.21300000000000002,,0.69,12789,42,2026-09-02,Meta AI,United States of America,,,Muse Spark 1.3 Minimal,53,https://cursor.com/cursorbench,
+gpt-6.3-astra_max,0.677,Max,11.36,57249,86,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra Max,1,https://cursor.com/cursorbench,
+gpt-6.3-astra_xhigh,0.644,Extra High,6.49,22159,60,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra Extra High,4,https://cursor.com/cursorbench,
+gpt-6.3-astra_high,0.621,High,4.27,15757,50,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra High,8,https://cursor.com/cursorbench,
+gpt-6.3-astra_medium,0.5650000000000001,Medium,1.86,7355,37,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra Medium,21,https://cursor.com/cursorbench,
+gpt-6.3-astra_low,0.445,Low,0.71,2948,33,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra Low,49,https://cursor.com/cursorbench,

@@ -1,4 +1,5 @@
 Model version,mean_score,Best score (across scorers),Release date,Organization,Country,Training compute (FLOP),Training compute notes,stderr,Log viewer,Logs,Started at,id
+gpt-6.3-astra_max,0.6833333333333333,0.6833333333333333,2026-12-11,OpenAI,United States of America,,,0.06056078175067057,,,2026-12-12T09:44:26.000Z,steambench-sts1-a20h-ef687b081b1e4c3b
 gpt-6.2-sol_max,0.18333333333333332,0.18333333333333332,2026-11-17,OpenAI,United States of America,,,0.05037523978531015,,,2026-11-27T21:16:37.601Z,steambench-sts1-a20h-4e1523d64122f613
 gemini-4-neon_xhigh,0.5166666666666667,0.5166666666666667,2026-11-18,Google DeepMind,United States of America,,,0.06505828185300302,,,2026-11-23T22:00:59.036Z,steambench-sts1-a20h-397ab5111bed8238
 qwen4-max_xhigh,0.0,0.0,2026-11-16,Alibaba,China,,,0.0,,,2026-11-23T14:59:17.419Z,steambench-sts1-a20h-d254f3abf608da56
