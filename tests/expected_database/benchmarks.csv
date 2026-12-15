@@ -23,7 +23,7 @@ cb799dbb-6fe0-5de6-aea1-2cf67f6aba7d,CAISI Cybench,Cyber,0.0,1.0,public,2025-09-
 f7699f86-75b2-5577-b099-db5d196f5d1f,CTI-REALM,Cyber,0.0,,public,2026-03-13
 bcc82df3-ba50-5b07-886a-5445900945d5,CadEval,Multimodal Understanding,0.0,,public,2025-04-22
 7053140b-f184-51c7-9e62-f2a80b6bf774,Chess Puzzles,General Reasoning,0.0496,,private,2025-12-10
-437fedf2-e8d4-594c-904f-825dfe7e9e7a,CritPt,Domain Specific Questions,0.0,,semi_private,2025-09-30
+56668e8c-9366-5cf8-893d-366c6bd0d572,CritPt v2,Domain Specific Questions,0.0,,semi_private,2025-09-30
 c212dd3f-8470-5cd7-bbdb-02fe4fca2e83,CyScenarioBench,Cyber,0.0,,private,2025-12-05
 fd6abe3f-58db-5b9f-8cdd-ace121e13546,Cybench,Cyber,0.0,1.0,public,2024-08-15
 12091151-02cf-518c-bcda-4374a1bf0308,CyberGym,Cyber,0.0,,public,2025-06-03
@@ -76,8 +76,6 @@ f43192c5-0d5d-5ccc-9fb5-9ed1a564be37,MMLU-Pro,Domain Specific Questions,0.1,,pub
 07cea571-1802-51ec-ab0b-9b7cf0fbd149,Mystery Game Puzzles,General Reasoning,0.0922,,private,2026-07-30
 bb413e20-4afc-5bb3-b3aa-cd3d1d4f5a42,NL2Bash,Cyber,0.0,1.0,public,2018-02-25
 8c0e32d8-7d04-527e-97b0-41c4e5260b0e,OEIS Open Lite,Mathematics,0,,open_problems,2026-08-12
-b9ebbe3a-3aea-5306-a334-d3cf42d1db31,OSWorld,Agentic Computer Use,0.0,,public,2024-04-11
-060ceebd-37df-5852-832b-00bf08be0810,OSWorld 2.0,Agentic Computer Use,0.0,,public,2026-06-26
 cc417b11-5486-5d0f-8a3c-21db2f51b772,OTIS Mock AIME 2024-2025,Mathematics,0.001,1.0,public,2024-12-19
 362fe089-970b-5a6d-b539-ab9245f63878,OpenBookQA,Trivia & Commonsense QA,0.25,,public,2018-09-08
 52dbd75e-8f17-5888-a0de-00593c63a0a0,PIQA,Trivia & Commonsense QA,0.5,,public,2019-11-26

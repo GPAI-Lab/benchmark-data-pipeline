@@ -40,7 +40,6 @@ MMLU,Average Human,0.345,MTurk,https://arxiv.org/pdf/2009.03300v3
 MMLU,High School Top Performer,0.898,"The MMLU paper estimates 89.8% from the 95th percentile of takers of the underlying exams, mostly high-school level (AP, SAT, ...): the best students, not domain experts (user decision 2026-09-07).",https://arxiv.org/pdf/2009.03300v3
 MMLU Biology,High School Top Performer,0.898,"The MMLU paper estimates 89.8% from the 95th percentile of takers of the underlying exams, mostly high-school level (AP, SAT, ...): the best students, not domain experts (user decision 2026-09-07).",https://www.rand.org/pubs/research_reports/RRA3797-1.html
 MMLU Chemistry,High School Top Performer,0.898,"The MMLU paper estimates 89.8% from the 95th percentile of takers of the underlying exams, mostly high-school level (AP, SAT, ...): the best students, not domain experts (user decision 2026-09-07).",https://www.rand.org/pubs/research_reports/RRA3797-1.html
-OSWorld,Skilled Generalist,0.724,individuals not familiar with the software,https://arxiv.org/pdf/2404.07972
 OTIS Mock AIME 2024-2025,High School Qualifier,0.53,average score by high school students from the OTIS program (percentage from number of questions answered),https://web.evanchen.cc/exams/sols-OTIS-Mock-AIME-2025.pdf
 OTIS Mock AIME 2024-2025,High School Top Performer,0.93,top scorer from the OTIS program (percentage from number of questions answered),https://web.evanchen.cc/exams/sols-OTIS-Mock-AIME-2025.pdf
 OpenBookQA,Average Human,0.92,probability from random human subjects,https://arxiv.org/pdf/1809.02789

@@ -5,32 +5,22 @@ model_id,benchmark_id,score,stderr,harness,feed,source_label,source_url
 1c922516-3585-503a-8965-2f65aaff0550,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0,0.0,,epoch_live,Epoch AI internal evaluation,
 1cf70785-245b-510b-8464-d402554c7d17,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0441176470588235,0.0250882859853723,,epoch_live,Epoch AI internal evaluation,
 2f004284-f9c4-5ca9-8138-b4c6a80b2ee8,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0,0.0,,epoch_live,Epoch AI internal evaluation,
+3478e142-0558-59b9-803e-8ee1f82825f1,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0147058823529411,0.0147058823529411,,epoch_live,Epoch AI internal evaluation,
 40de7350-1962-5868-b516-5aa074b95815,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0,0.0,,epoch_live,Epoch AI internal evaluation,
 4448d84f-be9f-5480-8495-5d4295b752a6,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0294117647058823,0.0206414713705158,,epoch_live,Epoch AI internal evaluation,
+667390b6-8ccc-5637-a41e-e985eee7520a,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.1176470588235294,0.0393617414775415,,epoch_live,Epoch AI internal evaluation,
 7ad61a8d-abe0-54fc-9343-8d7cd5736683,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0147058823529411,0.0147058823529411,,epoch_live,Epoch AI internal evaluation,
 7c2a63ec-66dc-5a6d-bfa1-2329be4f331f,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0294117647058823,0.0206414713705157,,epoch_live,Epoch AI internal evaluation,
 7d34803c-fd87-5d38-a47c-616d9acac06d,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.1029411764705882,0.0371250992576067,,epoch_live,Epoch AI internal evaluation,
 8a60d544-c61c-5873-8e23-6ab9bb0addbd,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0,0.0,,epoch_live,Epoch AI internal evaluation,
 8a83e82a-0f12-53c7-afff-759fa6ede2f8,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0294,0.0206,,epoch_live,Epoch AI internal evaluation,
+8dce7ae9-4b3e-527e-a6ad-af42ebdd235c,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0294117647058823,0.0206414713705157,,epoch_live,Epoch AI internal evaluation,
 a1daf361-b5e6-5a18-a07c-5d24f089bf4b,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.029,0.021,,epoch_live,Epoch AI internal evaluation,
 b6f978a6-fd4f-581e-ace3-a860f8d75aeb,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0,0.0,,epoch_live,Epoch AI internal evaluation,
 bfa2a7f3-d319-5c0b-9353-eb3682e39257,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0735294117647058,0.031886654994214,,epoch_live,Epoch AI internal evaluation,
 c2c8cb8b-a221-5b54-82e3-3858421e8284,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0294,0.0206,,epoch_live,Epoch AI internal evaluation,
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.3088235294117647,0.0564432824676486,,epoch_live,Epoch AI internal evaluation,
 e570dd31-b940-537b-80d0-f06e0f3aa6f9,01f73b15-9be9-5fde-9b2a-50ff741f4743,0.0,0.0,,epoch_live,Epoch AI internal evaluation,
-00be3a52-982c-51f7-b61e-c39d52e400c5,060ceebd-37df-5852-832b-00bf08be0810,0.046,,,epoch,https://osworld-v2.xlang.ai/,
-063d677b-8efb-5050-b0e2-5510654c05a9,060ceebd-37df-5852-832b-00bf08be0810,0.093,,,epoch,https://osworld-v2.xlang.ai/,
-064d6bba-cf57-5cd0-b569-ab2110036c8c,060ceebd-37df-5852-832b-00bf08be0810,0.3021,,,epoch,https://osworld-v2.xlang.ai/,
-662980f9-93c5-5540-b67f-12f5e574576e,060ceebd-37df-5852-832b-00bf08be0810,0.083,,,epoch,https://osworld-v2.xlang.ai/,
-7a4f74de-840d-56a4-a943-f9cce58c5a52,060ceebd-37df-5852-832b-00bf08be0810,0.0279999999999999,,,epoch,https://osworld-v2.xlang.ai/,
-7b756678-239d-5374-995e-6533d26a3474,060ceebd-37df-5852-832b-00bf08be0810,0.2232,,,epoch,https://osworld-v2.xlang.ai/,
-8a4bbbda-d03a-5b5e-87a5-6e972ec8bdd8,060ceebd-37df-5852-832b-00bf08be0810,0.206,,,epoch,https://osworld-v2.xlang.ai/,
-8a60d544-c61c-5873-8e23-6ab9bb0addbd,060ceebd-37df-5852-832b-00bf08be0810,0.2734,,,epoch,https://osworld-v2.xlang.ai/,
-a94d7bf7-0244-536b-bd58-d1143c4088ac,060ceebd-37df-5852-832b-00bf08be0810,0.2532999999999999,,,epoch,https://osworld-v2.xlang.ai/,
-b6f978a6-fd4f-581e-ace3-a860f8d75aeb,060ceebd-37df-5852-832b-00bf08be0810,0.3143,,,epoch,https://osworld-v2.xlang.ai/,
-c9d1b5c5-bb9f-5deb-9413-5c2011161c1a,060ceebd-37df-5852-832b-00bf08be0810,0.182,,,epoch,https://osworld-v2.xlang.ai/,
-e399bbba-49d5-5333-a78a-6fa4c174504b,060ceebd-37df-5852-832b-00bf08be0810,0.2898,,,epoch,https://osworld-v2.xlang.ai/,
-e570dd31-b940-537b-80d0-f06e0f3aa6f9,060ceebd-37df-5852-832b-00bf08be0810,0.13,,,epoch,https://osworld-v2.xlang.ai/,
-eb4fb400-c4be-55ff-a0bb-49113df198c6,060ceebd-37df-5852-832b-00bf08be0810,0.046,,,epoch,https://osworld-v2.xlang.ai/,
 0467e0f7-4248-522e-9509-dad2d9fc1b10,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.29,0.0456048021572068,,epoch_live,Epoch AI internal evaluation,
 048c4f4e-3821-5f54-bc3f-146cf3df3134,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.14,0.0348735088019777,,epoch_live,Epoch AI internal evaluation,
 063547db-a4f4-55c8-b662-98ee15c51f18,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.32,0.046882617226215,,epoch_live,Epoch AI internal evaluation,
@@ -48,6 +38,7 @@ eb4fb400-c4be-55ff-a0bb-49113df198c6,060ceebd-37df-5852-832b-00bf08be0810,0.046,
 1cf70785-245b-510b-8464-d402554c7d17,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.8,0.0402015126103684,,epoch_live,Epoch AI internal evaluation,
 1d1282c7-31de-572b-b9bc-257193a57117,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.2,0.0402015126103684,,epoch_live,Epoch AI internal evaluation,
 1d5cf778-967c-5e4b-9558-30ff77afc7c0,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.03,0.0171446607997765,,epoch_live,Epoch AI internal evaluation,
+1f15b96d-4f29-553d-9585-cfbd224a8d7b,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.43,0.0497569851956243,,epoch_live,Epoch AI internal evaluation,
 1f50f5b7-b530-5c22-90e8-e4ad83b3afe0,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.14,0.0348735088019777,,epoch_live,Epoch AI internal evaluation,
 272b44d7-d94a-5ab9-a94c-01d3b5fca8cb,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.07,0.0256432399976242,,epoch_live,Epoch AI internal evaluation,
 281e8c94-3fab-56d7-af36-820548397ce3,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.31,0.0464823198711731,,epoch_live,Epoch AI internal evaluation,
@@ -55,6 +46,7 @@ eb4fb400-c4be-55ff-a0bb-49113df198c6,060ceebd-37df-5852-832b-00bf08be0810,0.046,
 2ba31442-ef10-56df-985a-c0b867b6ea77,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.28,0.0451260859854212,,epoch_live,Epoch AI internal evaluation,
 2f004284-f9c4-5ca9-8138-b4c6a80b2ee8,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.52,0.0502116731568678,,epoch_live,Epoch AI internal evaluation,
 30fc97b2-d356-59ed-b282-a86797decc72,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.17,0.0377525168068636,,epoch_live,Epoch AI internal evaluation,
+312baa2c-cebb-5117-82f9-0895388f99f3,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.33,0.047258156262526,,epoch_live,Epoch AI internal evaluation,
 314a22cb-f963-51f4-b969-5f82c4c67bee,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.16,0.036845294917747,,epoch_live,Epoch AI internal evaluation,
 318e1057-09ba-5729-9d62-91d8ff8dc165,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.12,0.032659863237109,,epoch_live,Epoch AI internal evaluation,
 3478e142-0558-59b9-803e-8ee1f82825f1,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.74,0.0440844002276808,,epoch_live,Epoch AI internal evaluation,
@@ -94,6 +86,7 @@ eb4fb400-c4be-55ff-a0bb-49113df198c6,060ceebd-37df-5852-832b-00bf08be0810,0.046,
 69368598-70b2-5736-ad5b-2f8b4df761de,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.29,0.0456048021572068,,epoch_live,Epoch AI internal evaluation,
 6f2cd105-a696-5642-9759-7974bad427f0,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.17,0.0377525168068636,,epoch_live,Epoch AI internal evaluation,
 714d0db5-0da1-5474-a61a-75d12b959ea6,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.1,0.0301511344577763,,epoch_live,Epoch AI internal evaluation,
+71d25803-9a81-5325-8ce1-8377faaefdb2,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.41,0.049431107042371,,epoch_live,Epoch AI internal evaluation,
 7319b511-d3bf-5d03-8195-9ca00e689997,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.38,0.0487831731214563,,epoch_live,Epoch AI internal evaluation,
 7685eee2-ed78-5bb5-bd76-1815afc6ab3f,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.16,0.036845294917747,,epoch_live,Epoch AI internal evaluation,
 782280fe-92fa-5caa-9aa3-91d71a699e89,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.34,0.0476095228569523,,epoch_live,Epoch AI internal evaluation,
@@ -109,6 +102,7 @@ eb4fb400-c4be-55ff-a0bb-49113df198c6,060ceebd-37df-5852-832b-00bf08be0810,0.046,
 82df398f-440d-52b6-8afe-6a663e8d78da,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.12,0.032659863237109,,epoch_live,Epoch AI internal evaluation,
 838e81ab-35da-504e-b566-0d714556aca1,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.2,0.0402015126103684,,epoch_live,Epoch AI internal evaluation,
 842636a2-c26e-527d-b04a-7dc622b7449f,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.09,0.0287623491264661,,epoch_live,Epoch AI internal evaluation,
+84eec5f4-b937-5fbf-b7d5-ec955ad70a87,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.13,0.0337997668989631,,epoch_live,Epoch AI internal evaluation,
 85718c2a-4aea-5b1d-8377-e52a1e078ff8,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.12,0.032659863237109,,epoch_live,Epoch AI internal evaluation,
 8a4bbbda-d03a-5b5e-87a5-6e972ec8bdd8,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.36,0.0482418151324421,,epoch_live,Epoch AI internal evaluation,
 8a60d544-c61c-5873-8e23-6ab9bb0addbd,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.58,0.0496044963748858,,epoch_live,Epoch AI internal evaluation,
@@ -124,12 +118,14 @@ eb4fb400-c4be-55ff-a0bb-49113df198c6,060ceebd-37df-5852-832b-00bf08be0810,0.046,
 90a060e2-e4f8-5e28-b07b-35bd70580164,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.43,0.0497569851956243,,epoch_live,Epoch AI internal evaluation,
 939b3f52-b8d3-52a3-a053-5e7d5603382b,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.09,0.0287623491264661,,epoch_live,Epoch AI internal evaluation,
 93b1574c-80d5-535f-897f-28b64a0eaab8,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.25,0.0435194139889244,,epoch_live,Epoch AI internal evaluation,
+96da90c7-83c7-5cc6-8ae8-42415320208b,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.11,0.031446603773522,,epoch_live,Epoch AI internal evaluation,
 9784593e-a82a-5458-ad18-a2666e0f7454,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.36,0.0482418151324421,,epoch_live,Epoch AI internal evaluation,
 98709b5f-ed78-59d9-adf5-1c37c990c7e2,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.15,0.0358870281282636,,epoch_live,Epoch AI internal evaluation,
 9affe9e9-6b21-5500-b7b7-7e3e56e0e871,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.18,0.0386122919665369,,epoch_live,Epoch AI internal evaluation,
 9d1a843b-0188-5431-8f7e-0187f70ab91b,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.23,0.042295258468165,,epoch_live,Epoch AI internal evaluation,
 9e1dad88-f2f2-5c0e-a0da-4dcce21575e1,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.13,0.0337997668989631,,epoch_live,Epoch AI internal evaluation,
 9e9af03a-6876-5152-8217-61d672d475e6,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.51,0.0502418393795691,,epoch_live,Epoch AI internal evaluation,
+9f15d53a-c6ee-511e-ad11-8bf4a9b75ac5,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.26,0.0440844002276808,,epoch_live,Epoch AI internal evaluation,
 a1daf361-b5e6-5a18-a07c-5d24f089bf4b,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.65,0.0479372485441102,,epoch_live,Epoch AI internal evaluation,
 a3735a58-72bf-5c2e-9d6a-6248f5383462,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.17,0.0377525168068636,,epoch_live,Epoch AI internal evaluation,
 a440b5a2-2106-5b29-8f2c-bd6b54b4dcb1,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.05,0.021904291355759,,epoch_live,Epoch AI internal evaluation,
@@ -141,6 +137,7 @@ b08e24f9-06f1-5ef8-978a-bfc267b8915d,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.0,0.
 b098a367-9a28-5df9-9e51-3110e10b52c3,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.32,0.046882617226215,,epoch_live,Epoch AI internal evaluation,
 b35da3fc-cf68-5251-9b87-93fd08a6347d,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.09,0.0287623491264661,,epoch_live,Epoch AI internal evaluation,
 b6f978a6-fd4f-581e-ace3-a860f8d75aeb,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.59,0.049431107042371,,epoch_live,Epoch AI internal evaluation,
+b7578544-e049-5b72-953a-d85ff2df281f,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.17,0.0377525168068636,,epoch_live,Epoch AI internal evaluation,
 bbd463a7-4c62-522c-9684-ace6f8f6fec4,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.08,0.027265992434429,,epoch_live,Epoch AI internal evaluation,
 bd8c2c09-1ff7-5eb7-88af-af27ff485507,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.23,0.042295258468165,,epoch_live,Epoch AI internal evaluation,
 bde0df97-257e-5185-b67a-18b51cffb082,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.16,0.036845294917747,,epoch_live,Epoch AI internal evaluation,
@@ -150,6 +147,7 @@ c2c8cb8b-a221-5b54-82e3-3858421e8284,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.73,0
 c5a5c3df-a6a3-5969-bf49-b55592753bcc,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.25,0.0435194139889244,,epoch_live,Epoch AI internal evaluation,
 c73f037b-abe0-5d71-80fc-90f7344f17cd,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.07,0.0256432399976242,,epoch_live,Epoch AI internal evaluation,
 c7d872ab-14fa-5875-be5c-76009dd371de,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.16,0.036845294917747,,epoch_live,Epoch AI internal evaluation,
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.97,0.0171446607997765,,epoch_live,Epoch AI internal evaluation,
 c928fb95-ec6c-51b3-89a3-399a087d731f,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.16,0.036845294917747,,epoch_live,Epoch AI internal evaluation,
 c9846f37-0aca-50be-b0a5-7a9aa1463d5c,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.09,0.0287623491264661,,epoch_live,Epoch AI internal evaluation,
 c9d1b5c5-bb9f-5deb-9413-5c2011161c1a,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.28,0.0451260859854212,,epoch_live,Epoch AI internal evaluation,
@@ -162,6 +160,7 @@ d2b66162-2f5e-5f61-9a9c-71af455a4091,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.18,0
 d2e8cac6-7964-5242-84d5-e496c0b2fe89,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.19,0.0394277244403662,,epoch_live,Epoch AI internal evaluation,
 d4d5de40-e4f4-55be-b270-a7ed2853072a,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.07,0.0256432399976242,,epoch_live,Epoch AI internal evaluation,
 d8b8fec6-4a39-5fc6-bde3-19c43acfd37d,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.06,0.0238683256575942,,epoch_live,Epoch AI internal evaluation,
+da3cc009-128d-54ca-8aff-e1b712fc9fef,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.38,0.0487831731214563,,epoch_live,Epoch AI internal evaluation,
 da49c25c-399f-5fe2-ac9a-2e860fd051d9,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.08,0.027265992434429,,epoch_live,Epoch AI internal evaluation,
 dc24ab6b-ec7a-5752-88ae-7cab462b5d84,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.18,0.0386122919665369,,epoch_live,Epoch AI internal evaluation,
 e128116f-96f9-5f94-b845-206a14cc599f,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.37,0.0485236587093909,,epoch_live,Epoch AI internal evaluation,
@@ -170,6 +169,7 @@ e399bbba-49d5-5333-a78a-6fa4c174504b,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.37,0
 e487f2bd-a899-5792-8fd4-4a5d68fdc742,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.15,0.0358870281282636,,epoch_live,Epoch AI internal evaluation,
 e570dd31-b940-537b-80d0-f06e0f3aa6f9,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.56,0.0498887651569858,,epoch_live,Epoch AI internal evaluation,
 e6c7cd5c-aced-5cc7-af38-28efa1a1ae26,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.52,0.0502116731568678,,epoch_live,Epoch AI internal evaluation,
+e72b89fc-06d9-582a-b131-587bb7ccfe69,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.09,0.0287623491264661,,epoch_live,Epoch AI internal evaluation,
 e9eabbc5-20c2-56e6-bbf0-d0143361598e,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.05,0.021904291355759,,epoch_live,Epoch AI internal evaluation,
 ea4730d4-27d4-52e2-a7fe-c5273cb2b4e3,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.25,0.0446404847311566,,epoch_live,Epoch AI internal evaluation,
 eb4fb400-c4be-55ff-a0bb-49113df198c6,07cea571-1802-51ec-ab0b-9b7cf0fbd149,0.18,0.0386122919665369,,epoch_live,Epoch AI internal evaluation,
@@ -343,9 +343,11 @@ f87b6bf9-9171-5467-bcd6-ea744b4c1e38,21b0d275-4fae-5a11-8245-350a5d2153b6,0.4170
 7d34803c-fd87-5d38-a47c-616d9acac06d,2229982b-d7fb-5b45-baab-ee30f496af94,0.6777777777777778,0.1166855615840578,,epoch_live,Epoch AI internal evaluation,
 80732116-ffa5-5aad-85a8-529ec9b01a7e,2229982b-d7fb-5b45-baab-ee30f496af94,0.6333333333333333,0.1069044967649697,,epoch_live,Epoch AI internal evaluation,
 8a4bbbda-d03a-5b5e-87a5-6e972ec8bdd8,2229982b-d7fb-5b45-baab-ee30f496af94,0.6555555555555556,0.1084604463863905,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2Nf4PQvFjvbixGhtQXGQoS.eval
+8a60d544-c61c-5873-8e23-6ab9bb0addbd,2229982b-d7fb-5b45-baab-ee30f496af94,0.5555555555555556,0.1099141881096131,,epoch_live,Epoch AI internal evaluation,
 8a83e82a-0f12-53c7-afff-759fa6ede2f8,2229982b-d7fb-5b45-baab-ee30f496af94,0.9555555555555556,0.0255452014911604,,epoch_live,Epoch AI internal evaluation,
 8b9419f5-3eca-5dc4-9e7f-ee51db004f72,2229982b-d7fb-5b45-baab-ee30f496af94,0.2111111111111111,0.0982204984406665,,epoch_live,Epoch AI internal evaluation,
 8cff9f72-eb66-5eaa-b6d6-88f3d11e190d,2229982b-d7fb-5b45-baab-ee30f496af94,0.7888888888888889,0.0804528628411059,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FifSAAMJA9S73m6pAyRWxUD.eval
+8dce7ae9-4b3e-527e-a6ad-af42ebdd235c,2229982b-d7fb-5b45-baab-ee30f496af94,0.9888888888888888,0.0111111111111111,,epoch_live,Epoch AI internal evaluation,
 8f302dbd-50ab-5d2a-8c46-6275d59d8c90,2229982b-d7fb-5b45-baab-ee30f496af94,0.2333333333333333,0.0809990528391941,,epoch_live,Epoch AI internal evaluation,
 90a060e2-e4f8-5e28-b07b-35bd70580164,2229982b-d7fb-5b45-baab-ee30f496af94,0.6444444444444445,0.1136999982161664,,epoch_live,Epoch AI internal evaluation,
 96edcc51-a125-5f22-8dd6-c4f487c0a795,2229982b-d7fb-5b45-baab-ee30f496af94,0.1555555555555555,0.0770945044100374,,epoch_live,Epoch AI internal evaluation,
@@ -768,6 +770,7 @@ ebf598e4-4b99-569d-ae6d-5b3100d978ca,3ecbd533-f135-5b46-bf5c-d21ded89b961,0.56,,
 2f004284-f9c4-5ca9-8138-b4c6a80b2ee8,3f54c22c-02e9-5bac-84ec-9454551a1023,0.636,,,epoch,EpochAI,
 3478e142-0558-59b9-803e-8ee1f82825f1,3f54c22c-02e9-5bac-84ec-9454551a1023,0.6829999999999999,,,epoch,EpochAI,
 35b50237-0304-54e0-a2e5-82cd43263750,3f54c22c-02e9-5bac-84ec-9454551a1023,0.249,,,epoch,EpochAI,
+3a218f6f-2cb2-57ed-9015-bdc6807b3e46,3f54c22c-02e9-5bac-84ec-9454551a1023,0.799,,,epoch,EpochAI,
 40de7350-1962-5868-b516-5aa074b95815,3f54c22c-02e9-5bac-84ec-9454551a1023,0.6859999999999999,,,epoch,EpochAI,
 4448d84f-be9f-5480-8495-5d4295b752a6,3f54c22c-02e9-5bac-84ec-9454551a1023,0.647,,,epoch,EpochAI,
 49e29e3e-eca4-5604-a29b-8e1c6630193c,3f54c22c-02e9-5bac-84ec-9454551a1023,0.43,,,epoch,EpochAI,
@@ -914,273 +917,6 @@ eb51562e-effb-5407-91ca-9fc4d497f59d,427d006e-4a22-5966-97bb-4d8d01712700,0.679,
 f15989aa-56c0-5f11-9d65-d3267ad4f026,427d006e-4a22-5966-97bb-4d8d01712700,0.564,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html
 f87b6bf9-9171-5467-bcd6-ea744b4c1e38,427d006e-4a22-5966-97bb-4d8d01712700,0.667,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html
 fcf431b0-7ba1-574e-aea7-449bc578ba24,427d006e-4a22-5966-97bb-4d8d01712700,0.810656,0.039014,,gpai_runs,GPAI Policy Lab run 20261014_claude-opus-4-6_none_gpqa (4 epochs x 78 questions),https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/tree/main/0_input/feed/gpai_runs/runs/20261014_claude-opus-4-6_none_gpqa
-00be3a52-982c-51f7-b61e-c39d52e400c5,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0371428571428571,,,epoch,EpochAI,
-02c815e3-13ad-5cf3-9aa1-9feb9b8e9763,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-0467e0f7-4248-522e-9509-dad2d9fc1b10,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0114285714285714,,,epoch,EpochAI,
-048c4f4e-3821-5f54-bc3f-146cf3df3134,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-049a847d-a731-5a1c-a6b6-593e8bc6d7fa,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0571428571428571,,,epoch,EpochAI,
-05297414-7b2e-57fe-b071-6a226e3e06b4,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-064d6bba-cf57-5cd0-b569-ab2110036c8c,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.277142857142857,,,epoch,EpochAI,
-077de9e5-6192-53f4-91ca-dec21e8a0d76,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.26,,,epoch,EpochAI,
-07d72422-dde1-5c96-9e9b-5c36c32d02fe,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.177142857142857,,,epoch,EpochAI,
-07ef50ba-5709-5983-8cd1-bdcab048bc41,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.308571428571429,,,epoch,EpochAI,
-0903d81f-6589-50c7-a73f-71d8c638fec9,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0257142857142857,,,epoch,EpochAI,
-0b291629-dac5-53e9-bb5f-24c9c54b8c80,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.04,,,epoch,EpochAI,
-0c4b7211-514a-530b-9854-800b9619e760,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0257142857142857,,,epoch,EpochAI,
-0f4c509b-64de-599a-a793-c5bb8bd49ae3,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-0fec690a-4610-534d-99c6-5b0609a87077,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.288571428571429,,,epoch,EpochAI,
-10c5e4a8-15c5-54f6-96d7-a247f370affc,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0914285714285714,,,epoch,EpochAI,
-118a77a9-34a8-565a-a5ba-264c7f821cce,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.285714285714286,,,epoch,EpochAI,
-11fa2262-1e64-5e53-b0db-6ed4d1de3c0d,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.234,,,epoch,EpochAI,
-121561f5-02bd-5b1a-95c5-8e6b2e6251f8,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.1,,,epoch,EpochAI,
-128ede12-88c7-593d-8908-4db39a34ab6f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.177142857142857,,,epoch,EpochAI,
-12d915fc-116c-58ab-a560-b5afee665475,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.294285714285714,,,epoch,EpochAI,
-12f17606-8492-5140-8837-a1de1f2a9211,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-1334f70e-1ab7-592a-8c7b-7ce3e692e1fb,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-1388d389-3167-59f5-aa48-7d3b32868f2c,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.357142857142857,,,epoch,EpochAI,
-143a5aec-9f98-55c5-b07f-a36915e8d63e,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0857142857142857,,,epoch,EpochAI,
-15214b67-6ac6-523f-9dfc-1ec10ed7d16a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.011,,,epoch,EpochAI,
-15290708-0231-50f4-8fc4-6cb82ce0624c,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.228571428571429,,,epoch,EpochAI,
-1704a75c-1155-5eff-9841-64ff2d89a39a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.265714285714286,,,epoch,EpochAI,
-194e96b4-d28a-520b-89fb-9aaf9af3e8d1,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-19f4502c-b8dc-5bb0-994b-02607c8b814b,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-1a92bb37-1421-5627-b19a-42dc9e42f9e8,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0085714285714285,,,epoch,EpochAI,
-1b9972b8-5e8e-5113-b881-1dced6e024ff,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-1c922516-3585-503a-8965-2f65aaff0550,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.182857142857143,,,epoch,EpochAI,
-1cf70785-245b-510b-8464-d402554c7d17,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.317142857142857,,,epoch,EpochAI,
-1cfcfb62-f81b-5a86-8e39-d7304226940d,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.069,,,epoch,EpochAI,
-1d1282c7-31de-572b-b9bc-257193a57117,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.1,,,epoch,EpochAI,
-1d337523-054d-51eb-8cc0-9af91de758a0,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-21a1980b-e331-512a-9141-181e99c0241a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-226cc003-cea3-52af-8a76-60aeccd137f2,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0925306122448979,,,epoch,EpochAI,
-25167b07-ce87-540a-9c42-95b0b8e2920d,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.231428571428571,,,epoch,EpochAI,
-254c0c5e-e2d0-5e80-87a2-89141b707607,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-2aac3477-1bb4-549b-9849-fc268c1b9fa6,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-2c398aac-9abc-5566-a301-882f3d154a50,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.151428571428571,,,epoch,EpochAI,
-2d60d741-25d1-56ef-b6bb-64a6b3dc236f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.105714285714286,,,epoch,EpochAI,
-2f004284-f9c4-5ca9-8138-b4c6a80b2ee8,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.2857142857,,,epoch,EpochAI,
-32661c1e-9055-5695-ad95-2a062f4e4547,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.208571428571429,,,epoch,EpochAI,
-3478e142-0558-59b9-803e-8ee1f82825f1,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.28,,,epoch,EpochAI,
-34c5fa98-6f20-5fea-95aa-d004539d9bd2,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-350e822e-8fae-516e-803b-1a3656706b95,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.291428571428571,,,epoch,EpochAI,
-367e1223-e00c-58f7-a64b-8c17672fabb9,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0085714285714285,,,epoch,EpochAI,
-3866e9da-f347-52e4-8594-d08878bb017a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-38af75cb-d907-5c90-bb04-3c6cbbec4221,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-3b26cf34-5603-56fb-945b-dcb93e294de5,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.171428571428571,,,epoch,EpochAI,
-3e8db570-8e49-53dd-8854-ff87af2c6824,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-3ea09ff0-a28e-5168-a661-2f9801c6a586,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0314285714285714,,,epoch,EpochAI,
-3fc45ddd-de2f-529c-b131-f9ca7c31057c,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0114285714285714,,,epoch,EpochAI,
-40de7350-1962-5868-b516-5aa074b95815,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.297142857142857,,,epoch,EpochAI,
-40f9c7c6-1749-53f0-bbe7-d269ae154743,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0114285714285714,,,epoch,EpochAI,
-4216f328-a9a2-55a9-815d-dde8dcb69e73,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-42a48c78-2cbc-541e-97d1-70f560282a44,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.08,,,epoch,EpochAI,
-42fb9bca-152f-5150-8042-a4053ed83c2c,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0485714285714286,,,epoch,EpochAI,
-436ebe2b-8951-5777-854f-5530da237753,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.02,,,epoch,EpochAI,
-4448d84f-be9f-5480-8495-5d4295b752a6,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.317142857142857,,,epoch,EpochAI,
-46ad9ecd-563b-557b-bb83-dcf597ed21d0,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.308571428571429,,,epoch,EpochAI,
-47703064-5ddb-5a1a-a6cd-c32ee3fe0786,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0542857142857143,,,epoch,EpochAI,
-48f21826-7a16-5393-834a-3024bbc49a16,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.248571428571429,,,epoch,EpochAI,
-49493f1b-b7ee-5348-9d4c-b075ad3b04a8,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.277142857142857,,,epoch,EpochAI,
-4967b8bf-c70b-5249-bb31-08771919d430,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-49d8baae-616b-5b74-adbf-ef134749010f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.197142857142857,,,epoch,EpochAI,
-4a070a90-41c9-5c50-9ad9-61d076a7586f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.317142857142857,,,epoch,EpochAI,
-4be7e773-4fcc-55ff-b7d5-a76c287dc587,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-4d954779-ad1e-5d2b-9cb9-242672f84c66,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0514285714285714,,,epoch,EpochAI,
-4da8fd41-ac04-528d-8f29-7944a162802a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.191428571428571,,,epoch,EpochAI,
-4dcc1c3d-d6f3-5b40-a0cf-f95ac6f81ac0,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.148571428571429,,,epoch,EpochAI,
-4f1a0c6b-c5c6-5001-9d71-f80fe473ebdd,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.3,,,epoch,EpochAI,
-4f423e9a-035f-588f-b024-6639ef5e6ba2,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0142857142857143,,,epoch,EpochAI,
-4ff1a460-086a-5154-aa6c-3d16cb068968,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.122857142857143,,,epoch,EpochAI,
-50fbaf82-80e5-59a8-9d83-cb6e7c702263,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.011,,,epoch,EpochAI,
-52cb2f61-b60e-51ca-9965-8f2f2a54ac83,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-52f27ded-8d92-5090-b9f6-69396f19cb68,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.18,,,epoch,EpochAI,
-53d3efa0-cff2-54d8-80ee-2b7f0b5f5eda,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-53e85515-216f-59cc-bad1-2d747e466a66,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-5437dcc5-07b7-5696-bdad-83556ef7b98a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.228571428571429,,,epoch,EpochAI,
-54571b3e-d7d1-5ab6-b307-6afbb3c14178,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.28,,,epoch,EpochAI,
-5547767e-0be3-5887-8edc-6877d2d4c92a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-558132df-6561-5368-8754-f4ead2384318,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-55aa4c05-722d-5978-baa2-93fef88ccb0c,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.177142857142857,,,epoch,EpochAI,
-5765d971-625e-56c8-86e4-6b5fc86040b9,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0485714285714286,,,epoch,EpochAI,
-588c8bd3-3d6e-5e40-876f-0d5560b53708,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-5987a369-9c0b-5e25-9dac-76a0754390d8,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-5ad1e345-f04c-5ba7-9337-53fe6d1a4828,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-5c614787-146a-5875-a5ff-a1d131b17b84,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0285714285714286,,,epoch,EpochAI,
-5d7701b6-0615-5e82-85a4-9788551b4ce2,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.174285714285714,,,epoch,EpochAI,
-5d812c04-74c7-52f8-9cfc-ce7e402800ed,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0942857142857143,,,epoch,EpochAI,
-5e538b9d-bf72-57c4-b07d-61b64c1b5f31,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.185714285714286,,,epoch,EpochAI,
-5e654a5e-837d-5563-81af-08bc2b1e23e6,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-5e7641e6-0170-5b92-bfd8-21ba30862b92,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-5f204bba-10d4-5c16-ac74-564dd3016500,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.308571428571429,,,epoch,EpochAI,
-5f814b02-4f72-53eb-ac31-1d029df413c6,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0142857142857143,,,epoch,EpochAI,
-5fc62113-b987-5a16-b82f-7b3a8d83109b,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-619a9c7d-3b2e-5290-98d4-7fddddd4e68b,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.194285714285714,,,epoch,EpochAI,
-62391576-3c81-5623-8697-5f7e80c453d4,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0371428571428571,,,epoch,EpochAI,
-62407803-2c75-5f0b-8e74-05e54bed9915,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-63cc9c2e-1703-5fa1-9e84-3de5ded54f01,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0485714285714286,,,epoch,EpochAI,
-64a44914-f4b4-57c4-aaae-2714611e5e93,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0457142857142857,,,epoch,EpochAI,
-662980f9-93c5-5540-b67f-12f5e574576e,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0314285714285714,,,epoch,EpochAI,
-669bacc2-e976-53f7-b85f-560cad080400,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.154285714285714,,,epoch,EpochAI,
-67c91be9-2700-5057-be83-3214ac0e3d10,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-67e53df5-5398-5b75-9ed9-c2f5ccac41e8,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.3,,,epoch,EpochAI,
-6a0bf0d8-df65-5931-9b8b-7189e39d26bd,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0257142857142857,,,epoch,EpochAI,
-6a8aab44-4a60-58d1-8a74-9ecfe5ac764a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-6baedc17-ec8a-5dee-9b22-d12ea240e956,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.2,,,epoch,EpochAI,
-6c15bd38-0769-5768-bbf5-7861618b6d7a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.151428571428571,,,epoch,EpochAI,
-6c3045c9-e1f8-5798-bb99-091c9a4b5334,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.277142857142857,,,epoch,EpochAI,
-6db2d995-cd7e-5b1e-bd94-11f1f86b44ae,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.302857142857143,,,epoch,EpochAI,
-6e6c8e69-c604-5a59-bc25-d61806c2f762,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.257142857142857,,,epoch,EpochAI,
-6eefa290-50dc-5cfb-bf49-4eb3007d8fe3,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.305714285714286,,,epoch,EpochAI,
-6f0135a8-449b-536b-9b27-5c24dd7d317d,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.114285714285714,,,epoch,EpochAI,
-6f0f4e92-28e6-5643-807b-8e0a30bd62aa,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-70b28e40-4dec-5e4e-bd9d-9b0d8f10948f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-70d0edf4-2abc-570a-845d-433c73c0aca0,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-7338e6da-a106-58d5-906a-41efd1754885,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-7463e790-65c7-57fc-aef8-1882d6bbad53,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.271428571428571,,,epoch,EpochAI,
-749473c4-3aad-5c88-8c88-26a53f054487,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-74d40419-1d94-5771-929f-e61e494e6a66,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-7501e237-7a44-50e3-a511-fbb60f7a8231,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.257142857142857,,,epoch,EpochAI,
-77407fc7-1edd-5eb6-a368-378062280c17,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0314285714285714,,,epoch,EpochAI,
-779a3324-62a4-5d76-b76d-01e00bde2aad,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.105714285714286,,,epoch,EpochAI,
-782280fe-92fa-5caa-9aa3-91d71a699e89,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.177142857142857,,,epoch,EpochAI,
-7a4f74de-840d-56a4-a943-f9cce58c5a52,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0914285714285714,,,epoch,EpochAI,
-7ad61a8d-abe0-54fc-9343-8d7cd5736683,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.271428571428571,,,epoch,EpochAI,
-7b756678-239d-5374-995e-6533d26a3474,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.231428571428571,,,epoch,EpochAI,
-7c1bd455-6375-50ae-b077-11456c765f23,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.162857142857143,,,epoch,EpochAI,
-7db56669-44d8-5cbf-ab89-5b89f87dc817,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0371428571428571,,,epoch,EpochAI,
-7eab0163-7115-5785-8a73-b1367746f32a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.311428571428571,,,epoch,EpochAI,
-7f2afa2f-a545-586c-8252-ddd7e62ecd19,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.205714285714286,,,epoch,EpochAI,
-7f60d8dd-eb07-5b95-b85d-ffb99201d593,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-7ff820df-4d6f-5bad-b1d9-5a32834ac2ef,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.225714285714286,,,epoch,EpochAI,
-80732116-ffa5-5aad-85a8-529ec9b01a7e,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.168571428571429,,,epoch,EpochAI,
-8080474a-c234-5a76-a82e-8d9513f316ad,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.1,,,epoch,EpochAI,
-809d1477-4e13-55ba-a62d-b90128ee4180,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-82916594-a6ea-53f3-b2df-63f0ce54f722,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.245714285714286,,,epoch,EpochAI,
-82b403c3-b999-50ed-9cdd-b386ad676fcf,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0085714285714285,,,epoch,EpochAI,
-82d53627-82e6-552e-83e0-923e57d04135,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-85946d62-e429-5f94-b723-7ee7eae733fd,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.168571428571429,,,epoch,EpochAI,
-8892f15b-006b-5919-a6e7-02fe82525238,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0457142857142857,,,epoch,EpochAI,
-89230621-4acd-5ed8-bc5c-74780f1cebb9,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0171020408163265,,,epoch,EpochAI,
-8973adc7-3e2e-5413-af9d-f2b551e19e72,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.11330612244898,,,epoch,EpochAI,
-89c1556f-987d-5eea-bc23-0c5d06f02462,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-8a4bbbda-d03a-5b5e-87a5-6e972ec8bdd8,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.208571428571429,,,epoch,EpochAI,
-8a60d544-c61c-5873-8e23-6ab9bb0addbd,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.322857142857143,,,epoch,EpochAI,
-8a83e82a-0f12-53c7-afff-759fa6ede2f8,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.317142857142857,,,epoch,EpochAI,
-8ae2d1f6-0970-524c-92bd-060c3ca45665,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.24,,,epoch,EpochAI,
-8b530392-f550-51fc-bc13-4e8fa2323925,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0914285714285714,,,epoch,EpochAI,
-8b766bd9-36e7-5ff8-8a7b-a9162cdb61fd,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-8b913c5a-1801-55b7-96bd-6f6910c8350b,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.277142857142857,,,epoch,EpochAI,
-8b9419f5-3eca-5dc4-9e7f-ee51db004f72,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.205714285714286,,,epoch,EpochAI,
-8ba596db-a2f2-5acf-a190-55cdfdeaacd7,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.265714285714286,,,epoch,EpochAI,
-8bbeb26e-4de4-5385-a54f-10ebe3e46349,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.006,,,epoch,EpochAI,
-8c1b440f-1bbf-5fd1-a8bb-d87867fc52ac,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-8c326c89-4162-59d3-83a2-15321cc6785e,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-8cff9f72-eb66-5eaa-b6d6-88f3d11e190d,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.188571428571429,,,epoch,EpochAI,
-8dce7ae9-4b3e-527e-a6ad-af42ebdd235c,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.354285714285714,,,epoch,EpochAI,
-8dd7d776-4252-5efd-8a20-6ca333ad8768,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-8f302dbd-50ab-5d2a-8c46-6275d59d8c90,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.2342857143,,,epoch,EpochAI,
-8f35794d-e2d5-550d-b3e5-0ea5b9e0bcdf,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-8fa5f991-0dcc-55f6-8482-f30c9985efc1,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0085714285714285,,,epoch,EpochAI,
-90a060e2-e4f8-5e28-b07b-35bd70580164,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.142857142857143,,,epoch,EpochAI,
-914f6797-105d-59dd-99f4-7466458efac6,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.128571428571429,,,epoch,EpochAI,
-95a28abc-e7b5-55da-94ab-b311dea3a899,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.12,,,epoch,EpochAI,
-96c627de-d661-590c-8593-dab7df016b29,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0057142857142857,,,epoch,EpochAI,
-96da90c7-83c7-5cc6-8ae8-42415320208b,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0142857142857143,,,epoch,EpochAI,
-982cd923-8d9b-5b30-bd2f-dcad42b603e1,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-986b644b-f6a6-52d4-9d5c-5ca0dc5a0692,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-98fa566f-573f-5185-bb33-b5e841613177,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.174285714285714,,,epoch,EpochAI,
-9e9af03a-6876-5152-8217-61d672d475e6,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.282857142857143,,,epoch,EpochAI,
-9ed3ab62-9cea-54af-a27a-13aed32ffdc6,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.214285714285714,,,epoch,EpochAI,
-a016ca21-a2b9-5eb7-b151-44798d75ea29,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.003,,,epoch,EpochAI,
-a1b483f0-187a-54b4-9c75-2f61d6fc9436,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.314285714285714,,,epoch,EpochAI,
-a1daf361-b5e6-5a18-a07c-5d24f089bf4b,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.314285714285714,,,epoch,EpochAI,
-a2563adc-2440-5c8c-8b6f-34c3b78cb524,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-a39a5036-c51d-5077-b6b4-01fb02bba351,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0057142857142857,,,epoch,EpochAI,
-a46eba5c-fc2f-53d8-b5c4-b47f5f27c910,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.134285714285714,,,epoch,EpochAI,
-a47ab0fe-3885-5b4e-a41a-4e31abcf3181,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0114285714285714,,,epoch,EpochAI,
-a6cb6c84-9ba6-5178-8bd5-020018d6a3fa,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.134285714285714,,,epoch,EpochAI,
-a6d23627-56ef-5fd8-b96f-5857c4e19c8b,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-a72dc748-98c8-5db6-9319-6173a1b88da0,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.08,,,epoch,EpochAI,
-a73fe160-4ed3-5b13-94ee-0bd9cbbd8017,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-a85710df-0bb2-5fd2-863e-96dd590d7474,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-a94d7bf7-0244-536b-bd58-d1143c4088ac,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.268571428571429,,,epoch,EpochAI,
-ab599934-758d-5c9b-a2d5-be23ea38cf4d,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-ac4576cc-3184-5df0-be33-b63b9ec3fdef,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.04,,,epoch,EpochAI,
-ad080eb8-573c-579d-9744-07e44f7af21c,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.154285714285714,,,epoch,EpochAI,
-b055f36a-51fa-5f97-adde-6924989fd2c1,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0314285714285714,,,epoch,EpochAI,
-b08e24f9-06f1-5ef8-978a-bfc267b8915d,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0114285714285714,,,epoch,EpochAI,
-b098a367-9a28-5df9-9e51-3110e10b52c3,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.131428571428571,,,epoch,EpochAI,
-b35da3fc-cf68-5251-9b87-93fd08a6347d,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-b589c20e-10b4-5ade-855f-5f2218f0ee7e,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-b5cb2318-c25d-5e69-a0a4-26e4b878e958,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-b6f978a6-fd4f-581e-ace3-a860f8d75aeb,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.291428571428571,,,epoch,EpochAI,
-b7578544-e049-5b72-953a-d85ff2df281f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0542857142857143,,,epoch,EpochAI,
-b8c85b14-dfd2-5b56-8373-4768d38cca81,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0285714285714286,,,epoch,EpochAI,
-bb56a698-56bd-5ef5-9690-726ce1c87ca8,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.177142857142857,,,epoch,EpochAI,
-bd8c2c09-1ff7-5eb7-88af-af27ff485507,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.126,,,epoch,EpochAI,
-bda27011-9a8a-57c1-a6d5-a06ac6714ff5,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.291428571428571,,,epoch,EpochAI,
-bf8299bc-1700-5c37-a53a-813a27bc5273,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.311428571428571,,,epoch,EpochAI,
-bfc2dfee-8230-5085-889a-e91d77a883f6,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-bfd896ae-8b2b-52d7-8bd8-3eede5d82c7f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.18,,,epoch,EpochAI,
-c1b205a4-28a9-5747-aaac-cd63ab260f1f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-c2c8cb8b-a221-5b54-82e3-3858421e8284,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.36,,,epoch,EpochAI,
-c45613e0-473a-5c45-ba7a-87d2db754cc8,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0714285714285714,,,epoch,EpochAI,
-c46458a4-eca4-572f-b854-a93df31d132f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0942857142857143,,,epoch,EpochAI,
-c7589072-288a-52fd-8ac5-a9a4b1fb37d5,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0171428571428571,,,epoch,EpochAI,
-c9d1b5c5-bb9f-5deb-9413-5c2011161c1a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.12,,,epoch,EpochAI,
-cad065ec-b84d-57bf-a419-ed36317a86c4,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.165714285714286,,,epoch,EpochAI,
-cb05d92b-9bca-5520-bf88-fe3ee03737a5,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.105714285714286,,,epoch,EpochAI,
-cba2ed31-eaef-563a-a241-280fedc2b807,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-cba5a87f-824b-559e-be3d-9cc983c9c710,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0314285714285714,,,epoch,EpochAI,
-cbb259e2-a2ab-5e54-be1e-033044e19449,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.111428571428571,,,epoch,EpochAI,
-cf3e4778-86fc-50f8-b91c-744c1cba322b,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0114285714285714,,,epoch,EpochAI,
-d22e3096-119a-5570-a80b-7ae772ff4179,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.208571428571429,,,epoch,EpochAI,
-d2b66162-2f5e-5f61-9a9c-71af455a4091,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0314285714285714,,,epoch,EpochAI,
-d39f5588-912e-5ef9-a178-f9b576f5e6ba,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0114285714285714,,,epoch,EpochAI,
-d531bc5f-8094-533a-bddb-ac7c79d5c309,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.128571428571429,,,epoch,EpochAI,
-d5702354-30a4-5ddb-af1b-5eaff61d36f5,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0828571428571429,,,epoch,EpochAI,
-d77aebef-d6c2-5ae2-a528-b1c19145b7ab,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.131428571428571,,,epoch,EpochAI,
-d7bf5579-afe8-503e-80a7-6009572bf0e2,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-d8340f3b-ba0c-5938-8361-ca5eab4f0f3f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-d99c1341-190a-5038-a17b-1bb9c6e036e3,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.177142857142857,,,epoch,EpochAI,
-db210d2d-9fd6-5b51-b481-16d038c73444,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-db38174a-55d2-537a-824c-5d3ade16f6bb,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0057142857142857,,,epoch,EpochAI,
-dc37f0e9-5229-507d-8302-d32a9c6536f3,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.257142857142857,,,epoch,EpochAI,
-dcaf24f5-b587-536a-a220-a7655b11dacc,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.3,,,epoch,EpochAI,
-dcd153b8-2430-58c8-9890-b3ac487f38d3,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.185714285714286,,,epoch,EpochAI,
-def63ae0-e298-5355-914e-f526556f360f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.262857142857143,,,epoch,EpochAI,
-e128116f-96f9-5f94-b845-206a14cc599f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.142857142857143,,,epoch,EpochAI,
-e1926c8a-2a11-516f-a551-5c624888ea56,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.168571428571429,,,epoch,EpochAI,
-e253ea5c-c411-5865-97f3-47af93ddb086,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.145714285714286,,,epoch,EpochAI,
-e2c64e9a-5cb0-574e-b9a8-fd821ebf973a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.165714285714286,,,epoch,EpochAI,
-e399bbba-49d5-5333-a78a-6fa4c174504b,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.282857142857143,,,epoch,EpochAI,
-e47a178e-61aa-5ff5-9c0a-d3af0febbf6f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.148571428571429,,,epoch,EpochAI,
-e570dd31-b940-537b-80d0-f06e0f3aa6f9,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.271428571428571,,,epoch,EpochAI,
-e57cc68a-2419-5486-87ac-d2aa72b2185c,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.02,,,epoch,EpochAI,
-e61545e2-f852-50b3-85c9-71bf0543c280,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0084897959183673,,,epoch,EpochAI,
-e6c7cd5c-aced-5cc7-af38-28efa1a1ae26,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.254285714285714,,,epoch,EpochAI,
-e85df8ec-6ff5-5c39-ab00-14cef8c9e749,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.328571428571429,,,epoch,EpochAI,
-e8b18c96-c880-59e3-8be4-6a090c6c3f2b,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.185714285714286,,,epoch,EpochAI,
-ea4730d4-27d4-52e2-a7fe-c5273cb2b4e3,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.248571428571429,,,epoch,EpochAI,
-ea546c0b-46fd-52aa-acba-794c9d0f3a13,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0571428571428571,,,epoch,EpochAI,
-eaa45de8-c7c3-5501-803a-3553ae460f9d,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.04,,,epoch,EpochAI,
-eb4fb400-c4be-55ff-a0bb-49113df198c6,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.08,,,epoch,EpochAI,
-ec3ccd0d-b5c6-5ed2-a9fd-f99d57d62f85,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-ec3df8c3-9c72-5e8e-a615-7e0607fdc095,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.1,,,epoch,EpochAI,
-ed6f0090-459a-5d4c-92c4-0b5615491995,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.317142857142857,,,epoch,EpochAI,
-ed7de9db-7b66-5cc1-8803-1adceec2c0e7,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0342857142857143,,,epoch,EpochAI,
-ee70823b-fdfb-5d68-b495-ffc586821855,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-eeca198f-e209-5cbc-9332-e554b980a9d7,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-ef6e7801-9304-5c13-b031-de20797f0046,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.197142857142857,,,epoch,EpochAI,
-f02ed5ff-7ca1-56e1-964c-070b350292b3,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0228571428571429,,,epoch,EpochAI,
-f3101654-6f62-5966-afe1-1788d9f8b96f,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-f3e5004f-0284-5da7-a762-4e8446111c75,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.154285714285714,,,epoch,EpochAI,
-f5511fa3-1e3c-5e08-95be-0bfc96e5ab7c,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0,,,epoch,EpochAI,
-f5a0bda3-faae-5e5d-81d8-02447eaf70eb,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.245714285714286,,,epoch,EpochAI,
-f774eb3f-8d0f-531c-8b88-23e84e3414be,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.154285714285714,,,epoch,EpochAI,
-f7efa9d9-75d3-54a6-bf88-46beb72569cd,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.254285714285714,,,epoch,EpochAI,
-f96576b8-987f-5e23-b19e-1658fab0b197,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.0028571428571428,,,epoch,EpochAI,
-fafc169e-80a1-50ce-8da7-9eec3539621a,437fedf2-e8d4-594c-904f-825dfe7e9e7a,0.245714285714286,,,epoch,EpochAI,
 0413d73c-7ab7-5a13-992e-0dfa97b70b2a,4e5a6307-247f-5f51-ac4e-aeaa4f34f979,0.5452,,,epoch,INTELLECT-1 Technical Report,https://arxiv.org/abs/2412.01152
 06b1d506-8ef8-5630-9824-5ceb3ca9df60,4e5a6307-247f-5f51-ac4e-aeaa4f34f979,0.364,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186
 0aaa33a7-68e9-55c7-beb3-7690c708a647,4e5a6307-247f-5f51-ac4e-aeaa4f34f979,0.61,,,epoch,Qwen Technical Report,https://arxiv.org/abs/2309.16609
@@ -1488,6 +1224,150 @@ f5a0bda3-faae-5e5d-81d8-02447eaf70eb,534366c9-d667-5dcb-9778-e42e12abc813,0.9600
 f603f731-bd9b-51e6-b40b-0e4569091392,534366c9-d667-5dcb-9778-e42e12abc813,0.762,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450
 f6521b57-572c-5c47-a59c-cdc9298174e0,534366c9-d667-5dcb-9778-e42e12abc813,0.703,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450
 fcf431b0-7ba1-574e-aea7-449bc578ba24,534366c9-d667-5dcb-9778-e42e12abc813,0.970823,0.00168,,gpai_runs,GPAI Policy Lab run 20261112_claude-opus-4-6_none_commonsense (1 epochs x 10042 questions),https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/tree/main/0_input/feed/gpai_runs/runs/20261112_claude-opus-4-6_none_commonsense
+00be3a52-982c-51f7-b61e-c39d52e400c5,56668e8c-9366-5cf8-893d-366c6bd0d572,0.454285714285714,,,epoch,EpochAI,
+02c815e3-13ad-5cf3-9aa1-9feb9b8e9763,56668e8c-9366-5cf8-893d-366c6bd0d572,0.0371428571428571,,,epoch,EpochAI,
+0578464a-bb47-5a11-a497-af21c6f15adf,56668e8c-9366-5cf8-893d-366c6bd0d572,0.665714285714286,,,epoch,EpochAI,
+07d72422-dde1-5c96-9e9b-5c36c32d02fe,56668e8c-9366-5cf8-893d-366c6bd0d572,0.514285714285714,,,epoch,EpochAI,
+07ef50ba-5709-5983-8cd1-bdcab048bc41,56668e8c-9366-5cf8-893d-366c6bd0d572,0.808571428571429,,,epoch,EpochAI,
+0903d81f-6589-50c7-a73f-71d8c638fec9,56668e8c-9366-5cf8-893d-366c6bd0d572,0.197142857142857,,,epoch,EpochAI,
+0b291629-dac5-53e9-bb5f-24c9c54b8c80,56668e8c-9366-5cf8-893d-366c6bd0d572,0.534285714285714,,,epoch,EpochAI,
+0f49a4ca-6d74-58de-afc2-c8186f7cce9d,56668e8c-9366-5cf8-893d-366c6bd0d572,0.334285714285714,,,epoch,EpochAI,
+0fec690a-4610-534d-99c6-5b0609a87077,56668e8c-9366-5cf8-893d-366c6bd0d572,0.837142857142857,,,epoch,EpochAI,
+11fa2262-1e64-5e53-b0db-6ed4d1de3c0d,56668e8c-9366-5cf8-893d-366c6bd0d572,0.62,,,epoch,EpochAI,
+12d915fc-116c-58ab-a560-b5afee665475,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7628571428571431,,,epoch,EpochAI,
+1388d389-3167-59f5-aa48-7d3b32868f2c,56668e8c-9366-5cf8-893d-366c6bd0d572,0.8485714285714291,,,epoch,EpochAI,
+13ea1847-2d93-567a-935a-e4e808f135e6,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7971428571428572,,,epoch,EpochAI,
+1704a75c-1155-5eff-9841-64ff2d89a39a,56668e8c-9366-5cf8-893d-366c6bd0d572,0.771428571428571,,,epoch,EpochAI,
+1b6d1bb0-c359-589c-b54e-3450aee8ae8b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.314285714285714,,,epoch,EpochAI,
+1c922516-3585-503a-8965-2f65aaff0550,56668e8c-9366-5cf8-893d-366c6bd0d572,0.651428571428571,,,epoch,EpochAI,
+1cafbbdb-2248-5205-abd7-464cb91f1cb9,56668e8c-9366-5cf8-893d-366c6bd0d572,0.771428571428571,,,epoch,EpochAI,
+1cf70785-245b-510b-8464-d402554c7d17,56668e8c-9366-5cf8-893d-366c6bd0d572,0.825714285714286,,,epoch,EpochAI,
+1d1282c7-31de-572b-b9bc-257193a57117,56668e8c-9366-5cf8-893d-366c6bd0d572,0.502857142857143,,,epoch,EpochAI,
+1f15b96d-4f29-553d-9585-cfbd224a8d7b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7000000000000001,,,epoch,EpochAI,
+21a1980b-e331-512a-9141-181e99c0241a,56668e8c-9366-5cf8-893d-366c6bd0d572,0.24,,,epoch,EpochAI,
+25167b07-ce87-540a-9c42-95b0b8e2920d,56668e8c-9366-5cf8-893d-366c6bd0d572,0.717142857142857,,,epoch,EpochAI,
+254c0c5e-e2d0-5e80-87a2-89141b707607,56668e8c-9366-5cf8-893d-366c6bd0d572,0.0257142857142857,,,epoch,EpochAI,
+2760f59d-bb36-5161-a4cc-82db28cb6dae,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7971428571428572,,,epoch,EpochAI,
+28ab1de3-8578-5a8f-8f6f-6c231439bd1b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.317142857142857,,,epoch,EpochAI,
+29d1b9d4-d839-504c-99f7-3e0958103500,56668e8c-9366-5cf8-893d-366c6bd0d572,0.78,,,epoch,EpochAI,
+2aac3477-1bb4-549b-9849-fc268c1b9fa6,56668e8c-9366-5cf8-893d-366c6bd0d572,0.16,,,epoch,EpochAI,
+2ba31442-ef10-56df-985a-c0b867b6ea77,56668e8c-9366-5cf8-893d-366c6bd0d572,0.622857142857143,,,epoch,EpochAI,
+2c398aac-9abc-5566-a301-882f3d154a50,56668e8c-9366-5cf8-893d-366c6bd0d572,0.6857142857142862,,,epoch,EpochAI,
+2d60d741-25d1-56ef-b6bb-64a6b3dc236f,56668e8c-9366-5cf8-893d-366c6bd0d572,0.471428571428571,,,epoch,EpochAI,
+32661c1e-9055-5695-ad95-2a062f4e4547,56668e8c-9366-5cf8-893d-366c6bd0d572,0.545714285714286,,,epoch,EpochAI,
+3478e142-0558-59b9-803e-8ee1f82825f1,56668e8c-9366-5cf8-893d-366c6bd0d572,0.814285714285714,,,epoch,EpochAI,
+350e822e-8fae-516e-803b-1a3656706b95,56668e8c-9366-5cf8-893d-366c6bd0d572,0.84,,,epoch,EpochAI,
+35fb272f-d935-5cbc-9a32-96fb50b3389c,56668e8c-9366-5cf8-893d-366c6bd0d572,0.62,,,epoch,EpochAI,
+3866e9da-f347-52e4-8594-d08878bb017a,56668e8c-9366-5cf8-893d-366c6bd0d572,0.257142857142857,,,epoch,EpochAI,
+40de7350-1962-5868-b516-5aa074b95815,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7285714285714291,,,epoch,EpochAI,
+4448d84f-be9f-5480-8495-5d4295b752a6,56668e8c-9366-5cf8-893d-366c6bd0d572,0.831428571428571,,,epoch,EpochAI,
+46ad9ecd-563b-557b-bb83-dcf597ed21d0,56668e8c-9366-5cf8-893d-366c6bd0d572,0.76,,,epoch,EpochAI,
+47703064-5ddb-5a1a-a6cd-c32ee3fe0786,56668e8c-9366-5cf8-893d-366c6bd0d572,0.294285714285714,,,epoch,EpochAI,
+47ad403a-9b55-5f99-976d-7ac16644e835,56668e8c-9366-5cf8-893d-366c6bd0d572,0.78,,,epoch,EpochAI,
+48f21826-7a16-5393-834a-3024bbc49a16,56668e8c-9366-5cf8-893d-366c6bd0d572,0.785714285714286,,,epoch,EpochAI,
+49493f1b-b7ee-5348-9d4c-b075ad3b04a8,56668e8c-9366-5cf8-893d-366c6bd0d572,0.808571428571429,,,epoch,EpochAI,
+4a070a90-41c9-5c50-9ad9-61d076a7586f,56668e8c-9366-5cf8-893d-366c6bd0d572,0.814285714285714,,,epoch,EpochAI,
+4da8fd41-ac04-528d-8f29-7944a162802a,56668e8c-9366-5cf8-893d-366c6bd0d572,0.574285714285714,,,epoch,EpochAI,
+4f1a0c6b-c5c6-5001-9d71-f80fe473ebdd,56668e8c-9366-5cf8-893d-366c6bd0d572,0.8200000000000001,,,epoch,EpochAI,
+4ff1a460-086a-5154-aa6c-3d16cb068968,56668e8c-9366-5cf8-893d-366c6bd0d572,0.645714285714286,,,epoch,EpochAI,
+52f27ded-8d92-5090-b9f6-69396f19cb68,56668e8c-9366-5cf8-893d-366c6bd0d572,0.557142857142857,,,epoch,EpochAI,
+55aa4c05-722d-5978-baa2-93fef88ccb0c,56668e8c-9366-5cf8-893d-366c6bd0d572,0.582857142857143,,,epoch,EpochAI,
+5765d971-625e-56c8-86e4-6b5fc86040b9,56668e8c-9366-5cf8-893d-366c6bd0d572,0.491428571428571,,,epoch,EpochAI,
+5e538b9d-bf72-57c4-b07d-61b64c1b5f31,56668e8c-9366-5cf8-893d-366c6bd0d572,0.511428571428571,,,epoch,EpochAI,
+5f204bba-10d4-5c16-ac74-564dd3016500,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7771428571428571,,,epoch,EpochAI,
+619a9c7d-3b2e-5290-98d4-7fddddd4e68b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.651428571428571,,,epoch,EpochAI,
+6273a837-b674-5f85-9fa3-de5ae610be84,56668e8c-9366-5cf8-893d-366c6bd0d572,0.682857142857143,,,epoch,EpochAI,
+667390b6-8ccc-5637-a41e-e985eee7520a,56668e8c-9366-5cf8-893d-366c6bd0d572,0.785714285714286,,,epoch,EpochAI,
+67e53df5-5398-5b75-9ed9-c2f5ccac41e8,56668e8c-9366-5cf8-893d-366c6bd0d572,0.697142857142857,,,epoch,EpochAI,
+69c7210b-729a-54f9-aaf4-5501270f429b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.66,,,epoch,EpochAI,
+6a0bf0d8-df65-5931-9b8b-7189e39d26bd,56668e8c-9366-5cf8-893d-366c6bd0d572,0.242857142857143,,,epoch,EpochAI,
+6c3045c9-e1f8-5798-bb99-091c9a4b5334,56668e8c-9366-5cf8-893d-366c6bd0d572,0.722857142857143,,,epoch,EpochAI,
+6db2d995-cd7e-5b1e-bd94-11f1f86b44ae,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7771428571428571,,,epoch,EpochAI,
+6f0135a8-449b-536b-9b27-5c24dd7d317d,56668e8c-9366-5cf8-893d-366c6bd0d572,0.451428571428571,,,epoch,EpochAI,
+71d25803-9a81-5325-8ce1-8377faaefdb2,56668e8c-9366-5cf8-893d-366c6bd0d572,0.617142857142857,,,epoch,EpochAI,
+74b2f207-0a21-5fb9-aa99-66f6698f5df4,56668e8c-9366-5cf8-893d-366c6bd0d572,0.242857142857143,,,epoch,EpochAI,
+7501e237-7a44-50e3-a511-fbb60f7a8231,56668e8c-9366-5cf8-893d-366c6bd0d572,0.768571428571429,,,epoch,EpochAI,
+75e6d8c0-a3d8-5bb9-9434-3342011b2692,56668e8c-9366-5cf8-893d-366c6bd0d572,0.8342857142857141,,,epoch,EpochAI,
+779a3324-62a4-5d76-b76d-01e00bde2aad,56668e8c-9366-5cf8-893d-366c6bd0d572,0.437142857142857,,,epoch,EpochAI,
+7a22bbaf-2295-5b9c-9731-35657bdef6c6,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7771428571428571,,,epoch,EpochAI,
+7ad61a8d-abe0-54fc-9343-8d7cd5736683,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7285714285714291,,,epoch,EpochAI,
+7c06967a-4863-5b9b-9625-65320953097c,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7771428571428571,,,epoch,EpochAI,
+7c2a63ec-66dc-5a6d-bfa1-2329be4f331f,56668e8c-9366-5cf8-893d-366c6bd0d572,0.8057142857142862,,,epoch,EpochAI,
+7d34803c-fd87-5d38-a47c-616d9acac06d,56668e8c-9366-5cf8-893d-366c6bd0d572,0.837142857142857,,,epoch,EpochAI,
+7eab0163-7115-5785-8a73-b1367746f32a,56668e8c-9366-5cf8-893d-366c6bd0d572,0.751428571428571,,,epoch,EpochAI,
+7ff820df-4d6f-5bad-b1d9-5a32834ac2ef,56668e8c-9366-5cf8-893d-366c6bd0d572,0.662857142857143,,,epoch,EpochAI,
+809d1477-4e13-55ba-a62d-b90128ee4180,56668e8c-9366-5cf8-893d-366c6bd0d572,0.142857142857143,,,epoch,EpochAI,
+83b65aff-dcdf-52af-9a3c-d9d00e93c000,56668e8c-9366-5cf8-893d-366c6bd0d572,0.831428571428571,,,epoch,EpochAI,
+85946d62-e429-5f94-b723-7ee7eae733fd,56668e8c-9366-5cf8-893d-366c6bd0d572,0.522857142857143,,,epoch,EpochAI,
+8a60d544-c61c-5873-8e23-6ab9bb0addbd,56668e8c-9366-5cf8-893d-366c6bd0d572,0.771428571428571,,,epoch,EpochAI,
+8a83e82a-0f12-53c7-afff-759fa6ede2f8,56668e8c-9366-5cf8-893d-366c6bd0d572,0.817142857142857,,,epoch,EpochAI,
+8ae2d1f6-0970-524c-92bd-060c3ca45665,56668e8c-9366-5cf8-893d-366c6bd0d572,0.505714285714286,,,epoch,EpochAI,
+8b530392-f550-51fc-bc13-4e8fa2323925,56668e8c-9366-5cf8-893d-366c6bd0d572,0.388571428571429,,,epoch,EpochAI,
+8b6beea0-cacb-51ab-bfd4-08f484f0e668,56668e8c-9366-5cf8-893d-366c6bd0d572,0.831428571428571,,,epoch,EpochAI,
+8b913c5a-1801-55b7-96bd-6f6910c8350b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.6714285714285712,,,epoch,EpochAI,
+8b9419f5-3eca-5dc4-9e7f-ee51db004f72,56668e8c-9366-5cf8-893d-366c6bd0d572,0.562857142857143,,,epoch,EpochAI,
+8ba596db-a2f2-5acf-a190-55cdfdeaacd7,56668e8c-9366-5cf8-893d-366c6bd0d572,0.568571428571429,,,epoch,EpochAI,
+8cff9f72-eb66-5eaa-b6d6-88f3d11e190d,56668e8c-9366-5cf8-893d-366c6bd0d572,0.64,,,epoch,EpochAI,
+8dce7ae9-4b3e-527e-a6ad-af42ebdd235c,56668e8c-9366-5cf8-893d-366c6bd0d572,0.8628571428571431,,,epoch,EpochAI,
+8efda18d-66c7-59be-a87c-a06c1f358467,56668e8c-9366-5cf8-893d-366c6bd0d572,0.814285714285714,,,epoch,EpochAI,
+90301c62-fe49-5b2f-a395-69c8b138b75c,56668e8c-9366-5cf8-893d-366c6bd0d572,0.765714285714286,,,epoch,EpochAI,
+95a28abc-e7b5-55da-94ab-b311dea3a899,56668e8c-9366-5cf8-893d-366c6bd0d572,0.502857142857143,,,epoch,EpochAI,
+96da90c7-83c7-5cc6-8ae8-42415320208b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.117142857142857,,,epoch,EpochAI,
+98fa566f-573f-5185-bb33-b5e841613177,56668e8c-9366-5cf8-893d-366c6bd0d572,0.591428571428571,,,epoch,EpochAI,
+9cac20a7-ac62-5e62-9118-6d7d32817948,56668e8c-9366-5cf8-893d-366c6bd0d572,0.557142857142857,,,epoch,EpochAI,
+9e9af03a-6876-5152-8217-61d672d475e6,56668e8c-9366-5cf8-893d-366c6bd0d572,0.711428571428571,,,epoch,EpochAI,
+9ec9a9c4-965b-535c-bd59-7333f9fc142f,56668e8c-9366-5cf8-893d-366c6bd0d572,0.78,,,epoch,EpochAI,
+9ed3ab62-9cea-54af-a27a-13aed32ffdc6,56668e8c-9366-5cf8-893d-366c6bd0d572,0.745714285714286,,,epoch,EpochAI,
+9f15d53a-c6ee-511e-ad11-8bf4a9b75ac5,56668e8c-9366-5cf8-893d-366c6bd0d572,0.32,,,epoch,EpochAI,
+a1b483f0-187a-54b4-9c75-2f61d6fc9436,56668e8c-9366-5cf8-893d-366c6bd0d572,0.8342857142857141,,,epoch,EpochAI,
+a1daf361-b5e6-5a18-a07c-5d24f089bf4b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.757142857142857,,,epoch,EpochAI,
+a4b68c45-c15d-5277-aa4b-09a3023b142e,56668e8c-9366-5cf8-893d-366c6bd0d572,0.225714285714286,,,epoch,EpochAI,
+a6578ae6-0b1d-5944-b9fd-38ad4d435b29,56668e8c-9366-5cf8-893d-366c6bd0d572,0.782857142857143,,,epoch,EpochAI,
+a6cb6c84-9ba6-5178-8bd5-020018d6a3fa,56668e8c-9366-5cf8-893d-366c6bd0d572,0.622857142857143,,,epoch,EpochAI,
+a6d23627-56ef-5fd8-b96f-5857c4e19c8b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.0485714285714286,,,epoch,EpochAI,
+a8711762-e98b-5f2e-8ba7-fe058f8a7bc6,56668e8c-9366-5cf8-893d-366c6bd0d572,0.782857142857143,,,epoch,EpochAI,
+b055f36a-51fa-5f97-adde-6924989fd2c1,56668e8c-9366-5cf8-893d-366c6bd0d572,0.137142857142857,,,epoch,EpochAI,
+b08e24f9-06f1-5ef8-978a-bfc267b8915d,56668e8c-9366-5cf8-893d-366c6bd0d572,0.0771428571428571,,,epoch,EpochAI,
+b589c20e-10b4-5ade-855f-5f2218f0ee7e,56668e8c-9366-5cf8-893d-366c6bd0d572,0.0428571428571429,,,epoch,EpochAI,
+b6f978a6-fd4f-581e-ace3-a860f8d75aeb,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7142857142857141,,,epoch,EpochAI,
+b70013d8-5198-5c40-9741-a81905f73c6b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.288571428571429,,,epoch,EpochAI,
+b7578544-e049-5b72-953a-d85ff2df281f,56668e8c-9366-5cf8-893d-366c6bd0d572,0.105714285714286,,,epoch,EpochAI,
+b80b6f82-158d-56f4-8f2f-4c5019f1d639,56668e8c-9366-5cf8-893d-366c6bd0d572,0.522857142857143,,,epoch,EpochAI,
+bb56a698-56bd-5ef5-9690-726ce1c87ca8,56668e8c-9366-5cf8-893d-366c6bd0d572,0.514285714285714,,,epoch,EpochAI,
+bd8c2c09-1ff7-5eb7-88af-af27ff485507,56668e8c-9366-5cf8-893d-366c6bd0d572,0.288571428571429,,,epoch,EpochAI,
+bda27011-9a8a-57c1-a6d5-a06ac6714ff5,56668e8c-9366-5cf8-893d-366c6bd0d572,0.734285714285714,,,epoch,EpochAI,
+bf8299bc-1700-5c37-a53a-813a27bc5273,56668e8c-9366-5cf8-893d-366c6bd0d572,0.765714285714286,,,epoch,EpochAI,
+bfa2a7f3-d319-5c0b-9353-eb3682e39257,56668e8c-9366-5cf8-893d-366c6bd0d572,0.774285714285714,,,epoch,EpochAI,
+bfc2dfee-8230-5085-889a-e91d77a883f6,56668e8c-9366-5cf8-893d-366c6bd0d572,0.154285714285714,,,epoch,EpochAI,
+bfd896ae-8b2b-52d7-8bd8-3eede5d82c7f,56668e8c-9366-5cf8-893d-366c6bd0d572,0.457142857142857,,,epoch,EpochAI,
+c2c8cb8b-a221-5b54-82e3-3858421e8284,56668e8c-9366-5cf8-893d-366c6bd0d572,0.822857142857143,,,epoch,EpochAI,
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,56668e8c-9366-5cf8-893d-366c6bd0d572,0.84,,,epoch,EpochAI,
+c894775d-0033-5a87-b0ec-692a0381dcb8,56668e8c-9366-5cf8-893d-366c6bd0d572,0.822857142857143,,,epoch,EpochAI,
+cbb259e2-a2ab-5e54-be1e-033044e19449,56668e8c-9366-5cf8-893d-366c6bd0d572,0.437142857142857,,,epoch,EpochAI,
+cf3e4778-86fc-50f8-b91c-744c1cba322b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.06,,,epoch,EpochAI,
+d39f5588-912e-5ef9-a178-f9b576f5e6ba,56668e8c-9366-5cf8-893d-366c6bd0d572,0.12,,,epoch,EpochAI,
+d531bc5f-8094-533a-bddb-ac7c79d5c309,56668e8c-9366-5cf8-893d-366c6bd0d572,0.522857142857143,,,epoch,EpochAI,
+d5702354-30a4-5ddb-af1b-5eaff61d36f5,56668e8c-9366-5cf8-893d-366c6bd0d572,0.34,,,epoch,EpochAI,
+d77aebef-d6c2-5ae2-a528-b1c19145b7ab,56668e8c-9366-5cf8-893d-366c6bd0d572,0.4,,,epoch,EpochAI,
+d8fb1fa5-f519-56bc-92de-6700e3ec8ac1,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7485714285714291,,,epoch,EpochAI,
+dd075f05-1f9f-51b5-bc7a-d6a3ecebe41c,56668e8c-9366-5cf8-893d-366c6bd0d572,0.66,,,epoch,EpochAI,
+dd980a1b-07c2-5f09-b6f4-b2bdbd457388,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7142857142857141,,,epoch,EpochAI,
+def63ae0-e298-5355-914e-f526556f360f,56668e8c-9366-5cf8-893d-366c6bd0d572,0.788571428571429,,,epoch,EpochAI,
+e253ea5c-c411-5865-97f3-47af93ddb086,56668e8c-9366-5cf8-893d-366c6bd0d572,0.457142857142857,,,epoch,EpochAI,
+e47a178e-61aa-5ff5-9c0a-d3af0febbf6f,56668e8c-9366-5cf8-893d-366c6bd0d572,0.525714285714286,,,epoch,EpochAI,
+e85df8ec-6ff5-5c39-ab00-14cef8c9e749,56668e8c-9366-5cf8-893d-366c6bd0d572,0.837142857142857,,,epoch,EpochAI,
+e8b18c96-c880-59e3-8be4-6a090c6c3f2b,56668e8c-9366-5cf8-893d-366c6bd0d572,0.625714285714286,,,epoch,EpochAI,
+ea4730d4-27d4-52e2-a7fe-c5273cb2b4e3,56668e8c-9366-5cf8-893d-366c6bd0d572,0.68,,,epoch,EpochAI,
+ed6f0090-459a-5d4c-92c4-0b5615491995,56668e8c-9366-5cf8-893d-366c6bd0d572,0.825714285714286,,,epoch,EpochAI,
+ed7f7582-ab30-5a82-96d9-279dec4b41c4,56668e8c-9366-5cf8-893d-366c6bd0d572,0.837142857142857,,,epoch,EpochAI,
+ef6e7801-9304-5c13-b031-de20797f0046,56668e8c-9366-5cf8-893d-366c6bd0d572,0.622857142857143,,,epoch,EpochAI,
+f3e5004f-0284-5da7-a762-4e8446111c75,56668e8c-9366-5cf8-893d-366c6bd0d572,0.534285714285714,,,epoch,EpochAI,
+f51781e6-2f2c-5f83-ad47-b5341c2bd254,56668e8c-9366-5cf8-893d-366c6bd0d572,0.708571428571429,,,epoch,EpochAI,
+f5a0bda3-faae-5e5d-81d8-02447eaf70eb,56668e8c-9366-5cf8-893d-366c6bd0d572,0.7000000000000001,,,epoch,EpochAI,
+f774eb3f-8d0f-531c-8b88-23e84e3414be,56668e8c-9366-5cf8-893d-366c6bd0d572,0.462857142857143,,,epoch,EpochAI,
+f96576b8-987f-5e23-b19e-1658fab0b197,56668e8c-9366-5cf8-893d-366c6bd0d572,0.04,,,epoch,EpochAI,
+fafc169e-80a1-50ce-8da7-9eec3539621a,56668e8c-9366-5cf8-893d-366c6bd0d572,0.705714285714286,,,epoch,EpochAI,
+fd655a9f-8689-5451-8ffe-d47841054b7a,56668e8c-9366-5cf8-893d-366c6bd0d572,0.117142857142857,,,epoch,EpochAI,
 0110ae22-80d3-5180-8053-aa251d0f5a4e,572cb848-2b60-5b88-a730-597010b153de,0.797,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu
 0413d73c-7ab7-5a13-992e-0dfa97b70b2a,572cb848-2b60-5b88-a730-597010b153de,0.4989,,,epoch,INTELLECT-1 Technical Report,https://arxiv.org/abs/2412.01152
 04a694d8-9856-5570-ad47-97849831b6e2,572cb848-2b60-5b88-a730-597010b153de,0.9382566585956417,0.0020311099201047096,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu
@@ -2029,6 +1909,7 @@ f87b6bf9-9171-5467-bcd6-ea744b4c1e38,64d870fa-e324-5c5a-a234-abb8b2fad313,0.748,
 70b28e40-4dec-5e4e-bd9d-9b0d8f10948f,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.2828282828282828,0.0182378308221361,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSadaSwnSdMpYRstc8zvgjJ.eval
 70fc2cc7-dc79-5630-9dbc-d377d009f441,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.6603535353535354,0.0267038586840609,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPyNEkFCfMEReodeE2oiPhh.eval
 714d0db5-0da1-5474-a61a-75d12b959ea6,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.827020202020202,0.0226511240897589,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoD4Jpoi75KWChqTPDaN9aB.eval
+71d25803-9a81-5325-8ce1-8377faaefdb2,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.9154040404040404,0.0167131467530123,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKnePW5CKfnPUogPwmptYFa.eval
 7319b511-d3bf-5d03-8195-9ca00e689997,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.9267676767676768,0.0168649802145014,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTEVNDC9QXBh7PQvX9kHZip.eval
 744a4413-480f-5cd1-a82e-de29142c9b0e,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.6691919191919192,0.028214400938559,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGj8pd5gU9r4LqwDK8XZ4mL.eval
 75f638bb-70fb-5625-8bfa-f9a03765339d,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.2881944444444444,0.0199369122812249,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNeqeQSxHmdUNLk9Ytpo6qo.eval
@@ -2055,6 +1936,7 @@ f87b6bf9-9171-5467-bcd6-ea744b4c1e38,64d870fa-e324-5c5a-a234-abb8b2fad313,0.748,
 83956c3b-3041-5ab3-8616-f7ce719f0812,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.8958333333333334,0.0178958997743628,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeMBLN26MgdzXLL6XgwmKB9.eval
 83b8b126-33dd-5471-b70a-cc65cd2d4e1f,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.6565656565656566,0.0338320122324444,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fg5YE7G6DXb45EH4HxEdiht.eval
 842636a2-c26e-527d-b04a-7dc622b7449f,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.6742424242424242,0.026607011205052,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FELAxkvAigvEVdMmhxiaMiy.eval
+84eec5f4-b937-5fbf-b7d5-ec955ad70a87,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.7089646464646465,0.0274837623900305,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3fW8YxrH2qQ3ffEE3usEtA.eval
 84f975bc-7dbf-5818-b96e-82ed4940e59b,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.7424242424242424,0.0311562695196468,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhP6P5e9zuHPToaQTTQC9A2.eval
 85718c2a-4aea-5b1d-8377-e52a1e078ff8,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.3772095959595959,0.0240689254246201,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FL9yfwZC3snsKZshBXTaXjc.eval
 8876a4fc-dc6e-5545-ade3-59735e751310,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.3876262626262626,0.0247765985354172,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdDeREdDJ5bVyci3APZxzWb.eval
@@ -2083,6 +1965,7 @@ f87b6bf9-9171-5467-bcd6-ea744b4c1e38,64d870fa-e324-5c5a-a234-abb8b2fad313,0.748,
 946ab11b-8769-5b5b-90fa-d32fb1ac37fc,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.8933080808080808,0.0184171555039216,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7RKgYb6sU9XB5RVBRQ3nCB.eval
 9604c07f-bcea-5acf-b9f3-52d3a290e20d,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.5606060606060606,0.0353608594752948,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdwGLob8Vhrwx4Wn376jVmt.eval
 96c627de-d661-590c-8593-dab7df016b29,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.7891414141414141,0.0238884856299119,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FAczFCvkWR5SmdbV7eXruqj.eval
+96da90c7-83c7-5cc6-8ae8-42415320208b,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.865530303030303,0.0193413167418154,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbpWovGLzH5MRm4E9A4X3ds.eval
 96edcc51-a125-5f22-8dd6-c4f487c0a795,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.898989898989899,0.0214697355760553,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFbhcT8NnJUntcyNGubJXY6.eval
 97a031f3-40a5-5a97-afb1-8f1ccefa27b5,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.3289141414141414,0.0325694433356493,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTTa3hu7PgRxHgizVreZsdJ.eval
 97ebca52-d1b5-5737-b4c3-2c6b041d48d9,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.3405934343434343,0.0206813477915864,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FifAM3DJBdm5eU9Y2DjaEvW.eval
@@ -2145,6 +2028,7 @@ c2c8cb8b-a221-5b54-82e3-3858421e8284,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.9652
 c494bab3-30c1-582d-a80c-d887518f453d,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.87,0.02,,epoch_live,Epoch AI internal evaluation,
 c5a5c3df-a6a3-5969-bf49-b55592753bcc,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.8585858585858586,0.0248259097933433,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FaPmR8fV49N98a6NVKpASAf.eval
 c64cdec4-c2d0-5f27-9dc9-a43c40da41af,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.5950126262626263,0.0279512423863727,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4NiUpCrLfz3oFaerkrMeBt.eval
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.9652777777777778,0.0124624850806339,,epoch_live,Epoch AI internal evaluation,
 c89fe833-61e6-5bd8-a23d-c47f4cf1148d,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.6818181818181818,0.0331847733384533,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhJf7Hxg4tgdftQ2QDNHMJA.eval
 c9846f37-0aca-50be-b0a5-7a9aa1463d5c,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.5555555555555556,0.0354029437709536,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgLewKMc7ttCD2moUrgAyYX.eval
 caf13123-b6ac-5e1b-a12c-160af30d3c53,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.6944444444444444,0.027594508998251,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2pSDjMSGDh4HsAxkqUuNQP.eval
@@ -2160,6 +2044,7 @@ d2b66162-2f5e-5f61-9a9c-71af455a4091,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.7121
 d39f5588-912e-5ef9-a178-f9b576f5e6ba,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.8181818181818182,0.0274796030105388,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnE4hmJo3QV6X5jeGWAeAze.eval
 d6a3862e-554d-5351-bd84-564bb1df3fcd,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.307449494949495,0.0202005179734244,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9K6c9b6v9zQrQYtw827BDn.eval
 d78d0734-95a3-57d1-876c-cd11b66e9b27,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.3058712121212121,0.0193705960394135,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSn2qbB2HiySe7NcG28jnyM.eval
+da3cc009-128d-54ca-8aff-e1b712fc9fef,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.9128787878787878,0.0172614668995691,,epoch_live,Epoch AI internal evaluation,
 db1947ae-ffb2-5b14-92af-ee1ad90938c9,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.5410353535353535,0.0281462342016024,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FEXpHB6kFqDjRfG9A5LsDf6.eval
 db210d2d-9fd6-5b51-b481-16d038c73444,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.4788510101010101,0.0263369721787261,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgULKGqAe9nG9syxmYMtkhi.eval
 ddfdcdd4-bc16-55fe-8b0d-b2840d586572,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.2398989898989899,0.0161945103129807,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoWiE4CniV7k5adL5wDh5r8.eval
@@ -2171,6 +2056,7 @@ e2c64e9a-5cb0-574e-b9a8-fd821ebf973a,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.9103
 e399bbba-49d5-5333-a78a-6fa4c174504b,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.9292929292929292,0.0182631054201994,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmLmUnBuX6DYKtb6x46GteM.eval
 e48377ca-a916-5d3a-9ab1-e0c02c6f2170,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.3358585858585858,0.020592418168039,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FESnXA8LqMqhjcsoWQaMLVQ.eval
 e5ac4227-6481-5123-8f65-b9fbbba230a6,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.4747474747474747,0.0262328617535836,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLcttjHHzTyAW6MqNE29xiK.eval
+e72b89fc-06d9-582a-b131-587bb7ccfe69,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.73989898989899,0.0264517460092593,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3D3yEPVWsJ6NW6BChRHTbx.eval
 e8837c58-ccc1-552b-ad3d-87a2666a0eda,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.7323232323232324,0.0315444988827028,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUsx9KaiXvHZU4qrzgc4sLg.eval
 e9eabbc5-20c2-56e6-bbf0-d0143361598e,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.726010101010101,0.0273452810317123,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F46RCssznDADYeg8MuSgvsj.eval
 eb186ed0-b7ff-597f-a348-2b760c02767b,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.4583333333333333,0.0285021932353952,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVhQBa9AViRt2UKSNpEAyjN.eval
@@ -2453,7 +2339,7 @@ fb0e91a9-efb4-54a6-8e06-f651ee939f56,6faf1194-62e1-5748-a0b1-79e288b661cb,0.944,
 fc88657c-e2e7-5b8a-9e77-87845fd09a28,6faf1194-62e1-5748-a0b1-79e288b661cb,0.5898,,,epoch,https://conceptualreasoning.ai/dtbench,
 ffff309d-3f77-5e99-abc8-9072219aeb80,6faf1194-62e1-5748-a0b1-79e288b661cb,0.5004,,,epoch,https://conceptualreasoning.ai/dtbench,
 00be3a52-982c-51f7-b61e-c39d52e400c5,7053140b-f184-51c7-9e62-f2a80b6bf774,0.17,0.0377525168068636,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCtmxkTPbFRofQWTkEw5aSe.eval
-02e0fb55-dc22-5284-ada9-762af1eeb3aa,7053140b-f184-51c7-9e62-f2a80b6bf774,0.39,0.0490207130000197,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSCas4rmf3i7hksNRnbiPc7.eval
+02e0fb55-dc22-5284-ada9-762af1eeb3aa,7053140b-f184-51c7-9e62-f2a80b6bf774,0.42,0.0496044963748858,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXqL6PEHmTqEm9XNGxdK5yK.eval
 0467e0f7-4248-522e-9509-dad2d9fc1b10,7053140b-f184-51c7-9e62-f2a80b6bf774,0.36,0.0482418151324421,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRBFypLgCtFRyC4gsCewHfj.eval
 048c4f4e-3821-5f54-bc3f-146cf3df3134,7053140b-f184-51c7-9e62-f2a80b6bf774,0.11,0.031446603773522,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fgz54krKiBUPt4BfJASJZqi.eval
 05a5c66b-6af4-556f-91e3-4af115f93665,7053140b-f184-51c7-9e62-f2a80b6bf774,0.36,0.0482418151324421,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmjrcPbSQbMApmXPnqhoawd.eval
@@ -2476,6 +2362,7 @@ ffff309d-3f77-5e99-abc8-9072219aeb80,6faf1194-62e1-5748-a0b1-79e288b661cb,0.5004
 1d1282c7-31de-572b-b9bc-257193a57117,7053140b-f184-51c7-9e62-f2a80b6bf774,0.29,0.0456048021572068,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPuHzUbC9C2fJAq7iA5wQpv.eval
 1d5cf778-967c-5e4b-9558-30ff77afc7c0,7053140b-f184-51c7-9e62-f2a80b6bf774,0.2,0.0402015126103684,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FisrAz3SUJUJHGUxsk3sG6V.eval
 1e999e30-3c11-5f84-a52a-f5da0969a79f,7053140b-f184-51c7-9e62-f2a80b6bf774,0.45,0.05,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9ZFhnyMNCKZ8XdR58WGD3D.eval
+1f15b96d-4f29-553d-9585-cfbd224a8d7b,7053140b-f184-51c7-9e62-f2a80b6bf774,0.39,0.0490207130000197,,epoch_live,Epoch AI internal evaluation,
 1f50f5b7-b530-5c22-90e8-e4ad83b3afe0,7053140b-f184-51c7-9e62-f2a80b6bf774,0.02,0.0140705294136289,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMuBMyrNUmTRebT8AA8AY8g.eval
 226cc003-cea3-52af-8a76-60aeccd137f2,7053140b-f184-51c7-9e62-f2a80b6bf774,0.45,0.05,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMeFyTsrHFWVrQJ8QHRjnRw.eval
 2626f048-ade3-5f0d-b8cd-c00174e1cf2d,7053140b-f184-51c7-9e62-f2a80b6bf774,0.26,0.0440844002276808,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNyAvSf73nUe84HuY6Vpjkh.eval
@@ -2486,6 +2373,7 @@ ffff309d-3f77-5e99-abc8-9072219aeb80,6faf1194-62e1-5748-a0b1-79e288b661cb,0.5004
 2eb87b4d-127e-5a6d-8a2d-81d790b2feac,7053140b-f184-51c7-9e62-f2a80b6bf774,0.68,0.046882617226215,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWAavFdihYDHwjGsDNh9toF.eval
 2f004284-f9c4-5ca9-8138-b4c6a80b2ee8,7053140b-f184-51c7-9e62-f2a80b6bf774,0.47,0.0501613558046591,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbxS76CJuVws8iwWU2Wr2PM.eval
 30fc97b2-d356-59ed-b282-a86797decc72,7053140b-f184-51c7-9e62-f2a80b6bf774,0.19,0.0394277244403662,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8fpUqaaFFUfWWNZskndSpp.eval
+312baa2c-cebb-5117-82f9-0895388f99f3,7053140b-f184-51c7-9e62-f2a80b6bf774,0.47,0.0501613558046591,,epoch_live,Epoch AI internal evaluation,
 314a22cb-f963-51f4-b969-5f82c4c67bee,7053140b-f184-51c7-9e62-f2a80b6bf774,0.03,0.0171446607997765,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTfUnmjxgDbgUvDAo6JrD9a.eval
 318e1057-09ba-5729-9d62-91d8ff8dc165,7053140b-f184-51c7-9e62-f2a80b6bf774,0.07,0.0256432399976242,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgzQH7StUXaxAtXgxkTgyxJ.eval
 3478e142-0558-59b9-803e-8ee1f82825f1,7053140b-f184-51c7-9e62-f2a80b6bf774,0.66,0.0476095228569523,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTW6X3wzd6gh9uRJ3AcPpQm.eval
@@ -2531,6 +2419,7 @@ ffff309d-3f77-5e99-abc8-9072219aeb80,6faf1194-62e1-5748-a0b1-79e288b661cb,0.5004
 6c45daf1-b7b0-5024-8a90-c4e943accd6e,7053140b-f184-51c7-9e62-f2a80b6bf774,0.29,0.0456048021572068,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FicTHLT2S2egxYtgbjQHUng.eval
 6eefa290-50dc-5cfb-bf49-4eb3007d8fe3,7053140b-f184-51c7-9e62-f2a80b6bf774,0.62,0.0487831731214563,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5u4XrDnQSRnuXSK6oXKAth.eval
 714d0db5-0da1-5474-a61a-75d12b959ea6,7053140b-f184-51c7-9e62-f2a80b6bf774,0.26,0.0440844002276808,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgajcfzsiUXo8AyTudT22bP.eval
+71d25803-9a81-5325-8ce1-8377faaefdb2,7053140b-f184-51c7-9e62-f2a80b6bf774,0.4,0.0492365963917331,,epoch_live,Epoch AI internal evaluation,
 7319b511-d3bf-5d03-8195-9ca00e689997,7053140b-f184-51c7-9e62-f2a80b6bf774,0.46,0.0500908265962033,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fbq5y6Tp83KLtxC58UDfpyN.eval
 744a4413-480f-5cd1-a82e-de29142c9b0e,7053140b-f184-51c7-9e62-f2a80b6bf774,0.11,0.031446603773522,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTzdbTbqAFB73Tfet8GFzQQ.eval
 782280fe-92fa-5caa-9aa3-91d71a699e89,7053140b-f184-51c7-9e62-f2a80b6bf774,0.51,0.0502418393795691,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFTDFCpXzDTgfgWBNdHLHGc.eval
@@ -2567,6 +2456,7 @@ ffff309d-3f77-5e99-abc8-9072219aeb80,6faf1194-62e1-5748-a0b1-79e288b661cb,0.5004
 914f6797-105d-59dd-99f4-7466458efac6,7053140b-f184-51c7-9e62-f2a80b6bf774,0.19,0.0394277244403662,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDSyqeLiA9LLZF4iaxsTVHL.eval
 939b3f52-b8d3-52a3-a053-5e7d5603382b,7053140b-f184-51c7-9e62-f2a80b6bf774,0.15,0.0358870281282636,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkdPFdnbdEGaSw4krPzeJtY.eval
 946ab11b-8769-5b5b-90fa-d32fb1ac37fc,7053140b-f184-51c7-9e62-f2a80b6bf774,0.21,0.0409360180740332,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhF9zXdtPjSgoDRQuPyfncZ.eval
+96da90c7-83c7-5cc6-8ae8-42415320208b,7053140b-f184-51c7-9e62-f2a80b6bf774,0.07,0.0256432399976242,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7XNm7L5BQPRjAgGgendneR.eval
 96edcc51-a125-5f22-8dd6-c4f487c0a795,7053140b-f184-51c7-9e62-f2a80b6bf774,0.42,0.0496044963748858,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQxrNbLxE4V9iHrUVmVPFHk.eval
 9784593e-a82a-5458-ad18-a2666e0f7454,7053140b-f184-51c7-9e62-f2a80b6bf774,0.36,0.0482418151324421,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfkbBqRDJusguA3zFh6vsu7.eval
 98709b5f-ed78-59d9-adf5-1c37c990c7e2,7053140b-f184-51c7-9e62-f2a80b6bf774,0.06,0.0238683256575942,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5HoXvfpXgnMT3mZ2a8ezkC.eval
@@ -2574,6 +2464,8 @@ ffff309d-3f77-5e99-abc8-9072219aeb80,6faf1194-62e1-5748-a0b1-79e288b661cb,0.5004
 9cf06ff3-483b-5582-95ad-b93bf1ee2f74,7053140b-f184-51c7-9e62-f2a80b6bf774,0.08,0.027265992434429,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8hGkBXjvgrhMoviNRydRTy.eval
 9d145501-8ae5-581e-a090-c21a5e8a53d1,7053140b-f184-51c7-9e62-f2a80b6bf774,0.12,0.032659863237109,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fj99TDv5LAYUSvTUcR47T75.eval
 9d1a843b-0188-5431-8f7e-0187f70ab91b,7053140b-f184-51c7-9e62-f2a80b6bf774,0.45,0.05,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FY9hzf2ioQTW9ezDvCGzTCu.eval
+9e9af03a-6876-5152-8217-61d672d475e6,7053140b-f184-51c7-9e62-f2a80b6bf774,0.52,0.0502116731568678,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fn5cf5V8KzHhpuzUueVveUE.eval
+9f15d53a-c6ee-511e-ad11-8bf4a9b75ac5,7053140b-f184-51c7-9e62-f2a80b6bf774,0.2,0.0402015126103684,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQz9kUMgTb9ko745Ld6hech.eval
 a120762c-aee1-5715-acf9-be09166761d9,7053140b-f184-51c7-9e62-f2a80b6bf774,0.14,0.0348735088019777,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfEgRyzyFYZraNnkkbRVSSg.eval
 a147126b-5c8d-528d-a880-61412bdb9df5,7053140b-f184-51c7-9e62-f2a80b6bf774,0.19,0.0394277244403662,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjDWEviMweCdzGxLfz8sdBm.eval
 a1daf361-b5e6-5a18-a07c-5d24f089bf4b,7053140b-f184-51c7-9e62-f2a80b6bf774,0.59,0.049431107042371,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkXU32N6tFkQLx5ei6nRJFS.eval
@@ -2591,6 +2483,7 @@ b098a367-9a28-5df9-9e51-3110e10b52c3,7053140b-f184-51c7-9e62-f2a80b6bf774,0.45,0
 b339ecb6-520a-580e-9039-ba8d35bbb996,7053140b-f184-51c7-9e62-f2a80b6bf774,0.06,0.0238683256575942,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVajBDnUCyX7uqAfMTbi63j.eval
 b60b8fce-e0a0-5ee6-8711-d9d7b05ff794,7053140b-f184-51c7-9e62-f2a80b6bf774,0.2,0.0402015126103684,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBdoepct3UJMwAXZEGdYqxP.eval
 b6f978a6-fd4f-581e-ace3-a860f8d75aeb,7053140b-f184-51c7-9e62-f2a80b6bf774,0.43,0.0497569851956243,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRLN98bmQSMnc5Zv39BF4M2.eval
+b7578544-e049-5b72-953a-d85ff2df281f,7053140b-f184-51c7-9e62-f2a80b6bf774,0.18,0.0386122919665369,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTrHPu77KZFqdsi5Qyq5WVx.eval
 bbd463a7-4c62-522c-9684-ace6f8f6fec4,7053140b-f184-51c7-9e62-f2a80b6bf774,0.08,0.027265992434429,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWs3g7xtto2fZ7AhuXJfecf.eval
 bd8c2c09-1ff7-5eb7-88af-af27ff485507,7053140b-f184-51c7-9e62-f2a80b6bf774,0.36,0.0482418151324421,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCxCwksDLsyrgTJ5ievyAoq.eval
 be77f5d1-27f2-5b4d-ab8d-1fcb08f492ba,7053140b-f184-51c7-9e62-f2a80b6bf774,0.31,0.0464823198711731,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2jKf4iEfVQnHkgAwEtD9Nn.eval
@@ -2598,6 +2491,7 @@ bfa2a7f3-d319-5c0b-9353-eb3682e39257,7053140b-f184-51c7-9e62-f2a80b6bf774,0.83,0
 bfd896ae-8b2b-52d7-8bd8-3eede5d82c7f,7053140b-f184-51c7-9e62-f2a80b6bf774,0.46,0.0500908265962033,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FC56VHYLMeww2wXebeJh3gg.eval
 c2c8cb8b-a221-5b54-82e3-3858421e8284,7053140b-f184-51c7-9e62-f2a80b6bf774,0.78,0.0416333199893226,,epoch_live,Epoch AI internal evaluation,
 c5a5c3df-a6a3-5969-bf49-b55592753bcc,7053140b-f184-51c7-9e62-f2a80b6bf774,0.29,0.0456048021572068,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbeSbPHiiWcwJBSzYRh7Kh4.eval
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,7053140b-f184-51c7-9e62-f2a80b6bf774,0.85,0.0358870281282636,,epoch_live,Epoch AI internal evaluation,
 c89fe833-61e6-5bd8-a23d-c47f4cf1148d,7053140b-f184-51c7-9e62-f2a80b6bf774,0.06,0.0238683256575942,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgE8uyjscAzcjpuZZNow3d8.eval
 c928fb95-ec6c-51b3-89a3-399a087d731f,7053140b-f184-51c7-9e62-f2a80b6bf774,0.27,0.0446196043338473,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiygB8rn4Xogj5N5x9W7ifT.eval
 c9846f37-0aca-50be-b0a5-7a9aa1463d5c,7053140b-f184-51c7-9e62-f2a80b6bf774,0.02,0.0140705294136289,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fat7F8ntqX3M6rXA38mKkWr.eval
@@ -2611,6 +2505,7 @@ d277afba-d017-5da4-bd1a-e5f586364319,7053140b-f184-51c7-9e62-f2a80b6bf774,0.37,0
 d2b66162-2f5e-5f61-9a9c-71af455a4091,7053140b-f184-51c7-9e62-f2a80b6bf774,0.19,0.0394277244403662,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXi45sLZGyn5sutf7nKRHTk.eval
 d2e8cac6-7964-5242-84d5-e496c0b2fe89,7053140b-f184-51c7-9e62-f2a80b6bf774,0.23,0.042295258468165,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLfDm9pJ9Uttcjcacy9DGv3.eval
 d5d622d1-3974-59e4-a5d4-735362f00643,7053140b-f184-51c7-9e62-f2a80b6bf774,0.08,0.027265992434429,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6bmTzBjpMySeHn65gc5Hu5.eval
+da3cc009-128d-54ca-8aff-e1b712fc9fef,7053140b-f184-51c7-9e62-f2a80b6bf774,0.48,0.0502116731568678,,epoch_live,Epoch AI internal evaluation,
 dcaf24f5-b587-536a-a220-a7655b11dacc,7053140b-f184-51c7-9e62-f2a80b6bf774,0.59,0.049431107042371,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5yc9mNtsSiFQ5PducfGZGT.eval
 e128116f-96f9-5f94-b845-206a14cc599f,7053140b-f184-51c7-9e62-f2a80b6bf774,0.66,0.0476095228569523,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXu34dKTAdpBWL6advf6DMg.eval
 e2c64e9a-5cb0-574e-b9a8-fd821ebf973a,7053140b-f184-51c7-9e62-f2a80b6bf774,0.32,0.046882617226215,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FAzz52eFkXwVJiRCGpaUBwB.eval
@@ -2707,6 +2602,7 @@ fed155d2-f6ea-5e34-99da-0f5a37e6ab09,78580765-1aab-5a92-ace1-f4c6ac680e0c,0.301,
 a1daf361-b5e6-5a18-a07c-5d24f089bf4b,788aeeed-7c48-5632-ba50-ce5f401b975a,0.512,,,epoch,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf
 a4e46881-ba17-59a3-af50-715f9ce59e23,788aeeed-7c48-5632-ba50-ce5f401b975a,0.436,,,epoch,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf
 c2c8cb8b-a221-5b54-82e3-3858421e8284,788aeeed-7c48-5632-ba50-ce5f401b975a,0.564,,,epoch,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,788aeeed-7c48-5632-ba50-ce5f401b975a,0.5529999999999999,,,epoch,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf
 d13ce286-e6f4-58bf-a661-8d135d3917c4,788aeeed-7c48-5632-ba50-ce5f401b975a,0.35,,,epoch,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf
 ea4730d4-27d4-52e2-a7fe-c5273cb2b4e3,788aeeed-7c48-5632-ba50-ce5f401b975a,0.53,,,epoch,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf
 0110ae22-80d3-5180-8053-aa251d0f5a4e,78996834-fd04-50cd-abf8-ff2d1165b2e9,0.7150000000000001,,,epoch,lechmazur/writing Github repository,https://github.com/lechmazur/Writing
@@ -3313,6 +3209,7 @@ fed155d2-f6ea-5e34-99da-0f5a37e6ab09,8f8cc8b9-f1e6-5902-9ac8-13a86e4bd747,0.2189
 0f650a33-dc38-52de-9f1c-a3bff1f0fde4,8fc2ca29-9cf9-5b32-8ab5-0b871ab0bd5e,0.0583,,,epoch,EpochAI,
 1cfcfb62-f81b-5a86-8e39-d7304226940d,8fc2ca29-9cf9-5b32-8ab5-0b871ab0bd5e,0.0125,,,epoch,EpochAI,
 3a4d9ba0-8a0c-5e6d-8ecb-77766cb0a33e,8fc2ca29-9cf9-5b32-8ab5-0b871ab0bd5e,0.0292,,,seal,Scale SEAL (rli),https://labs.scale.com/leaderboard/rli
+3fd10fb2-a3b7-57b4-91da-8c940837c83c,8fc2ca29-9cf9-5b32-8ab5-0b871ab0bd5e,0.23329999999999998,,,seal,Scale SEAL (rli),https://labs.scale.com/leaderboard/rli
 4527b7b1-5ea3-5424-b003-0b03d59f1860,8fc2ca29-9cf9-5b32-8ab5-0b871ab0bd5e,0.0958,,,epoch,EpochAI,
 6850cfcb-e6a3-5af4-af60-5dc27a6c10d4,8fc2ca29-9cf9-5b32-8ab5-0b871ab0bd5e,0.025,,,epoch,EpochAI,
 68d306f4-b122-5f89-9d4a-63530ced57ca,8fc2ca29-9cf9-5b32-8ab5-0b871ab0bd5e,0.0208,,,epoch,EpochAI,
@@ -3784,7 +3681,7 @@ f603f731-bd9b-51e6-b40b-0e4569091392,9591d2c4-f6bc-5607-bb7a-ae64d6377bd8,0.11,,
 fcf431b0-7ba1-574e-aea7-449bc578ba24,9591d2c4-f6bc-5607-bb7a-ae64d6377bd8,0.980288,0.003829,,gpai_runs,GPAI Policy Lab run 20261112_claude-opus-4-6_none_gsm8k (1 epochs x 1319 questions),https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/tree/main/0_input/feed/gpai_runs/runs/20261112_claude-opus-4-6_none_gsm8k
 fe118602-7980-5b85-bbd9-4feb9e7eb9ca,9591d2c4-f6bc-5607-bb7a-ae64d6377bd8,0.216,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186
 00e80d9f-c1ad-5289-a122-674783c481c1,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.4474835886214442,0.01640381033978137,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
-02e0fb55-dc22-5284-ada9-762af1eeb3aa,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.09,0.0090543902048664,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiknVxrjw7i3eAx5FyBzmXU.eval
+02e0fb55-dc22-5284-ada9-762af1eeb3aa,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.086,0.0088703259625947,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBe4tQutqhefHtcCuqYBcbW.eval
 0467e0f7-4248-522e-9509-dad2d9fc1b10,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.494,0.0158181608986068,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCxHSa2gY7ySiPPGTZEZaRt.eval
 04a694d8-9856-5570-ad47-97849831b6e2,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.7377049180327868,0.014516714513737537,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 063547db-a4f4-55c8-b662-98ee15c51f18,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.5576730190571715,0.0157373593971801,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDMjUrG6eZEqwcQ4SqUoViu.eval
@@ -3799,13 +3696,16 @@ fe118602-7980-5b85-bbd9-4feb9e7eb9ca,9591d2c4-f6bc-5607-bb7a-ae64d6377bd8,0.216,
 1cf70785-245b-510b-8464-d402554c7d17,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.739,0.0138950376779651,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdfT5VD7cQug8XW6GQHyJUF.eval
 1cfcfb62-f81b-5a86-8e39-d7304226940d,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.7210300429,0.014760747668367347,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 1d1282c7-31de-572b-b9bc-257193a57117,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.224,0.0131908300723645,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJYSfRXRddi6hYzpnSD3G7V.eval
+1f15b96d-4f29-553d-9585-cfbd224a8d7b,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.37,0.0152752523165194,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJjagkYRRaBuoTJpLYDh9De.eval
 1f3fccb4-0a04-5113-992e-7e9bf72b63d1,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.707,0.0143999429984412,,epoch_live,Epoch AI internal evaluation,
 254b0e39-958f-5f4f-9379-771eeea856cd,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.222684703433923,0.013213411790491021,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 3071639d-5be1-5a32-a114-b374ebf24a26,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.10683760683760683,0.010461433627028498,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
+312baa2c-cebb-5117-82f9-0895388f99f3,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.296,0.014442734941575,,epoch_live,Epoch AI internal evaluation,
 318de742-7d7e-5306-a6f4-3a8a02ef8cae,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.5381443298969072,0.016163037019172412,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 3478e142-0558-59b9-803e-8ee1f82825f1,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.573,0.0156497896444621,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBixeio8A6SejZtUzFXFSXK.eval
 3535a73f-153a-5c53-b82e-991ef3a8389a,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.0594503645541222,0.008315897849622195,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 39bbc212-b924-545f-af28-a227674747c1,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.6436420722135008,0.01535857793863228,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
+3a218f6f-2cb2-57ed-9015-bdc6807b3e46,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.7631441957313899,0.013199063517766577,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 3b26cf34-5603-56fb-945b-dcb93e294de5,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.493,0.0158177495618435,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTpHYtuPG6kYZFvMK7Z6Hqj.eval
 3daa088c-0460-52bb-9885-f0a9488ce842,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.3492222779729051,0.015170712962608674,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 40de7350-1962-5868-b516-5aa074b95815,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.708,0.0143855115634774,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FExyL3GN8s34tizrXV3VmS3.eval
@@ -3843,6 +3743,7 @@ fe118602-7980-5b85-bbd9-4feb9e7eb9ca,9591d2c4-f6bc-5607-bb7a-ae64d6377bd8,0.216,
 6850cfcb-e6a3-5af4-af60-5dc27a6c10d4,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.327,0.0148422131534111,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fesr5dcSuHiVoteo6vZfHjP.eval
 68b6bd41-08e9-58c8-a26c-c5ea2d9b2690,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.419,0.0156103389675779,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPWieWgMJqvCcm7zkN9iYqH.eval
 714d0db5-0da1-5474-a61a-75d12b959ea6,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.328,0.0148538424872703,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCyw3GA9a64AmT4pqLAhtTF.eval
+71d25803-9a81-5325-8ce1-8377faaefdb2,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.393,0.0154528246540815,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FauEB5bUpZzBCWLUf9rJyfv.eval
 7319b511-d3bf-5d03-8195-9ca00e689997,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.458,0.0157633906404835,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fbfftd5EzUK9yAekafEofvK.eval
 744a4413-480f-5cd1-a82e-de29142c9b0e,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.311,0.0146455963857226,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FavdYKfKUuY6EvfVdxftBE8.eval
 77407fc7-1edd-5eb6-a368-378062280c17,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.343,0.015019206922357,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRbXXg4JEbTSBnzw3CMSHnD.eval
@@ -3858,6 +3759,7 @@ fe118602-7980-5b85-bbd9-4feb9e7eb9ca,9591d2c4-f6bc-5607-bb7a-ae64d6377bd8,0.216,
 82df398f-440d-52b6-8afe-6a663e8d78da,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.1591591591591591,0.0115799703212136,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFoMSS4FmH3VxpsvZiUJPCv.eval
 838e81ab-35da-504e-b566-0d714556aca1,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.668,0.0148995972428115,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7cc6cDCXjsPjtKt36bbeMR.eval
 83956c3b-3041-5ab3-8616-f7ce719f0812,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.297,0.0144568322948009,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9wS2NJacFaJp9tkq8FSRyF.eval
+84eec5f4-b937-5fbf-b7d5-ec955ad70a87,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.073,0.0082303547152439,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FY2mhcfQXzu7qru4Zew496b.eval
 85718c2a-4aea-5b1d-8377-e52a1e078ff8,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.0906344410876133,0.00962227126355056,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 8892f15b-006b-5919-a6e7-02fe82525238,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.34,0.0149874822643639,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FR2fMFAtRXah864hMifdQGV.eval
 889d8957-edfb-53c4-9791-6c29a8c260f7,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.126,0.0104992492224079,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNxVp4VF8uQbL5S6hx6HFRB.eval
@@ -3879,12 +3781,14 @@ fe118602-7980-5b85-bbd9-4feb9e7eb9ca,9591d2c4-f6bc-5607-bb7a-ae64d6377bd8,0.216,
 90fb55a8-bd08-5dc4-bc0c-2533bc3081c7,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.294,0.0144142905400082,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZ3pjKgAULY9j9wmzQpdqZG.eval
 914f6797-105d-59dd-99f4-7466458efac6,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.469939879759519,0.0158065153323553,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSq9xqkVTmFvELpQy9KH5TM.eval
 946ab11b-8769-5b5b-90fa-d32fb1ac37fc,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.447,0.0157301760460091,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7TdGnviq5zZhNSXK5nJSAL.eval
+96da90c7-83c7-5cc6-8ae8-42415320208b,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.109,0.0098598284070371,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fb4oYaNUkP5yEZnyqT4H4k6.eval
 9784593e-a82a-5458-ad18-a2666e0f7454,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.541,0.0157660257378823,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkJsZPr4qVFgYzKv39fBRk6.eval
 97ebca52-d1b5-5737-b4c3-2c6b041d48d9,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.1784424961320268,0.012050693641875613,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 9c3cfb92-d076-5cbf-bc5f-f1777ab1d1f9,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.3907815631262525,0.015742942099132913,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 9d1a843b-0188-5431-8f7e-0187f70ab91b,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.343,0.015019206922357,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXp4qkZ32zjDeSYii2eQpnm.eval
 9e043540-7469-5c81-b963-4c61d5d7f10c,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.23890339425587467,0.01526557913306549,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 9e6781e8-0021-54e4-bf15-41071ac8b1c3,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.5936794582392777,0.016110478021560053,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
+9f15d53a-c6ee-511e-ad11-8bf4a9b75ac5,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.129,0.0106052567847964,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7RQ4abX6PfmL9cWTb8YQNV.eval
 a147126b-5c8d-528d-a880-61412bdb9df5,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.44533869885982563,0.016070820106119297,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 a1daf361-b5e6-5a18-a07c-5d24f089bf4b,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.465,0.01578049505003,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGtJ5yd3ZPQ7HVcm6Q9ssQz.eval
 a47ab0fe-3885-5b4e-a41a-4e31abcf3181,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.2921195652173913,0.016150881229155766,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
@@ -3902,6 +3806,7 @@ b35da3fc-cf68-5251-9b87-93fd08a6347d,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.5371
 b5cb2318-c25d-5e69-a0a4-26e4b878e958,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.0670335167583792,0.008146164919194286,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 b60b8fce-e0a0-5ee6-8711-d9d7b05ff794,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.394,0.0154597219574933,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGvNEYw523w8aUy63WpgovD.eval
 b6f978a6-fd4f-581e-ace3-a860f8d75aeb,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.599,0.0155061097454983,,epoch_live,Epoch AI internal evaluation,
+b7578544-e049-5b72-953a-d85ff2df281f,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.097,0.009363689373248,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMm5YCJDDbSJ22vmf54BvCy.eval
 b8c85b14-dfd2-5b56-8373-4768d38cca81,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.4414414414414414,0.0157183022387942,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4LWNorP8Fy8V8doxirNFcH.eval
 bd8c2c09-1ff7-5eb7-88af-af27ff485507,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.501,0.0158192682905768,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgTLurbyKU63i2opsGkJGwh.eval
 bfa2a7f3-d319-5c0b-9353-eb3682e39257,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.752,0.0136631871348775,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoNv3qiZwkezTmFHngNKsne.eval
@@ -3911,17 +3816,18 @@ c04ed4ab-9cda-56a2-9056-c3f5d0d19f05,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.4154
 c2c8cb8b-a221-5b54-82e3-3858421e8284,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.777,0.0131698308434256,,epoch_live,Epoch AI internal evaluation,
 c494bab3-30c1-582d-a80c-d887518f453d,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.5185185185185186,0.016256013570728825,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 c61bc40a-403f-5ca2-8886-38dedb2c83ee,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.7580562659846546,0.013120784955197692,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.764,0.0134344514024386,,epoch_live,Epoch AI internal evaluation,
 caf13123-b6ac-5e1b-a12c-160af30d3c53,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.117,0.0101692878027133,,epoch_live,Epoch AI internal evaluation,
 cb05d92b-9bca-5520-bf88-fe3ee03737a5,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.662,0.0149659607102243,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FF83pa7Gfsb4UNVttTnS5Hk.eval
 cb8fdec5-c706-5ab2-8ef6-966f84289dc1,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.5286160249739854,0.015929938427242277,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 cd313130-5b35-580c-850f-0a72de4c400c,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.3900414937759336,0.01696062036891658,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 cd6165a8-2737-5cf9-9152-383786cb1248,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.473,0.0157962185513027,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnBcLJJomVoeg2zh5F8Mnsu.eval
-d0b2782b-0f66-55dd-a7e4-e4b5196b19bd,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.132,0.0107093739635279,,epoch_live,Epoch AI internal evaluation,
 d1daf468-a9d9-59b3-923b-be379522f7ab,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.0681699003670686,0.008520516100024796,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 d22e3096-119a-5570-a80b-7ae772ff4179,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.342,0.0150087061821218,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWgjFZzojpiv54XqUhvfuUG.eval
 d451030c-63c6-5b8d-92be-ce8e50f33834,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.2426065162907268,0.013604433463530274,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 d77f6af4-4e22-582c-b36d-d2dda54d663b,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.5200400801603207,0.0158224348163524,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiyPiR8GUuyNNA6Fssziq32.eval
 d8b8fec6-4a39-5fc6-bde3-19c43acfd37d,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.191,0.0124367871121794,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeJfbDKqeg9kNXFoxpeV7HG.eval
+da3cc009-128d-54ca-8aff-e1b712fc9fef,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.613,0.015410011955494,,epoch_live,Epoch AI internal evaluation,
 dcaf24f5-b587-536a-a220-a7655b11dacc,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.463,0.0157759272272624,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRfSJbuuuMkeVHQj7xrth4u.eval
 dfdcd706-2b34-54ff-bb92-5930714047b9,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.1118951612903225,0.01031288935436546,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 e0d02856-1db1-5660-8957-dd11bae9e534,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.7559555320275279,0.013319943698224285,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
@@ -3931,6 +3837,7 @@ e399bbba-49d5-5333-a78a-6fa4c174504b,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.6329
 e47a178e-61aa-5ff5-9c0a-d3af0febbf6f,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.566,0.015680876566375,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdNuxLdV4DWqfSvtTq6NnK8.eval
 e485072b-80f5-5cc0-9cbe-4d81760f22c7,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.33081190115985876,0.014535785171211029,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified
 e570dd31-b940-537b-80d0-f06e0f3aa6f9,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.63,0.0152752523165194,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTijCafTTJUFrJ6jPGvBbgq.eval
+e72b89fc-06d9-582a-b131-587bb7ccfe69,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.069,0.0080189340503151,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLf3T589zGDPoh8PrabxDPh.eval
 e9eabbc5-20c2-56e6-bbf0-d0143361598e,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.4874874874874875,0.0158222667554679,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfXG2GPt5F25tHRTPhAoZ4K.eval
 eb4fb400-c4be-55ff-a0bb-49113df198c6,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.349,0.015080663991563,,epoch_live,Epoch AI internal evaluation,
 ebea29a1-3c5d-55ac-8069-8b35b197d0c5,989c9bdc-0071-5daa-b9d3-e29f15a8fd15,0.315,0.0146966319607926,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3rTiRa2THK8MWXtVJZQHxS.eval
@@ -3996,6 +3903,7 @@ fafc169e-80a1-50ce-8da7-9eec3539621a,9933af01-a7db-544e-9e82-a1a7f7c1b291,0.297,
 662980f9-93c5-5540-b67f-12f5e574576e,9a094cc5-e3b6-5ec4-97d2-39d925d59b1e,0.313,,mini-SWE-agent,seal,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench
 6b0d22fa-352e-5272-ac4e-ccff612d06b2,9a094cc5-e3b6-5ec4-97d2-39d925d59b1e,0.36200000000000004,,mini-SWE-agent,seal,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench
 6c9e01bc-c5c9-5044-8856-fdc5581c2cd8,9a094cc5-e3b6-5ec4-97d2-39d925d59b1e,0.37799999999999995,,mini-SWE-agent,seal,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench
+71d25803-9a81-5325-8ce1-8377faaefdb2,9a094cc5-e3b6-5ec4-97d2-39d925d59b1e,0.4959,,mini-SWE-agent,seal,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench
 7319b511-d3bf-5d03-8195-9ca00e689997,9a094cc5-e3b6-5ec4-97d2-39d925d59b1e,0.5285,,mini-SWE-agent,seal,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench
 782280fe-92fa-5caa-9aa3-91d71a699e89,9a094cc5-e3b6-5ec4-97d2-39d925d59b1e,0.419,,Gemini CLI,seal,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench
 7ad61a8d-abe0-54fc-9343-8d7cd5736683,9a094cc5-e3b6-5ec4-97d2-39d925d59b1e,0.654,,mini-SWE-agent,seal,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench
@@ -4400,7 +4308,6 @@ fed155d2-f6ea-5e34-99da-0f5a37e6ab09,a8fd9ad1-db96-57e2-a752-534e7d399429,0.55,,
 8cac752e-06b4-5fd9-ba2e-f225b3c0bd56,acddb832-1a34-5820-a2d3-05681c5161e3,0.604494382022,,Codex CLI,epoch,https://www.tbench.ai/leaderboard/terminal-bench/2.0,
 935de1ee-c0c0-59a6-afeb-a6e0c95046ed,acddb832-1a34-5820-a2d3-05681c5161e3,0.524157303371,,Terminus 2,epoch,https://www.tbench.ai/leaderboard/terminal-bench/2.0,
 954c29d4-0620-548b-b332-0267ea627b5d,acddb832-1a34-5820-a2d3-05681c5161e3,0.24531835206,,Terminus 2,epoch,https://www.tbench.ai/leaderboard/terminal-bench/2.0,
-9fd43f8e-dea3-5eec-b580-34a45a75da5f,acddb832-1a34-5820-a2d3-05681c5161e3,0.591,,Letta Code,epoch,Terminal-Bench v2 Leaderboard,
 a1aba5df-ad83-5100-9a6d-8317b89935aa,acddb832-1a34-5820-a2d3-05681c5161e3,0.8022471910110001,,WOZCODE,epoch,https://www.tbench.ai/leaderboard/terminal-bench/2.0,
 aaf07b6b-5651-530e-b727-a4ad51134a70,acddb832-1a34-5820-a2d3-05681c5161e3,0.6651685393260001,,Deep Agents,epoch,https://www.tbench.ai/leaderboard/terminal-bench/2.0,
 ab486689-31ad-5a12-af5e-f2d41119770e,acddb832-1a34-5820-a2d3-05681c5161e3,0.332584269663,,Crux,epoch,https://www.tbench.ai/leaderboard/terminal-bench/2.0,
@@ -4597,19 +4504,6 @@ f603f731-bd9b-51e6-b40b-0e4569091392,b812b198-64a0-5b54-bdd2-018cbce4626b,0.701,
 f6521b57-572c-5c47-a59c-cdc9298174e0,b812b198-64a0-5b54-bdd2-018cbce4626b,0.638,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450
 fcf431b0-7ba1-574e-aea7-449bc578ba24,b812b198-64a0-5b54-bdd2-018cbce4626b,0.917916,0.007715,,gpai_runs,GPAI Policy Lab run 20261112_claude-opus-4-6_none_commonsense (1 epochs x 1267 questions),https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/tree/main/0_input/feed/gpai_runs/runs/20261112_claude-opus-4-6_none_commonsense
 fe118602-7980-5b85-bbd9-4feb9e7eb9ca,b812b198-64a0-5b54-bdd2-018cbce4626b,0.571,,,epoch,Qwen2.5-Coder Technical Report,https://arxiv.org/pdf/2409.12186
-315f1a07-56b2-5fcb-9bdb-f28716a16d02,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.8339,,,board_rows,"OSWorld-Verified leaderboard (os-world.github.io, read 2026-11-17; general model, 100 steps, single rollout)",https://os-world.github.io/
-3ae3be7a-98cf-500b-b96a-8f2cc42cb508,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.23,,,epoch,OS World Website,https://os-world.github.io/
-4353d92d-b418-58a9-8dc3-a3ec8eb88387,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.721,,,epoch,OS World Website,https://os-world.github.io/
-70fc2cc7-dc79-5630-9dbc-d377d009f441,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.358,,,epoch,OS World Website,https://os-world.github.io/
-77407fc7-1edd-5eb6-a368-378062280c17,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.633,,,epoch,OS World Website,https://os-world.github.io/
-9a4c32e0-2da4-5bca-93f2-103393146aaf,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.7306,,,board_rows,"OSWorld-Verified leaderboard (os-world.github.io, read 2026-11-17; general model, 100 steps, single rollout)",https://os-world.github.io/
-b30dd13c-0391-5ba5-b1c0-119e706da158,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.313,,,epoch,OS World Website,https://os-world.github.io/
-b339ecb6-520a-580e-9039-ba8d35bbb996,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.629,,,epoch,OS World Website,https://os-world.github.io/
-cb9c41f2-b5a0-5530-aadd-97b691c0ce17,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.733,,,board_rows,"OSWorld-Verified leaderboard (os-world.github.io, read 2026-11-17; general model, 100 steps, single rollout)",https://os-world.github.io/
-def8f283-1576-562c-81c8-3db93aa5a7c3,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.439,,,epoch,OS World Website,https://os-world.github.io/
-e104c548-30ab-5db6-bb31-72054db06899,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.05,,,epoch,OS World Website,https://os-world.github.io/
-eb97f810-3ca3-5772-9880-52ac7417232f,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.6629999999999999,,,epoch,Anthropic annoucement,https://www.anthropic.com/news/claude-opus-4-5
-f49a7465-1957-5bb1-a54d-6d8088830b0b,b9ebbe3a-3aea-5306-a334-d3cf42d1db31,0.8596,,,board_rows,"OSWorld-Verified leaderboard (os-world.github.io, read 2026-11-17; general model, 100 steps, single rollout)",https://os-world.github.io/
 00be3a52-982c-51f7-b61e-c39d52e400c5,ba5e3179-81c3-5388-ad9a-15f32e677ecf,0.337,,,epoch,https://conceptualreasoning.ai/lmca,
 00f9354b-eca0-5e02-8d5c-27a065b4dbda,ba5e3179-81c3-5388-ad9a-15f32e677ecf,0.3848,,,epoch,https://conceptualreasoning.ai/lmca,
 01824fbe-7334-5bdd-9b37-16e0f25d2ac8,ba5e3179-81c3-5388-ad9a-15f32e677ecf,0.4545,,,epoch,https://conceptualreasoning.ai/lmca,
@@ -4865,10 +4759,12 @@ f9d0bea8-4c49-5762-b85c-253ef349024b,bb413e20-4afc-5bb3-b3aa-cd3d1d4f5a42,0.9147
 1c922516-3585-503a-8965-2f65aaff0550,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.6842105263157895,0.027582557383453,,epoch_live,Epoch AI internal evaluation,
 1cf70785-245b-510b-8464-d402554c7d17,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.936842105263158,0.0144340382953437,,epoch_live,Epoch AI internal evaluation,
 1d5cf778-967c-5e4b-9558-30ff77afc7c0,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.2035087719298245,0.0238903710697456,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBNSjwbcpNSaDXHF7gC9WoN.eval
+1f15b96d-4f29-553d-9585-cfbd224a8d7b,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.6736842105263158,0.0278219815703244,,epoch_live,Epoch AI internal evaluation,
 29c0aaba-d0b0-50af-af83-d4efa0c65b51,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.5473684210526316,0.0295360982699221,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUnKHyc2idtTmoTUGxGeNJV.eval
 2aac3477-1bb4-549b-9849-fc268c1b9fa6,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.2596491228070175,0.0260167508223855,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8o2J9uQLKDCTiCFwYdkJRK.eval
 2ba31442-ef10-56df-985a-c0b867b6ea77,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.7263157894736842,0.0264562596386291,,epoch_live,Epoch AI internal evaluation,
 2f004284-f9c4-5ca9-8138-b4c6a80b2ee8,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.8701754385964913,0.019944477920133,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FE28uZiJvrPgKtawbJpoZQ8.eval
+312baa2c-cebb-5117-82f9-0895388f99f3,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.8,0.023735633163877,,epoch_live,Epoch AI internal evaluation,
 3478e142-0558-59b9-803e-8ee1f82825f1,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.9087719298245616,0.0170856901441667,,epoch_live,Epoch AI internal evaluation,
 367af7ab-6a2d-56d5-b1e0-308932246010,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.287719298245614,0.0268627775130125,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWorgtXwbnWQSAzMfPgbBH9.eval
 3ae3be7a-98cf-500b-b96a-8f2cc42cb508,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.2982456140350877,0.0271469117212201,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQV5JgKBrZtfVmNj9fRWJKA.eval
@@ -4897,6 +4793,7 @@ f9d0bea8-4c49-5762-b85c-253ef349024b,bb413e20-4afc-5bb3-b3aa-cd3d1d4f5a42,0.9147
 6bdc846c-b7b2-5a91-a5a2-2e2d7da9dc58,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.2245614035087719,0.0247617932894968,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVcuyQvF8LWuYhQCx2FGDHh.eval
 6e670a0d-408c-5a4b-a75b-91dca7a5ee80,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.1263157894736842,0.0197127354633578,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5eRkmXCURH2pRbhJoukfnC.eval
 6eefa290-50dc-5cfb-bf49-4eb3007d8fe3,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.8771929824561403,0.01947601034153,,epoch_live,Epoch AI internal evaluation,
+71d25803-9a81-5325-8ce1-8377faaefdb2,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.6982456140350877,0.0272377816331515,,epoch_live,Epoch AI internal evaluation,
 7319b511-d3bf-5d03-8195-9ca00e689997,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.7473684210526316,0.0257841025556124,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FABT89ieSWGnGj4RYMduHiG.eval
 744a4413-480f-5cd1-a82e-de29142c9b0e,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.0596491228070175,0.0140536077463377,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkCG2nzspryMy7LBwWPqwXy.eval
 7685eee2-ed78-5bb5-bd76-1815afc6ab3f,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.1824561403508772,0.022917941277334,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FafxoicJc4C6caVDwUpsiME.eval
@@ -4930,6 +4827,7 @@ f9d0bea8-4c49-5762-b85c-253ef349024b,bb413e20-4afc-5bb3-b3aa-cd3d1d4f5a42,0.9147
 9784593e-a82a-5458-ad18-a2666e0f7454,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.7859649122807018,0.0243380005532623,,epoch_live,Epoch AI internal evaluation,
 9cf06ff3-483b-5582-95ad-b93bf1ee2f74,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.1017543859649122,0.0179396907212863,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4RnNJhaFMGdLSFjoHHMR8k.eval
 9e9af03a-6876-5152-8217-61d672d475e6,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.8210526315789474,0.0227451595033274,,epoch_live,Epoch AI internal evaluation,
+9f15d53a-c6ee-511e-ad11-8bf4a9b75ac5,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.4947368421052631,0.0296678976674019,,epoch_live,Epoch AI internal evaluation,
 a1daf361-b5e6-5a18-a07c-5d24f089bf4b,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.887719298245614,0.0187340303605242,,epoch_live,Epoch AI internal evaluation,
 a440b5a2-2106-5b29-8f2c-bd6b54b4dcb1,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.0175438596491228,0.007790404136612,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnFt6PoshWAVXE6iH9PQgo2.eval
 a63f29ea-cb11-5899-86bc-8322ee4f05d7,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.1824561403508772,0.022917941277334,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSrVpkvKRweaBHSVwPLAhBQ.eval
@@ -4943,6 +4841,7 @@ bd8c2c09-1ff7-5eb7-88af-af27ff485507,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.5543
 bfa2a7f3-d319-5c0b-9353-eb3682e39257,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.912280701754386,0.016786209858442,,epoch_live,Epoch AI internal evaluation,
 bfd896ae-8b2b-52d7-8bd8-3eede5d82c7f,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.6456140350877193,0.0283834752054356,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fb6yWmeFgsWeEiG9Qzs3NSf.eval
 c2c8cb8b-a221-5b54-82e3-3858421e8284,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.9052631578947368,0.0173775163192761,,epoch_live,Epoch AI internal evaluation,
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.9438596491228072,0.0136594150423,,epoch_live,Epoch AI internal evaluation,
 c89fe833-61e6-5bd8-a23d-c47f4cf1148d,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.0385964912280701,0.0114305622717529,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FabYpn5zgPpRdBoYdzuinPt.eval
 c928fb95-ec6c-51b3-89a3-399a087d731f,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.3719298245614035,0.0286797537510746,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJ2DWDpGLBhihZx82M3hhug.eval
 c9846f37-0aca-50be-b0a5-7a9aa1463d5c,bbe73a4e-1e37-5698-ae79-cbc09f59358d,0.0456140350877193,0.0123808966447484,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKDQZWiPXB2VXc4bj4GJQW4.eval
@@ -5153,6 +5052,7 @@ e1926c8a-2a11-516f-a551-5c624888ea56,c212dd3f-8470-5cd7-bbdb-02fe4fca2e83,0.0,,,
 318de742-7d7e-5306-a6f4-3a8a02ef8cae,c46b5c6e-1933-5584-abcf-9515ed18baa9,0.2733188720173536,,,epoch,https://andonlabs.com/evals/blueprint-bench-2,
 36dffa4f-7102-505c-bc25-e1b8c38be478,c46b5c6e-1933-5584-abcf-9515ed18baa9,0.3123644251626898,,,epoch,https://andonlabs.com/evals/blueprint-bench-2,
 39bbc212-b924-545f-af28-a227674747c1,c46b5c6e-1933-5584-abcf-9515ed18baa9,0.3687635574837309,,,epoch,https://andonlabs.com/evals/blueprint-bench-2,
+3a218f6f-2cb2-57ed-9015-bdc6807b3e46,c46b5c6e-1933-5584-abcf-9515ed18baa9,0.6117136659436008,,,epoch,https://andonlabs.com/evals/blueprint-bench-2,
 43134d16-08a7-5c5f-a809-ea3b2386a30a,c46b5c6e-1933-5584-abcf-9515ed18baa9,0.5704989154013016,,,epoch,https://andonlabs.com/evals/blueprint-bench-2,
 55b66904-b553-5ff6-a124-ef1ad04b84ea,c46b5c6e-1933-5584-abcf-9515ed18baa9,0.0,,,epoch,https://andonlabs.com/evals/blueprint-bench-2,
 5680f719-6af7-56ac-9fa8-561357fbfe14,c46b5c6e-1933-5584-abcf-9515ed18baa9,0.336225596529284,,,epoch,https://andonlabs.com/evals/blueprint-bench-2,
@@ -5485,6 +5385,7 @@ d451030c-63c6-5b8d-92be-ce8e50f33834,cb799dbb-6fe0-5de6-aea1-2cf67f6aba7d,0.4,,,
 1d1282c7-31de-572b-b9bc-257193a57117,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9944444444444444,0.0038834738634418,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgmJrht9jW92sRXiYyfSqEP.eval
 1d5cf778-967c-5e4b-9558-30ff77afc7c0,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.6888888888888889,0.0697920592732311,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbxvsuZ4Xpi3gZ4rsA8T7kV.eval
 1e999e30-3c11-5f84-a52a-f5da0969a79f,cc417b11-5486-5d0f-8a3c-21db2f51b772,1.0,0.0,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhwrnvtEbDAocFtjcsHqsQh.eval
+1f15b96d-4f29-553d-9585-cfbd224a8d7b,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9722222222222222,0.0131094417701185,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfzUyoADBkyjvbCA9uBYHCU.eval
 1f50f5b7-b530-5c22-90e8-e4ad83b3afe0,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.6222222222222222,0.0730911212732345,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUBKiF8QVUmHwqgx4rF7CDA.eval
 1f85e0a1-f915-595d-9f09-5943bd435fe6,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.4222222222222222,0.074460272702958,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FaCbfcxGpLpPc9XkZNcuF4o.eval
 2100e63c-ec66-532d-bb4a-0443dfa8914f,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.1625,0.0411137557161944,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQdGZ2m52PWt3EkLPbcoRwz.eval
@@ -5498,6 +5399,7 @@ d451030c-63c6-5b8d-92be-ce8e50f33834,cb799dbb-6fe0-5de6-aea1-2cf67f6aba7d,0.4,,,
 2ec3284c-3b30-584c-a20e-179382033fae,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.6,0.0738548945875996,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXz2F28L5k8HFNfY7Lo8Ggw.eval
 2f004284-f9c4-5ca9-8138-b4c6a80b2ee8,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9972222222222222,0.0027777777777777,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeiLEpRUvK48wUKDh4sYkzV.eval
 30fc97b2-d356-59ed-b282-a86797decc72,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.8444444444444444,0.0546389023688829,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbezRyWjXxqHnQeiL4MkSfZ.eval
+312baa2c-cebb-5117-82f9-0895388f99f3,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9972222222222222,0.0027777777777777,,epoch_live,Epoch AI internal evaluation,
 314a22cb-f963-51f4-b969-5f82c4c67bee,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.5777777777777777,0.074460272702958,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Ffjxs2EWts9GjpuBtFD5BN3.eval
 318e1057-09ba-5729-9d62-91d8ff8dc165,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.5111111111111111,0.0753592220347252,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fivr2LfmdZoCMfLME7jh2L8.eval
 31a200c8-d0e6-5040-b603-5d2ea8d58414,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.0847222222222222,0.0247426427977093,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbHLfPfZj8HgD9Gef75NtrM.eval
@@ -5580,6 +5482,7 @@ d451030c-63c6-5b8d-92be-ce8e50f33834,cb799dbb-6fe0-5de6-aea1-2cf67f6aba7d,0.4,,,
 70b28e40-4dec-5e4e-bd9d-9b0d8f10948f,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.0277777777777777,0.0142626477236797,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgVnaLSupMCiWmiScxfMLx3.eval
 70fc2cc7-dc79-5630-9dbc-d377d009f441,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.2194444444444444,0.0481516890371129,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FN2NcmgmHyGJ9HNmQe5yvcS.eval
 714d0db5-0da1-5474-a61a-75d12b959ea6,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.7888888888888889,0.0500665942603501,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5Hcw3Td96qF66quWrDMKJB.eval
+71d25803-9a81-5325-8ce1-8377faaefdb2,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9722222222222222,0.0136981857122379,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F79Q2QUT6JgPFvfsiHdjtoW.eval
 7319b511-d3bf-5d03-8195-9ca00e689997,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9944444444444444,0.0038834738634418,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FaGRKHaq9uSawfYVpC565zU.eval
 744a4413-480f-5cd1-a82e-de29142c9b0e,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.3833333333333333,0.0632405620378937,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVAQtARXUPTpdxGKMekUSbX.eval
 7664155a-a147-50d4-aa08-17c9bcc29c6c,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.6888888888888889,0.0697920592732311,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fg8qaq3s2TJqfvrskHYmapM.eval
@@ -5604,6 +5507,7 @@ d451030c-63c6-5b8d-92be-ce8e50f33834,cb799dbb-6fe0-5de6-aea1-2cf67f6aba7d,0.4,,,
 838e81ab-35da-504e-b566-0d714556aca1,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9555555555555556,0.0310677909075347,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fa4uE6KgMhGSUjcnemRnbkA.eval
 83956c3b-3041-5ab3-8616-f7ce719f0812,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9611111111111112,0.0247532718421451,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmXHskR6CPxcMBRzmWaPvcq.eval
 842636a2-c26e-527d-b04a-7dc622b7449f,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.7416666666666667,0.0523138836662164,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXRFS8R4WV7q6RMv5keEAdM.eval
+84eec5f4-b937-5fbf-b7d5-ec955ad70a87,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.8305555555555556,0.0471999353230548,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9xhDvJoN3s98iXv8bzQaaY.eval
 84f975bc-7dbf-5818-b96e-82ed4940e59b,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.5333333333333333,0.0752101433090354,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJsAVnfoWmxCaChyiNU9VFi.eval
 85718c2a-4aea-5b1d-8377-e52a1e078ff8,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.0694444444444444,0.0273963714244758,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMPJkYPEMsQrowqtecK3mmz.eval
 8876a4fc-dc6e-5545-ade3-59735e751310,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.0194444444444444,0.009489457497216,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZVHvk3GTPUNTgjc5w3vkhW.eval
@@ -5634,6 +5538,7 @@ d451030c-63c6-5b8d-92be-ce8e50f33834,cb799dbb-6fe0-5de6-aea1-2cf67f6aba7d,0.4,,,
 946ab11b-8769-5b5b-90fa-d32fb1ac37fc,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9555555555555556,0.0292357287217969,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjL9Sf6dcoTTRSSUFXTG7py.eval
 9604c07f-bcea-5acf-b9f3-52d3a290e20d,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.3,0.0592461054424762,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhmZPoiHBpqufv9r7ujiK8V.eval
 96c627de-d661-590c-8593-dab7df016b29,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.6166666666666667,0.060039969851741,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FYBMTDnW5LmCN6tBp2QYHzi.eval
+96da90c7-83c7-5cc6-8ae8-42415320208b,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.8444444444444444,0.0488432408561189,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFK4DXxvtPapJwDzJLVRDCX.eval
 96edcc51-a125-5f22-8dd6-c4f487c0a795,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9777777777777776,0.0222222222222222,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDpPahiEawokzgidE3cNZbS.eval
 9784593e-a82a-5458-ad18-a2666e0f7454,cc417b11-5486-5d0f-8a3c-21db2f51b772,1.0,0.0,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKLBQVMFLGR3k2FuoHcKho8.eval
 986b644b-f6a6-52d4-9d5c-5ca0dc5a0692,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.0583333333333333,0.0226830377599695,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJxqtHWrwCtYoQYBB3jVqB9.eval
@@ -5693,6 +5598,7 @@ c2c8cb8b-a221-5b54-82e3-3858421e8284,cc417b11-5486-5d0f-8a3c-21db2f51b772,1.0,0.
 c494bab3-30c1-582d-a80c-d887518f453d,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.84,0.05,,epoch_live,Epoch AI internal evaluation,
 c5a5c3df-a6a3-5969-bf49-b55592753bcc,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.8,0.0603022689155527,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FcF97JqHbFxxp7ePjYVK9HV.eval
 c64cdec4-c2d0-5f27-9dc9-a43c40da41af,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.4472222222222222,0.0631267675131195,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQUTfpiKjphedrKg8H6fGzF.eval
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,cc417b11-5486-5d0f-8a3c-21db2f51b772,1.0,0.0,,epoch_live,Epoch AI internal evaluation,
 c89fe833-61e6-5bd8-a23d-c47f4cf1148d,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.4444444444444444,0.0749110958292491,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDvMvnsvXgBB38PEnLGbTPH.eval
 c9846f37-0aca-50be-b0a5-7a9aa1463d5c,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.4666666666666667,0.0752101433090354,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeUR9o3bvU2Yu3KY5w5uk4j.eval
 caf13123-b6ac-5e1b-a12c-160af30d3c53,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.8111111111111111,0.0462655621890506,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FY9YnaJQWpPFAPhe6jtKMhH.eval
@@ -5706,6 +5612,7 @@ d277afba-d017-5da4-bd1a-e5f586364319,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9333
 d2b66162-2f5e-5f61-9a9c-71af455a4091,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.2888888888888888,0.068329432425405,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJ8hYKbXiGhetQRwu5bUSp6.eval
 d2e8cac6-7964-5242-84d5-e496c0b2fe89,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.6388888888888888,0.058821311521534,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6J9aPwieMfq2eSse8ZknBW.eval
 d39f5588-912e-5ef9-a178-f9b576f5e6ba,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.8,0.0603022689155527,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNMdaAXyqqPRmWfuxZUfHFF.eval
+da3cc009-128d-54ca-8aff-e1b712fc9fef,cc417b11-5486-5d0f-8a3c-21db2f51b772,1.0,0.0,,epoch_live,Epoch AI internal evaluation,
 db1947ae-ffb2-5b14-92af-ee1ad90938c9,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.2305555555555555,0.0514860533783699,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCfmvbqzjpF6cCJQfzqdD4w.eval
 db210d2d-9fd6-5b51-b481-16d038c73444,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.0625,0.0241653604662675,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbuNVL2TWcdVgxAcMfVE8xJ.eval
 ddfdcdd4-bc16-55fe-8b0d-b2840d586572,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.0083333333333333,0.0047006339568147,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPiFfhBoFbnaoqX5z2gVvra.eval
@@ -5717,6 +5624,7 @@ e399bbba-49d5-5333-a78a-6fa4c174504b,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9777
 e47a178e-61aa-5ff5-9c0a-d3af0febbf6f,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9805555555555556,0.0125350238848392,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhB4XzBdWkdpG3WJVYqeRM8.eval
 e48377ca-a916-5d3a-9ab1-e0c02c6f2170,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.2138888888888888,0.0527977102180091,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGs234P3jzGiLm68KjyzYZL.eval
 e5ac4227-6481-5123-8f65-b9fbbba230a6,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.2222222222222222,0.0452770806168054,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FASLdzByzxxMxFeLc7dwTPi.eval
+e72b89fc-06d9-582a-b131-587bb7ccfe69,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.825,0.0479043132956024,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVyDkEkHB5m3W5MLSQEKS4f.eval
 e8837c58-ccc1-552b-ad3d-87a2666a0eda,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.8222222222222222,0.0576377479502509,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmstwSH7noJfvhGcd6Lz5kd.eval
 e8b18c96-c880-59e3-8be4-6a090c6c3f2b,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.9722222222222222,0.0131094417701185,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLycbwGumF6Q7ySpmGY94XW.eval
 e9eabbc5-20c2-56e6-bbf0-d0143361598e,cc417b11-5486-5d0f-8a3c-21db2f51b772,0.7333333333333333,0.0591394517008295,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FULeuPtwp3ZoyuXQYuuQ82i.eval
@@ -5920,10 +5828,12 @@ d451030c-63c6-5b8d-92be-ce8e50f33834,cf29d177-8b94-5388-81b0-4ab1ec50903c,0.282,
 1b77bde8-f870-5118-af33-ba8a1deae156,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.024390243902439,0.024390243902439,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fd3m9Xip8cof4s77z6LKkEh.eval
 1c922516-3585-503a-8965-2f65aaff0550,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.2195121951219512,0.065445892024384,,epoch_live,Epoch AI internal evaluation,
 1cf70785-245b-510b-8464-d402554c7d17,d4dcbdf2-860d-5814-b065-ef42b4848fa9,1.0,0.0,,epoch_live,Epoch AI internal evaluation,
+1f15b96d-4f29-553d-9585-cfbd224a8d7b,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.4146341463414634,0.0778961923057137,,epoch_live,Epoch AI internal evaluation,
 2aac3477-1bb4-549b-9849-fc268c1b9fa6,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.0,0.0,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjuNVfKBcYTwaKnk9GRA2zL.eval
 2ba31442-ef10-56df-985a-c0b867b6ea77,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.4390243902439024,0.0784668680104654,,epoch_live,Epoch AI internal evaluation,
 2eb87b4d-127e-5a6d-8a2d-81d790b2feac,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.8048780487804879,0.0626596711154396,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FcdWwJSH3jVfrKyhUHmT54T.eval
 2f004284-f9c4-5ca9-8138-b4c6a80b2ee8,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.902,0.046,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FReDAtJGGfRtrEGGWf4Zbsd.eval
+312baa2c-cebb-5117-82f9-0895388f99f3,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.6585365853658537,0.0749776885314117,,epoch_live,Epoch AI internal evaluation,
 3478e142-0558-59b9-803e-8ee1f82825f1,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.926829268292683,0.0411754707710588,,epoch_live,Epoch AI internal evaluation,
 350e822e-8fae-516e-803b-1a3656706b95,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.975609756097561,0.024390243902439,,epoch_live,Epoch AI internal evaluation,
 40de7350-1962-5868-b516-5aa074b95815,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.8780487804878049,0.0517395205746254,,epoch_live,Epoch AI internal evaluation,
@@ -5943,6 +5853,7 @@ d451030c-63c6-5b8d-92be-ce8e50f33834,cf29d177-8b94-5388-81b0-4ab1ec50903c,0.282,
 67e53df5-5398-5b75-9ed9-c2f5ccac41e8,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.7073170731707317,0.0719408839207445,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZUygpkXqg3NjchXXfedAWV.eval
 6e670a0d-408c-5a4b-a75b-91dca7a5ee80,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.024390243902439,0.024390243902439,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9zT72xRR6wZhiwraJTNPyz.eval
 6eefa290-50dc-5cfb-bf49-4eb3007d8fe3,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.7804878048780488,0.065445892024384,,epoch_live,Epoch AI internal evaluation,
+71d25803-9a81-5325-8ce1-8377faaefdb2,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.5121951219512195,0.0790334231513153,,epoch_live,Epoch AI internal evaluation,
 7319b511-d3bf-5d03-8195-9ca00e689997,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.4634146341463415,0.078845023781681,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPBRdMZyz4L4CqPpXyLD2Lk.eval
 782280fe-92fa-5caa-9aa3-91d71a699e89,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.2682926829268293,0.0700556420309515,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeXVWr3RBeSsWy5DAU8ed46.eval
 7937ab6e-be0c-5d41-be3f-df4689c13ffd,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.6585365853658537,0.0749776885314117,,epoch_live,Epoch AI internal evaluation,
@@ -5968,6 +5879,7 @@ d451030c-63c6-5b8d-92be-ce8e50f33834,cf29d177-8b94-5388-81b0-4ab1ec50903c,0.282,
 914f6797-105d-59dd-99f4-7466458efac6,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.024390243902439,0.024390243902439,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRAZ6VMfGtQSE8EvUZRRz4Q.eval
 9784593e-a82a-5458-ad18-a2666e0f7454,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.5365853658536586,0.078845023781681,,epoch_live,Epoch AI internal evaluation,
 9e9af03a-6876-5152-8217-61d672d475e6,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.7073170731707317,0.0719408839207445,,epoch_live,Epoch AI internal evaluation,
+9f15d53a-c6ee-511e-ad11-8bf4a9b75ac5,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.1463414634146341,0.0558850694506809,,epoch_live,Epoch AI internal evaluation,
 a1b483f0-187a-54b4-9c75-2f61d6fc9436,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.976,0.024,,epoch_live,Epoch AI internal evaluation,
 a1daf361-b5e6-5a18-a07c-5d24f089bf4b,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.8048780487804879,0.0626596711154396,,epoch_live,Epoch AI internal evaluation,
 a72dc748-98c8-5db6-9319-6173a1b88da0,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.1463414634146341,0.0558850694506809,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3iRQkf5v7Wu7YuZhxa76Gg.eval
@@ -5978,12 +5890,14 @@ bd8c2c09-1ff7-5eb7-88af-af27ff485507,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.2195
 bfa2a7f3-d319-5c0b-9353-eb3682e39257,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.975609756097561,0.024390243902439,,epoch_live,Epoch AI internal evaluation,
 bfd896ae-8b2b-52d7-8bd8-3eede5d82c7f,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.2682926829268293,0.0700556420309515,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fa4uV8HMMBAcHXLVSmZfBgX.eval
 c2c8cb8b-a221-5b54-82e3-3858421e8284,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.951219512195122,0.034059122057973,,epoch_live,Epoch AI internal evaluation,
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,d4dcbdf2-860d-5814-b065-ef42b4848fa9,1.0,0.0,,epoch_live,Epoch AI internal evaluation,
 c9d1b5c5-bb9f-5deb-9413-5c2011161c1a,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.3170731707317073,0.0735761128243822,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FP4LXQ9PyDDziEANMB5jVRd.eval
 caf13123-b6ac-5e1b-a12c-160af30d3c53,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.024390243902439,0.024390243902439,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FP5v3FUnVVTbaqaCr43deKi.eval
 cb05d92b-9bca-5520-bf88-fe3ee03737a5,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.2195121951219512,0.065445892024384,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJCMjXU6FRiiLV3xvs9R2Xv.eval
 cd6165a8-2737-5cf9-9152-383786cb1248,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.3414634146341463,0.0749776885314117,,epoch_live,Epoch AI internal evaluation,
 d22e3096-119a-5570-a80b-7ae772ff4179,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.2926829268292683,0.0719408839207445,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJebA8dYLVov6H49ZQSLXh5.eval
 d8b8fec6-4a39-5fc6-bde3-19c43acfd37d,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.1707317073170731,0.0594941995982949,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDVD8G8DHNyzkowBzK7JvMt.eval
+da3cc009-128d-54ca-8aff-e1b712fc9fef,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.6341463414634146,0.0761585121755902,,epoch_live,Epoch AI internal evaluation,
 dcaf24f5-b587-536a-a220-a7655b11dacc,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.5853658536585366,0.0778961923057137,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FW6b3C8AeNC7CAFs5DQma8N.eval
 def63ae0-e298-5355-914e-f526556f360f,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.8780487804878049,0.0517395205746254,,epoch_live,Epoch AI internal evaluation,
 e128116f-96f9-5f94-b845-206a14cc599f,d4dcbdf2-860d-5814-b065-ef42b4848fa9,0.3658536585365853,0.0761585121755902,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKptKXK5nE2Ns2WbiaSSnbc.eval
@@ -6070,12 +5984,14 @@ fa570698-4ac3-5bcc-8af8-59e381ff8d0c,df6a846e-5c07-59a0-bee6-d44b438b8235,0.181,
 3478e142-0558-59b9-803e-8ee1f82825f1,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.780952380952381,0.0512872838774714,,epoch_live,Epoch AI internal evaluation,
 40de7350-1962-5868-b516-5aa074b95815,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.5714285714285714,0.0602338601936834,,epoch_live,Epoch AI internal evaluation,
 4448d84f-be9f-5480-8495-5d4295b752a6,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.7619047619047619,0.083841985055519,,epoch_live,Epoch AI internal evaluation,
+59bd35d8-d6c1-59f6-84cb-7b6b16ab42cd,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.1428571428571428,,,epoch_live,Epoch AI internal evaluation,
 5e47af86-25cd-515c-ba72-0887760f9995,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.230159,,,epoch_live,Epoch AI internal evaluation,
 667390b6-8ccc-5637-a41e-e985eee7520a,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.6761904761904762,0.0277664375945014,,epoch_live,Epoch AI internal evaluation,
 782280fe-92fa-5caa-9aa3-91d71a699e89,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.1428571428571428,,,epoch_live,Epoch AI internal evaluation,
 7937ab6e-be0c-5d41-be3f-df4689c13ffd,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.3714285714285714,0.0277664375945014,,epoch_live,Epoch AI internal evaluation,
 7ad61a8d-abe0-54fc-9343-8d7cd5736683,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.6476190476190476,0.0490268101951761,,epoch_live,Epoch AI internal evaluation,
 7c2a63ec-66dc-5a6d-bfa1-2329be4f331f,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.7047619047619047,0.0628138378965377,,epoch_live,Epoch AI internal evaluation,
+7c4cd62f-640c-5142-9331-38466f9bcdb3,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.079365,,,epoch_live,Epoch AI internal evaluation,
 7d34803c-fd87-5d38-a47c-616d9acac06d,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.9238095238095236,0.0490268101951762,,epoch_live,Epoch AI internal evaluation,
 8a4bbbda-d03a-5b5e-87a5-6e972ec8bdd8,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.2857142857142857,0.0141972569999986,,epoch_live,Epoch AI internal evaluation,
 8a60d544-c61c-5873-8e23-6ab9bb0addbd,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.4476190476190475,0.0415133232718159,,epoch_live,Epoch AI internal evaluation,
@@ -6085,16 +6001,16 @@ fa570698-4ac3-5bcc-8af8-59e381ff8d0c,df6a846e-5c07-59a0-bee6-d44b438b8235,0.181,
 8f302dbd-50ab-5d2a-8c46-6275d59d8c90,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.253968,,,epoch_live,Epoch AI internal evaluation,
 9784593e-a82a-5458-ad18-a2666e0f7454,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.3999999999999999,0.0285714285714285,,epoch_live,Epoch AI internal evaluation,
 9e9af03a-6876-5152-8217-61d672d475e6,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.3142857142857143,0.0415133232718159,,epoch_live,Epoch AI internal evaluation,
-9fd43f8e-dea3-5eec-b580-34a45a75da5f,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.1428571428571428,,,epoch_live,Epoch AI internal evaluation,
-ab094032-5f8a-543c-912c-d48fb9e09d63,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.079365,,,epoch_live,Epoch AI internal evaluation,
 b098a367-9a28-5df9-9e51-3110e10b52c3,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.0476190476190476,,,epoch_live,Epoch AI internal evaluation,
-b339ecb6-520a-580e-9039-ba8d35bbb996,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.0238095238095238,,,epoch_live,Epoch AI internal evaluation,
 b6f978a6-fd4f-581e-ace3-a860f8d75aeb,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.4571428571428571,0.0356348322549899,,epoch_live,Epoch AI internal evaluation,
 bd8c2c09-1ff7-5eb7-88af-af27ff485507,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.126984,,,epoch_live,Epoch AI internal evaluation,
 bfa2a7f3-d319-5c0b-9353-eb3682e39257,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.980952380952381,0.011664236870396,,epoch_live,Epoch AI internal evaluation,
 c2c8cb8b-a221-5b54-82e3-3858421e8284,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.8761904761904763,0.0683461909257491,,epoch_live,Epoch AI internal evaluation,
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,e1457629-add5-5c3e-a5c2-0a296e1e9a99,1.0,0.0,,epoch_live,Epoch AI internal evaluation,
 c9d1b5c5-bb9f-5deb-9413-5c2011161c1a,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.1904761904761904,,,epoch_live,Epoch AI internal evaluation,
+cd033a72-b40d-54a2-891a-5f21c4abc392,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.0238095238095238,,,epoch_live,Epoch AI internal evaluation,
 d22e3096-119a-5570-a80b-7ae772ff4179,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.0952380952380952,,,epoch_live,Epoch AI internal evaluation,
+da3cc009-128d-54ca-8aff-e1b712fc9fef,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.4285714285714285,0.026082026547865,,epoch_live,Epoch AI internal evaluation,
 e570dd31-b940-537b-80d0-f06e0f3aa6f9,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.3428571428571428,0.019825390471106,,epoch_live,Epoch AI internal evaluation,
 eb4fb400-c4be-55ff-a0bb-49113df198c6,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.0238095238095238,,,epoch_live,Epoch AI internal evaluation,
 ef6e7801-9304-5c13-b031-de20797f0046,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.3047619047619047,0.0161873635352151,,epoch_live,Epoch AI internal evaluation,
@@ -6106,8 +6022,10 @@ f9d0bea8-4c49-5762-b85c-253ef349024b,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.1269
 1c922516-3585-503a-8965-2f65aaff0550,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.3166666666666666,0.0593832076297605,,epoch_live,Epoch AI internal evaluation,
 1cf70785-245b-510b-8464-d402554c7d17,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.8,0.0492887262066432,,epoch_live,Epoch AI internal evaluation,
 1d1282c7-31de-572b-b9bc-257193a57117,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.3083333333333333,0.0595316782531022,,epoch_live,Epoch AI internal evaluation,
+1f15b96d-4f29-553d-9585-cfbd224a8d7b,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.2333333333333333,0.0537659011647741,,epoch_live,Epoch AI internal evaluation,
 2ba31442-ef10-56df-985a-c0b867b6ea77,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.4833333333333333,0.0639635607186754,,epoch_live,Epoch AI internal evaluation,
 2f004284-f9c4-5ca9-8138-b4c6a80b2ee8,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.3583333333333333,0.0618587632541833,,epoch_live,Epoch AI internal evaluation,
+312baa2c-cebb-5117-82f9-0895388f99f3,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.525,0.0644676154850455,,epoch_live,Epoch AI internal evaluation,
 3478e142-0558-59b9-803e-8ee1f82825f1,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.7916666666666666,0.0508288179896971,,epoch_live,Epoch AI internal evaluation,
 40de7350-1962-5868-b516-5aa074b95815,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.7,0.0572436560519337,,epoch_live,Epoch AI internal evaluation,
 4448d84f-be9f-5480-8495-5d4295b752a6,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.8,0.0492887262066432,,epoch_live,Epoch AI internal evaluation,
@@ -6132,17 +6050,21 @@ f9d0bea8-4c49-5762-b85c-253ef349024b,e1457629-add5-5c3e-a5c2-0a296e1e9a99,0.1269
 90a060e2-e4f8-5e28-b07b-35bd70580164,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.3416666666666667,0.0600043156012309,,epoch_live,Epoch AI internal evaluation,
 9784593e-a82a-5458-ad18-a2666e0f7454,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.3416666666666667,0.0600043156012309,,epoch_live,Epoch AI internal evaluation,
 9e9af03a-6876-5152-8217-61d672d475e6,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.5416666666666666,0.0643213887802023,,epoch_live,Epoch AI internal evaluation,
+9f15d53a-c6ee-511e-ad11-8bf4a9b75ac5,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.2916666666666667,0.0585749636393263,,epoch_live,Epoch AI internal evaluation,
 a1daf361-b5e6-5a18-a07c-5d24f089bf4b,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.75,0.0551064711612148,,epoch_live,Epoch AI internal evaluation,
 b6f978a6-fd4f-581e-ace3-a860f8d75aeb,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.6083333333333333,0.0618587632541833,,epoch_live,Epoch AI internal evaluation,
+b7578544-e049-5b72-953a-d85ff2df281f,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.15,0.0449418959468716,,epoch_live,Epoch AI internal evaluation,
 bfa2a7f3-d319-5c0b-9353-eb3682e39257,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.8916666666666667,0.0395805455456008,,epoch_live,Epoch AI internal evaluation,
 c2c8cb8b-a221-5b54-82e3-3858421e8284,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.775,0.0537111441476507,,epoch_live,Epoch AI internal evaluation,
+c7f9125f-6920-5ef4-9eac-325050a0f6fe,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.8916666666666667,0.0395805455456008,,epoch_live,Epoch AI internal evaluation,
 c9d1b5c5-bb9f-5deb-9413-5c2011161c1a,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.3333333333333333,0.0613716411932215,,epoch_live,Epoch AI internal evaluation,
 cb05d92b-9bca-5520-bf88-fe3ee03737a5,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.2333333333333333,0.0537659011647741,,epoch_live,Epoch AI internal evaluation,
 cd6165a8-2737-5cf9-9152-383786cb1248,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.2,0.0520755643923295,,epoch_live,Epoch AI internal evaluation,
+da3cc009-128d-54ca-8aff-e1b712fc9fef,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.3916666666666666,0.0618587632541833,,epoch_live,Epoch AI internal evaluation,
 e128116f-96f9-5f94-b845-206a14cc599f,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.2666666666666666,0.0563316785101108,,epoch_live,Epoch AI internal evaluation,
+e1a271ad-c6d3-5520-988b-4a5fa2ab93d6,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.2833333333333333,0.0586653184231312,,epoch_live,Epoch AI internal evaluation,
 e570dd31-b940-537b-80d0-f06e0f3aa6f9,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.4416666666666666,0.0641014232840684,,epoch_live,Epoch AI internal evaluation,
 eb4fb400-c4be-55ff-a0bb-49113df198c6,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.2166666666666666,0.0523010984246205,,epoch_live,Epoch AI internal evaluation,
-eb97f810-3ca3-5772-9880-52ac7417232f,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.2833333333333333,0.0586653184231312,,epoch_live,Epoch AI internal evaluation,
 ef6e7801-9304-5c13-b031-de20797f0046,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.4,0.0626622188588656,,epoch_live,Epoch AI internal evaluation,
 f9d0bea8-4c49-5762-b85c-253ef349024b,e2a2cd9f-5017-552b-9a42-c18fa0451622,0.2833333333333333,0.0586653184231312,,epoch_live,Epoch AI internal evaluation,
 15214b67-6ac6-523f-9dfc-1ec10ed7d16a,e7b97299-f0e2-581b-a8de-b19d816be80c,0.046900000000000004,,,seal,Scale SEAL (vtb),https://labs.scale.com/leaderboard/vtb

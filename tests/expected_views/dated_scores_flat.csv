@@ -126,6 +126,7 @@ gpt-6.1-sol_max,0.6,2026-09-29,OpenAI,APEX-Agents,,EpochAI,,epoch,Core AGI Progr
 gpt-6.1-terra_max,0.6829999999999999,2026-10-26,OpenAI,APEX-Agents,,EpochAI,,epoch,Core AGI Progress,0.0,,max
 gpt-6.2-astra_max,0.7220000000000001,2026-11-17,OpenAI,APEX-Agents,,EpochAI,,epoch,Core AGI Progress,0.0,,max
 gpt-6.2-sol_max,0.6659999999999999,2026-11-17,OpenAI,APEX-Agents,,EpochAI,,epoch,Core AGI Progress,0.0,,max
+gpt-6.3-astra,0.799,2026-12-11,OpenAI,APEX-Agents,,EpochAI,,epoch,Core AGI Progress,0.0,,
 gpt-oss-120b_high,0.044,2025-08-05,OpenAI,APEX-Agents,,EpochAI,,epoch,Core AGI Progress,0.0,,high
 grok-4.5_high,0.562,2026-07-08,xAI,APEX-Agents,,EpochAI,,epoch,Core AGI Progress,0.0,,high
 grok-4.6_xhigh,0.653,2026-08-12,xAI,APEX-Agents,,EpochAI,,epoch,Core AGI Progress,0.0,,xhigh
@@ -1020,6 +1021,7 @@ gpt-6.1-sol,0.4316702819956615,2026-09-29,OpenAI,BlueprintBench 2,,https://andon
 gpt-6.1-terra,0.4208242950108459,2026-10-26,OpenAI,BlueprintBench 2,,https://andonlabs.com/evals/blueprint-bench-2,,epoch,Multimodal Understanding,0.0,,
 gpt-6.2-astra,0.6138828633405639,2026-11-17,OpenAI,BlueprintBench 2,,https://andonlabs.com/evals/blueprint-bench-2,,epoch,Multimodal Understanding,0.0,,
 gpt-6.2-sol,0.5704989154013016,2026-11-17,OpenAI,BlueprintBench 2,,https://andonlabs.com/evals/blueprint-bench-2,,epoch,Multimodal Understanding,0.0,,
+gpt-6.3-astra,0.6117136659436008,2026-12-11,OpenAI,BlueprintBench 2,,https://andonlabs.com/evals/blueprint-bench-2,,epoch,Multimodal Understanding,0.0,,
 grok-4-20_thinking,0.0,2026-02-17,xAI,BlueprintBench 2,,https://andonlabs.com/evals/blueprint-bench-2,,epoch,Multimodal Understanding,0.0,,
 grok-4.3,0.0,2026-04-17,xAI,BlueprintBench 2,,https://andonlabs.com/evals/blueprint-bench-2,,epoch,Multimodal Understanding,0.0,,
 grok-4.5,0.2733188720173536,2026-07-08,xAI,BlueprintBench 2,,https://andonlabs.com/evals/blueprint-bench-2,,epoch,Multimodal Understanding,0.0,,
@@ -1123,9 +1125,11 @@ o1-2024-12-17_medium,0.56,2024-12-05,OpenAI,CadEval,,CadEval Dashboard,https://w
 o3-2025-04-16_medium,0.74,2025-04-16,OpenAI,CadEval,,CadEval Dashboard,https://willpatrick.xyz/cadevalresults_20250422_095709/,epoch,Multimodal Understanding,0.0,,medium
 o3-mini-2025-01-31_medium,0.54,2025-01-31,OpenAI,CadEval,,CadEval Dashboard,https://willpatrick.xyz/cadevalresults_20250422_095709/,epoch,Multimodal Understanding,0.0,,medium
 o4-mini-2025-04-16_medium,0.62,2025-04-16,OpenAI,CadEval,,CadEval Dashboard,https://willpatrick.xyz/cadevalresults_20250422_095709/,epoch,Multimodal Understanding,0.0,,medium
+Ergo,0.4,2026-12-01,Amazon,Chess Puzzles,0.0492365963917331,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0496,,
 Inkling_xhigh,0.21,2026-07-15,Thinking Machines,Chess Puzzles,0.0409360180740332,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUZ9LtVBCjHPMN9SKFUo7Wa.eval,epoch_live,General Reasoning,0.0496,,xhigh
 MiniMax-M3,0.17,2026-06-01,MiniMax,Chess Puzzles,0.0377525168068636,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCtmxkTPbFRofQWTkEw5aSe.eval,epoch_live,General Reasoning,0.0496,,
 MiniMax-M3_none,0.08,2026-06-01,MiniMax,Chess Puzzles,0.027265992434429,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWs3g7xtto2fZ7AhuXJfecf.eval,epoch_live,General Reasoning,0.0496,,none
+Qwen4-35B-A3B_xhigh,0.2,2026-12-04,Alibaba,Chess Puzzles,0.0402015126103684,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQz9kUMgTb9ko745Ld6hech.eval,epoch_live,General Reasoning,0.0496,,xhigh
 claude-3-opus-20240229,0.04,2024-02-29,Anthropic,Chess Puzzles,0.0196946385566932,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWAbi8sZpyNAZoNN3Gmg22y.eval,epoch_live,General Reasoning,0.0496,,
 claude-fable-5-1_max,0.48,2026-09-01,Anthropic,Chess Puzzles,0.0502116731568678,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FaLrHd8RCiNo3Yb4GqSawM7.eval,epoch_live,General Reasoning,0.0496,,max
 claude-fable-5-2_max,0.79,2026-11-09,Anthropic,Chess Puzzles,0.0409360180740332,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0496,,max
@@ -1186,6 +1190,7 @@ gemini-4-argon_high,0.59,2026-10-13,Google DeepMind,Chess Puzzles,0.049431107042
 gemini-4-carbon_high,0.78,2026-11-10,Google DeepMind,Chess Puzzles,0.0416333199893226,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0496,,high
 gemini-4-hydrogen_xhigh,0.6,2026-11-12,Google DeepMind,Chess Puzzles,0.0492365963917331,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSnB9m45ECMFY69gqyZDvWh.eval,epoch_live,General Reasoning,0.0496,,xhigh
 gemini-4-neon_xhigh,0.83,2026-11-18,Google DeepMind,Chess Puzzles,0.0377525168068636,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfFyrzqsFMrDAqvwRpBvJga.eval,epoch_live,General Reasoning,0.0496,,xhigh
+gemma-4-31b-it_thinking,0.07,2026-04-02,Google DeepMind,Chess Puzzles,0.0256432399976242,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7XNm7L5BQPRjAgGgendneR.eval,epoch_live,General Reasoning,0.0496,,
 glm-4.7,0.21,2025-12-22,Z.ai (Zhipu AI),Chess Puzzles,0.0409360180740332,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9rDLegdh3zmBfFzTj3fkCc.eval,epoch_live,General Reasoning,0.0496,,
 glm-5.1,0.2,2026-04-07,Z.ai (Zhipu AI),Chess Puzzles,0.0402015126103684,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FR7XgJMi2R9sv7tZdx5SZTv.eval,epoch_live,General Reasoning,0.0496,,
 glm-5.2_low,0.18,2026-06-16,Z.ai (Zhipu AI),Chess Puzzles,0.0386122919665369,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6gYpimjqJm3CL6mvKEN9qs.eval,epoch_live,General Reasoning,0.0496,,low
@@ -1193,6 +1198,7 @@ glm-5.2_max,0.22,2026-06-16,Z.ai (Zhipu AI),Chess Puzzles,0.0416333199893226,Epo
 glm-5.2_none,0.19,2026-06-16,Z.ai (Zhipu AI),Chess Puzzles,0.0394277244403662,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXi45sLZGyn5sutf7nKRHTk.eval,epoch_live,General Reasoning,0.0496,,none
 glm-5.3-flash_max,0.21,2026-08-20,Z.ai (Zhipu AI),Chess Puzzles,0.0409360180740332,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfWNxmiSUC7BX8whqvzssY8.eval,epoch_live,General Reasoning,0.0496,,max
 glm-5.3_max,0.37,2026-08-14,Z.ai (Zhipu AI),Chess Puzzles,0.0485236587093909,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkG3hbd8qLEd6fLAJHyQTiN.eval,epoch_live,General Reasoning,0.0496,,max
+glm-5.4_max,0.39,2026-11-23,Z.ai (Zhipu AI),Chess Puzzles,0.0490207130000197,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0496,,max
 gpt-4.1-2025-04-14,0.11,2025-04-14,OpenAI,Chess Puzzles,0.031446603773522,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTzdbTbqAFB73Tfet8GFzQQ.eval,epoch_live,General Reasoning,0.0496,,
 gpt-4.1-mini-2025-04-14,0.01,2025-04-14,OpenAI,Chess Puzzles,0.0099999999999999,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZyRri9YZ8CNz6CrUWXFjBA.eval,epoch_live,General Reasoning,0.0496,,
 gpt-4.1-nano-2025-04-14,0.0,2025-04-14,OpenAI,Chess Puzzles,0.0,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFLJ6bNrtaJQGCU2dP3CvWH.eval,epoch_live,General Reasoning,0.0496,,
@@ -1247,13 +1253,15 @@ gpt-6.1-sol_max,0.68,2026-09-29,OpenAI,Chess Puzzles,0.046882617226215,Epoch AI 
 gpt-6.1-terra_max,0.66,2026-10-26,OpenAI,Chess Puzzles,0.0476095228569523,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTW6X3wzd6gh9uRJ3AcPpQm.eval,epoch_live,General Reasoning,0.0496,,max
 gpt-6.2-astra_max,0.78,2026-11-17,OpenAI,Chess Puzzles,0.0416333199893226,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0496,,max
 gpt-6.2-sol_max,0.78,2026-11-17,OpenAI,Chess Puzzles,0.0416333199893226,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDeAusSXgZktLhMLY6BisnQ.eval,epoch_live,General Reasoning,0.0496,,max
+gpt-6.3-astra_max,0.85,2026-12-11,OpenAI,Chess Puzzles,0.0358870281282636,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0496,,max
 grok-4.20-0309-reasoning,0.29,2026-02-17,xAI,Chess Puzzles,0.0456048021572068,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FETNzxNbPKwj4qxkdo3VVgT.eval,epoch_live,General Reasoning,0.0496,,
 grok-4.3_high,0.18,2026-04-17,xAI,Chess Puzzles,0.0386122919665369,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fm4WQuAN88hKsqbT9zXbg7z.eval,epoch_live,General Reasoning,0.0496,,high
 grok-4.5_high,0.35,2026-07-08,xAI,Chess Puzzles,0.0479372485441102,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjTuYE8VJTos73Kw77UFevq.eval,epoch_live,General Reasoning,0.0496,,high
 grok-4.6_high,0.33,2026-08-12,xAI,Chess Puzzles,0.047258156262526,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FYoAJyC3j8dZ6ZpDZ5rSDLw.eval,epoch_live,General Reasoning,0.0496,,high
 grok-4.6_xhigh,0.33,2026-08-12,xAI,Chess Puzzles,0.047258156262526,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNiuExVccWkWbWqi6ex6vvf.eval,epoch_live,General Reasoning,0.0496,,xhigh
 grok-4.7_xhigh,0.41,2026-09-21,xAI,Chess Puzzles,0.049431107042371,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FL5Ck7pMy8bVmVMMLwxJN7f.eval,epoch_live,General Reasoning,0.0496,,xhigh
-inkling-2-mini_xhigh,0.39,2026-11-20,Thinking Machines,Chess Puzzles,0.0490207130000197,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSCas4rmf3i7hksNRnbiPc7.eval,epoch_live,General Reasoning,0.0496,,xhigh
+hy4-fp8-modal_high,0.48,2026-11-04,Tencent,Chess Puzzles,0.0502116731568678,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0496,,high
+inkling-2-mini_xhigh,0.42,2026-11-20,Thinking Machines,Chess Puzzles,0.0496044963748858,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXqL6PEHmTqEm9XNGxdK5yK.eval,epoch_live,General Reasoning,0.0496,,xhigh
 kimi-k2.6,0.2,2026-04-20,Moonshot,Chess Puzzles,0.0402015126103684,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FehqiuEDETZTqJ8zt6Mc7Ja.eval,epoch_live,General Reasoning,0.0496,,
 kimi-k2.7-code,0.14,2026-06-12,Moonshot,Chess Puzzles,0.0348735088019777,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbSyTSKD8RiRNZCGNu6MnFp.eval,epoch_live,General Reasoning,0.0496,,
 kimi-k3.1-pro_max,0.45,2026-10-23,Moonshot,Chess Puzzles,0.05,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8eSYUWwajdBjKiiM9CwnKu.eval,epoch_live,General Reasoning,0.0496,,max
@@ -1263,10 +1271,12 @@ kimi-k3_max,0.36,2026-07-16,Moonshot,Chess Puzzles,0.0482418151324421,Epoch AI i
 mistral-large-4-0-oss_high,0.29,2026-10-29,Mistral AI,Chess Puzzles,0.0456048021572068,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPuHzUbC9C2fJAq7iA5wQpv.eval,epoch_live,General Reasoning,0.0496,,high
 mistral-large-4-0_high,0.33,2026-10-06,Mistral AI,Chess Puzzles,0.047258156262526,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeNdDCt2u6A8mPisK56SApU.eval,epoch_live,General Reasoning,0.0496,,high
 muse-ember-1.0_max,0.43,2026-11-09,Meta AI,Chess Puzzles,0.0497569851956243,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkyJEu8dSd6wXiVaRdJjh4b.eval,epoch_live,General Reasoning,0.0496,,max
+muse-ember-1.1_max,0.47,2026-12-08,Meta AI,Chess Puzzles,0.0501613558046591,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0496,,max
 muse-spark-1.1_xhigh,0.34,2026-07-09,Meta AI,Chess Puzzles,0.0476095228569523,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4pbEvTxsbzNRCh9kU9Xhun.eval,epoch_live,General Reasoning,0.0496,,xhigh
 muse-spark-1.2_xhigh,0.27,2026-08-05,Meta AI,Chess Puzzles,0.0446196043338473,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFueK5bFAzGbkUao9JAibms.eval,epoch_live,General Reasoning,0.0496,,xhigh
 muse-spark-1.3_max,0.37,2026-09-02,Meta AI,Chess Puzzles,0.0485236587093909,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FXkHyFXCWYDv2nAB5vmmWrU.eval,epoch_live,General Reasoning,0.0496,,max
 muse-spark-1.3_xhigh,0.34,2026-09-02,Meta AI,Chess Puzzles,0.0476095228569523,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHi6xJczgqR4zfCXCXSF6rz.eval,epoch_live,General Reasoning,0.0496,,xhigh
+muse-wonder-1.0_max,0.52,2026-10-12,Meta AI,Chess Puzzles,0.0502116731568678,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fn5cf5V8KzHhpuzUueVveUE.eval,epoch_live,General Reasoning,0.0496,,max
 o1-2024-12-17_high,0.1,2024-12-05,OpenAI,Chess Puzzles,0.0301511344577763,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUtRhB562A5f4SuFsg5MPrJ.eval,epoch_live,General Reasoning,0.0496,,high
 o1-2024-12-17_low,0.11,2024-12-05,OpenAI,Chess Puzzles,0.031446603773522,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGX3T3cWkC6n2Dc6ufeQN6y.eval,epoch_live,General Reasoning,0.0496,,low
 o1-2024-12-17_medium,0.08,2024-12-05,OpenAI,Chess Puzzles,0.027265992434429,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8hGkBXjvgrhMoviNRydRTy.eval,epoch_live,General Reasoning,0.0496,,medium
@@ -1284,275 +1294,156 @@ qwen3.5-plus,0.09,2026-02-16,Alibaba,Chess Puzzles,0.0287623491264661,Epoch AI i
 qwen3.6-flash,0.12,2026-04-27,Alibaba,Chess Puzzles,0.032659863237109,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fj99TDv5LAYUSvTUcR47T75.eval,epoch_live,General Reasoning,0.0496,,
 qwen3.6-plus,0.16,2026-03-31,Alibaba,Chess Puzzles,0.036845294917747,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSP9UFPzxVnsbzs2kExP2bh.eval,epoch_live,General Reasoning,0.0496,,
 qwen3.7-max,0.27,2026-05-19,Alibaba,Chess Puzzles,0.0446196043338473,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FcbQnfsMSA3aQaBtjm3aFx2.eval,epoch_live,General Reasoning,0.0496,,
+qwen3.8-27b_xhigh,0.18,2026-08-14,Alibaba,Chess Puzzles,0.0386122919665369,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTrHPu77KZFqdsi5Qyq5WVx.eval,epoch_live,General Reasoning,0.0496,,xhigh
 qwen3.8-max-0902_xhigh,0.37,2026-09-01,Alibaba,Chess Puzzles,0.0485236587093909,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUt4d4rvkUygdLTRomFb5rh.eval,epoch_live,General Reasoning,0.0496,,xhigh
 qwen3.8-max_xhigh,0.46,2026-08-02,Alibaba,Chess Puzzles,0.0500908265962033,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fbq5y6Tp83KLtxC58UDfpyN.eval,epoch_live,General Reasoning,0.0496,,xhigh
 qwen4-max_xhigh,0.36,2026-11-16,Alibaba,Chess Puzzles,0.0482418151324421,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfkbBqRDJusguA3zFh6vsu7.eval,epoch_live,General Reasoning,0.0496,,xhigh
 seed-1.6,0.05,2025-06-11,ByteDance,Chess Puzzles,0.021904291355759,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FB2LLDDBek4ULJdZBptXWSV.eval,epoch_live,General Reasoning,0.0496,,
 seed-1.8_high,0.21,2025-12-18,ByteDance,Chess Puzzles,0.0409360180740332,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFaV4sErbsKj5FAjv8RaeS5.eval,epoch_live,General Reasoning,0.0496,,high
-DeepSeek-R1,0.011,2025-01-20,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-DeepSeek-V3,0.0,2024-12-26,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-DeepSeek-V3-0324,0.0,2025-03-24,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-DeepSeek-V3.1-Terminus_thinking,0.0171428571428571,2025-09-22,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-DeepSeek-V3.2-Exp_thinking,0.0285714285714286,2025-09-29,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-Inkling_xhigh,0.0542857142857143,2026-07-15,Thinking Machines,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-Llama-3.1-405B-Instruct,0.0,2024-07-23,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-Llama-3.1-8B-Instruct,0.0,2024-07-23,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-Llama-3.2-11B-Vision-Instruct,0.0,2024-09-24,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-Llama-3.3-70B-Instruct,0.0,2024-12-06,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-Llama-4-Maverick-17B-128E-Instruct,0.0,2025-04-05,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-Llama-4-Scout-17B-16E-Instruct,0.0,2025-04-05,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-MiniMax-M2.7,0.0057142857142857,2026-03-18,MiniMax,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-MiniMax-M3,0.0371428571428571,2026-06-01,MiniMax,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-Muse-Spark-Open-816B-A42B_xhigh,0.148571428571429,2026-10-15,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-Phi-4-mini-instruct,0.0,2025-02-27,Microsoft,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-Qwen3-235B-A22B-Thinking-2507,0.0,2025-07-25,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-Qwen3-32B_thinking,0.0028571428571428,2025-04-29,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-Ring-2.6-1T,0.0371428571428571,2026-05-14,Ant Group,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-amazon.nova-micro-v1:0,0.0,2024-12-03,Amazon,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-beam-1.0,0.131428571428571,2026-10-05,Reflection,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-c4ai-command-a-03-2025,0.0,2025-03-13,Cohere,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-claude-3-5-haiku-20241022,0.0,2024-10-22,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-claude-fable-5-1_high,0.302857142857143,2026-09-01,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-claude-fable-5-1_low,0.277142857142857,2026-09-01,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-claude-fable-5-1_max,0.297142857142857,2026-09-01,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-fable-5-1_medium,0.291428571428571,2026-09-01,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-claude-fable-5-1_xhigh,0.311428571428571,2026-09-01,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-claude-fable-5-2_high,0.328571428571429,2026-11-09,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-claude-fable-5-2_low,0.294285714285714,2026-11-09,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-claude-fable-5-2_max,0.354285714285714,2026-11-09,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-fable-5-2_medium,0.308571428571429,2026-11-09,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-claude-fable-5-2_xhigh,0.357142857142857,2026-11-09,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-claude-fable-5_max,0.2857142857,2026-06-09,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-haiku-4-5-20251001_thinking,0.0,2025-10-15,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-claude-haiku-5-5_high,0.185714285714286,2026-10-07,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-claude-haiku-5-5_low,0.0914285714285714,2026-10-07,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-claude-haiku-5-5_max,0.188571428571429,2026-10-07,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-haiku-5-5_medium,0.128571428571429,2026-10-07,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-claude-haiku-5-5_xhigh,0.225714285714286,2026-10-07,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-claude-opus-4-20250514_thinking,0.003,2025-05-22,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-claude-opus-4-7_max,0.12,2026-04-16,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-opus-4-8_max,0.208571428571429,2026-05-28,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-opus-5-5_high,0.308571428571429,2026-09-22,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-claude-opus-5-5_low,0.177142857142857,2026-09-22,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-claude-opus-5-5_max,0.317142857142857,2026-09-22,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-opus-5-5_medium,0.277142857142857,2026-09-22,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-claude-opus-5-5_xhigh,0.317142857142857,2026-09-22,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-claude-opus-5_high,0.282857142857143,2026-07-24,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-claude-opus-5_low,0.231428571428571,2026-07-24,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-claude-opus-5_max,0.291428571428571,2026-07-24,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-opus-5_medium,0.268571428571429,2026-07-24,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-claude-opus-5_xhigh,0.277142857142857,2026-07-24,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-claude-sonnet-4-20250514_thinking,0.0028571428571428,2025-05-22,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-claude-sonnet-4-5-20250929_thinking,0.0114285714285714,2025-09-29,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-claude-sonnet-4-6_max,0.0314285714285714,2026-02-17,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-sonnet-5-5_high,0.245714285714286,2026-09-28,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-claude-sonnet-5-5_low,0.114285714285714,2026-09-28,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-claude-sonnet-5-5_max,0.314285714285714,2026-09-28,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-sonnet-5-5_medium,0.168571428571429,2026-09-28,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-claude-sonnet-5-5_xhigh,0.311428571428571,2026-09-28,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-claude-sonnet-5_low,0.0457142857142857,2026-06-30,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-claude-sonnet-5_max,0.168571428571429,2026-06-30,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-claude-sonnet-5_medium,0.0857142857142857,2026-06-30,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-claude-sonnet-5_none,0.0114285714285714,2026-06-30,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-claude-sonnet-5_xhigh,0.154285714285714,2026-06-30,Anthropic,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-cogito-671b-v2.1,0.0,2025-11-19,Deep Cogito,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-command-a-plus-05-2026,0.0028571428571428,2026-05-20,"Cohere,Cohere Labs (formerly Cohere for AI)",CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-deepseek-v4-flash-0731_max,0.165714285714286,2026-07-31,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-deepseek-v4-flash_high,0.0342857142857143,2026-04-24,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-deepseek-v4-flash_max,0.0714285714285714,2026-04-24,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-deepseek-v4-pro-0813_high,0.185714285714286,2026-08-13,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-deepseek-v4-pro-0813_max,0.18,2026-08-13,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-deepseek-v4-pro-0813_none,0.0,2026-08-13,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-deepseek-v4-pro_high,0.1,2026-04-24,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-deepseek-v4-pro_max,0.128571428571429,2026-04-24,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-deepseek-v4.1-flash-1017_max,0.24,2026-10-17,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-deepseek-v4.1-flash-1017_none,0.0028571428571428,2026-10-17,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-deepseek-v4.1-flash_max,0.142857142857143,2026-09-09,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-deepseek-v4.1-flash_none,0.0028571428571428,2026-09-09,DeepSeek,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-devstral-small-2512,0.0,2025-12-09,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gemini-2.5-flash,0.011,2025-06-17,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gemini-2.5-pro,0.02,2025-06-17,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gemini-3-pro-preview_high,0.069,2025-11-18,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gemini-3.1-flash-lite_high,0.0114285714285714,2026-03-03,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gemini-3.1-pro-preview_high,0.177142857142857,2026-02-19,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gemini-3.5-flash-lite_high,0.0,2026-07-21,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gemini-3.5-flash_high,0.131428571428571,2026-05-19,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gemini-3.6-flash_high,0.105714285714286,2026-07-21,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gemini-3.7-flash_high,0.142857142857143,2026-08-13,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gemini-3.7-flash_low,0.0571428571428571,2026-08-13,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gemini-3.7-flash_medium,0.0942857142857143,2026-08-13,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gemini-3.8-flash_high,0.182857142857143,2026-09-02,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gemini-3.8-flash_low,0.04,2026-09-02,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gemini-3.8-flash_medium,0.122857142857143,2026-09-02,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gemini-4-argon_high,0.271428571428571,2026-10-13,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gemini-4-argon_medium,0.231428571428571,2026-10-13,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gemini-4-carbon_high,0.36,2026-11-10,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gemma-3-12b-it,0.0,2025-03-12,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gemma-3-270m-it,0.0,2025-08-14,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gemma-3-27b-it,0.0,2025-03-12,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gemma-4-26b-a4b_thinking,0.0,2026-04-02,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gemma-4-31b-it_thinking,0.0142857142857143,2026-04-02,Google DeepMind,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-glm-4.6_thinking,0.0114285714285714,2025-09-30,"Z.ai (Zhipu AI),Tsinghua University",CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-glm-4.7_thinking,0.0171020408163265,2025-12-22,Z.ai (Zhipu AI),CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-glm-5.1_thinking,0.0457142857142857,2026-04-07,Z.ai (Zhipu AI),CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-glm-5.2_max,0.208571428571429,2026-06-16,Z.ai (Zhipu AI),CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-glm-5.2_none,0.0314285714285714,2026-06-16,Z.ai (Zhipu AI),CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-glm-5.3-flash_max,0.154285714285714,2026-08-20,Z.ai (Zhipu AI),CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-glm-5.3_low,0.145714285714286,2026-08-14,Z.ai (Zhipu AI),CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-glm-5.3_max,0.191428571428571,2026-08-14,Z.ai (Zhipu AI),CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-gpt-4.1-mini-2025-04-14,0.0,2025-04-14,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gpt-4.1-nano-2025-04-14,0.0,2025-04-14,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gpt-4o-2024-11-20,0.0,2024-11-20,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gpt-5-2025-08-07_high,0.126,2025-08-07,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-5-2025-08-07_minimal,0.0,2025-08-07,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,minimal
-gpt-5-mini-2025-08-07_high,0.0,2025-08-07,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-5.1-2025-11-13_high,0.0485714285714286,2025-11-12,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-5.3-codex_xhigh,0.168571428571429,2026-02-05,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-5.4-2026-03-05_xhigh,0.2342857143,2026-03-05,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-5.4-mini-2026-03-17_xhigh,0.1,2026-03-17,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-5.4-nano-2026-03-17_xhigh,0.0925306122448979,2026-03-17,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-5.5-instant,0.0,2026-05-05,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-gpt-5.5_high,0.254285714285714,2026-04-23,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-5.5_low,0.08,2026-04-23,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gpt-5.5_medium,0.185714285714286,2026-04-23,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gpt-5.5_none,0.0142857142857143,2026-04-23,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-gpt-5.5_xhigh,0.271428571428571,2026-04-23,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-5.6-luna_high,0.165714285714286,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-5.6-luna_low,0.0257142857142857,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gpt-5.6-luna_max,0.205714285714286,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-gpt-5.6-luna_medium,0.0485714285714286,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gpt-5.6-luna_none,0.0028571428571428,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-gpt-5.6-luna_xhigh,0.205714285714286,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-5.6-sol_high,0.257142857142857,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-5.6-sol_low,0.148571428571429,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gpt-5.6-sol_max,0.322857142857143,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-gpt-5.6-sol_medium,0.228571428571429,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gpt-5.6-sol_none,0.0514285714285714,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-gpt-5.6-sol_xhigh,0.285714285714286,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-5.6-terra_high,0.228571428571429,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-5.6-terra_low,0.0942857142857143,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gpt-5.6-terra_max,0.3,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-gpt-5.6-terra_medium,0.174285714285714,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gpt-5.6-terra_none,0.02,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-gpt-5.6-terra_xhigh,0.271428571428571,2026-07-09,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-6-astra_high,0.288571428571429,2026-09-03,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-6-astra_low,0.262857142857143,2026-09-03,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gpt-6-astra_max,0.317142857142857,2026-09-03,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-gpt-6-astra_medium,0.291428571428571,2026-09-03,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gpt-6-astra_none,0.197142857142857,2026-09-03,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-gpt-6-astra_xhigh,0.314285714285714,2026-09-03,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-6-luna_high,0.154285714285714,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-6-luna_low,0.0257142857142857,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gpt-6-luna_max,0.194285714285714,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-gpt-6-luna_medium,0.105714285714286,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gpt-6-luna_none,0.0114285714285714,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-gpt-6-luna_xhigh,0.174285714285714,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-6-sol_high,0.254285714285714,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-6-sol_low,0.162857142857143,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gpt-6-sol_max,0.308571428571429,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-gpt-6-sol_medium,0.245714285714286,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gpt-6-sol_none,0.04,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-gpt-6-sol_xhigh,0.28,2026-09-22,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-6.1-sol_high,0.3,2026-09-29,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-6.1-sol_low,0.248571428571429,2026-09-29,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gpt-6.1-sol_max,0.317142857142857,2026-09-29,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-gpt-6.1-sol_medium,0.277142857142857,2026-09-29,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gpt-6.1-sol_xhigh,0.317142857142857,2026-09-29,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-6.1-terra_high,0.257142857142857,2026-10-26,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-6.1-terra_low,0.151428571428571,2026-10-26,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gpt-6.1-terra_max,0.28,2026-10-26,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-gpt-6.1-terra_medium,0.214285714285714,2026-10-26,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-gpt-6.1-terra_none,0.0485714285714286,2026-10-26,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-gpt-6.1-terra_xhigh,0.265714285714286,2026-10-26,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-gpt-oss-120b_high,0.0114285714285714,2025-08-05,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-oss-120b_low,0.0,2025-08-05,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-gpt-oss-20b_high,0.0142857142857143,2025-08-05,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-gpt-oss-20b_low,0.0,2025-08-05,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-granite-4.0-350m,0.0,2025-10-28,IBM,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-granite-4.0-micro,0.0,2025-10-02,IBM,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-granite-4.1-30b,0.0,2026-04-29,IBM,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-grok-4.3_high,0.08,2026-04-17,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-grok-4.3_none,0.0,2026-04-17,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-grok-4.5_high,0.154285714285714,2026-07-08,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-grok-4.6_high,0.171428571428571,2026-08-12,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-grok-4.6_low,0.0571428571428571,2026-08-12,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-grok-4.6_medium,0.177142857142857,2026-08-12,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-grok-4.6_xhigh,0.197142857142857,2026-08-12,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-grok-4.7_high,0.18,2026-09-21,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-grok-4.7_low,0.134285714285714,2026-09-21,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-grok-4.7_xhigh,0.177142857142857,2026-09-21,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-grok-build-0.1,0.0914285714285714,2026-05-29,xAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-inkling-small,0.0828571428571429,2026-07-15,Thinking Machines,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-kimi-k2.5_thinking,0.0314285714285714,2026-01-27,Moonshot,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-kimi-k2.6_thinking,0.08,2026-04-20,Moonshot,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-kimi-k2.7-code,0.1,2026-06-12,Moonshot,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-kimi-k3.1-pro,0.245714285714286,2026-10-23,Moonshot,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-kimi-k3_low,0.0314285714285714,2026-07-16,Moonshot,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-kimi-k3_max,0.234,2026-07-16,Moonshot,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-magistral-medium-2509,0.0028571428571428,2025-09-18,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-magistral-small-2509,0.0028571428571428,2025-09-18,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mercury-2,0.0084897959183673,2026-02-24,Inception Labs,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mercury-2.5,0.0,2026-09-08,Inception Labs,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mimo-v2-flash_none,0.0,2025-12-16,Xiaomi Corp,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-mimo-v2.5,0.0371428571428571,2026-04-23,Xiaomi Corp,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mimo-v2.5-pro_thinking,0.04,2026-04-23,Xiaomi Corp,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mimo-v2.6-flash,0.12,2026-09-21,Xiaomi Corp,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mimo-v2.6-pro,0.265714285714286,2026-09-21,Xiaomi Corp,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mistral-large-2512,0.0,2025-12-02,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mistral-large-4-0,0.105714285714286,2026-10-06,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mistral-large-4-0-oss_high,0.1,2026-10-29,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-mistral-large-4-0-oss_medium,0.111428571428571,2026-10-29,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-mistral-medium-2508,0.0,2025-08-12,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mistral-medium-2604_high,0.0,2026-04-28,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-mistral-small-3.1-2503,0.0,2025-03-17,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-mistral-small-3.2-2506,0.0,2025-06-20,Mistral AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-muse-glimmer_high,0.0257142857142857,2026-08-10,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-muse-spark,0.11330612244898,2026-04-08,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-muse-spark-1.1_xhigh,0.151428571428571,2026-07-09,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-muse-spark-1.2_xhigh,0.177142857142857,2026-08-05,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-muse-spark-1.3_max,0.248571428571429,2026-09-02,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-muse-spark-1.3_xhigh,0.26,2026-09-02,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-muse-wonder-1.0_max,0.282857142857143,2026-10-12,Meta AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
-nemotron-3-super,0.0314285714285714,2026-03-11,NVIDIA,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-nemotron-3-ultra,0.0314285714285714,2026-06-04,NVIDIA,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-nova-2.0-pro-preview_low,0.0,2025-12-02,Amazon,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-nova-2.0-pro-preview_medium,0.0,2025-12-02,Amazon,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-nova-2.0-pro-preview_none,0.0,2025-12-02,Amazon,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-nvidia-nemotron-nano-9b-v2,0.0,2025-08-18,NVIDIA,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-o3-2025-04-16_high,0.0114285714285714,2025-04-16,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-o3-mini-2025-01-31_high,0.0028571428571428,2025-01-31,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-o4-mini-2025-04-16_high,0.006,2025-04-16,OpenAI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
-phi-4,0.0,2024-12-12,Microsoft Research,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3-14b_thinking,0.0,2025-04-29,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3-30b-a3b-thinking-2507,0.0028571428571428,2025-07-30,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3-8b_thinking,0.0,2025-04-29,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3-coder-next,0.0,2026-02-02,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3.5-0.8b,0.0,2026-02-24,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3.5-0.8b_none,0.0,2026-02-24,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-qwen3.5-122b-a10b_none,0.0085714285714285,2026-02-24,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-qwen3.5-2b_none,0.0,2026-02-24,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-qwen3.5-35b-a3b_none,0.0057142857142857,2026-02-24,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-qwen3.5-397b-a17b_none,0.0085714285714285,2026-02-13,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-qwen3.5-4b_none,0.0,2026-02-24,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-qwen3.5-9B_none,0.0057142857142857,2026-02-24,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-qwen3.5-9B_thinking,0.0028571428571428,2026-02-24,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3.6-27b_none,0.0085714285714285,2026-04-22,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-qwen3.6-35b-a3b_none,0.0,2026-04-14,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-qwen3.6-35b-a3b_thinking,0.0028571428571428,2026-04-14,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3.6-plus_thinking,0.0285714285714286,2026-03-31,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3.7-max,0.134285714285714,2026-05-19,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3.7-plus_thinking,0.0914285714285714,2026-06-02,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3.8-27b_low,0.0,2026-08-14,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
-qwen3.8-27b_medium,0.0,2026-08-14,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
-qwen3.8-27b_none,0.0028571428571428,2026-08-14,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
-qwen3.8-27b_xhigh,0.0542857142857143,2026-08-14,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
-qwen3.8-max,0.2,2026-08-02,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-qwen3.8-max-0902,0.177142857142857,2026-09-01,Alibaba,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-reka-flash-3,0.0,2025-03-10,Reka AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-solar-pro-3,0.0,2026-01-27,Upstage,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-step-3.7-flash,0.0228571428571429,2026-05-29,StepFun,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-step-5-preview,0.208571428571429,2026-09-18,StepFun,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
-trinity-large-thinking,0.0085714285714285,2026-04-01,Arcee AI,CritPt,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+Ergo,0.617142857142857,2026-12-01,Amazon,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+Inkling_high,0.225714285714286,2026-07-15,Thinking Machines,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+Inkling_xhigh,0.294285714285714,2026-07-15,Thinking Machines,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+MiniMax-M3,0.454285714285714,2026-06-01,MiniMax,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+Muse-Spark-Open-816B-A42B_xhigh,0.525714285714286,2026-10-15,Meta AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+Qwen4-35B-A3B_high,0.317142857142857,2026-12-04,Alibaba,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+Qwen4-35B-A3B_low,0.334285714285714,2026-12-04,Alibaba,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+Qwen4-35B-A3B_none,0.117142857142857,2026-12-04,Alibaba,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
+Qwen4-35B-A3B_xhigh,0.32,2026-12-04,Alibaba,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+beam-1.0,0.4,2026-10-05,Reflection,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+claude-fable-5-1_high,0.7771428571428571,2026-09-01,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+claude-fable-5-1_low,0.6714285714285712,2026-09-01,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+claude-fable-5-1_max,0.7285714285714291,2026-09-01,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+claude-fable-5-1_medium,0.734285714285714,2026-09-01,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+claude-fable-5-1_xhigh,0.765714285714286,2026-09-01,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+claude-fable-5-2_high,0.837142857142857,2026-11-09,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+claude-fable-5-2_low,0.7628571428571431,2026-11-09,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+claude-fable-5-2_max,0.8628571428571431,2026-11-09,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+claude-fable-5-2_medium,0.7771428571428571,2026-11-09,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+claude-fable-5-2_xhigh,0.8485714285714291,2026-11-09,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+claude-haiku-4-5-20251001_thinking,0.0257142857142857,2025-10-15,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+claude-haiku-5-5_high,0.625714285714286,2026-10-07,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+claude-haiku-5-5_low,0.388571428571429,2026-10-07,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+claude-haiku-5-5_max,0.64,2026-10-07,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+claude-haiku-5-5_medium,0.522857142857143,2026-10-07,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+claude-haiku-5-5_xhigh,0.662857142857143,2026-10-07,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+claude-opus-5-5_high,0.76,2026-09-22,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+claude-opus-5-5_low,0.582857142857143,2026-09-22,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+claude-opus-5-5_max,0.817142857142857,2026-09-22,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+claude-opus-5-5_medium,0.722857142857143,2026-09-22,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+claude-opus-5-5_xhigh,0.814285714285714,2026-09-22,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+claude-opus-5_max,0.7142857142857141,2026-07-24,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+claude-sonnet-5-5_high,0.7000000000000001,2026-09-28,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+claude-sonnet-5-5_low,0.451428571428571,2026-09-28,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+claude-sonnet-5-5_max,0.757142857142857,2026-09-28,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+claude-sonnet-5-5_medium,0.522857142857143,2026-09-28,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+claude-sonnet-5-5_xhigh,0.751428571428571,2026-09-28,Anthropic,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+command-a-plus-05-2026,0.04,2026-05-20,"Cohere,Cohere Labs (formerly Cohere for AI)",CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+deepseek-v4-pro-0813_high,0.511428571428571,2026-08-13,DeepSeek,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+deepseek-v4-pro-0813_max,0.457142857142857,2026-08-13,DeepSeek,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+deepseek-v4-pro-0813_none,0.257142857142857,2026-08-13,DeepSeek,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
+deepseek-v4.1-flash-1017_high,0.522857142857143,2026-10-17,DeepSeek,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+deepseek-v4.1-flash-1017_max,0.505714285714286,2026-10-17,DeepSeek,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+deepseek-v4.1-flash-1017_none,0.0485714285714286,2026-10-17,DeepSeek,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
+gemini-3.1-flash-lite_high,0.12,2026-03-03,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gemini-3.5-flash-lite_high,0.16,2026-07-21,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gemini-3.8-flash_high,0.651428571428571,2026-09-02,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gemini-3.8-flash_low,0.534285714285714,2026-09-02,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gemini-3.8-flash_medium,0.645714285714286,2026-09-02,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gemini-4-argon_high,0.7285714285714291,2026-10-13,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gemini-4-argon_medium,0.717142857142857,2026-10-13,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gemini-4-carbon_high,0.822857142857143,2026-11-10,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gemini-4-carbon_low,0.7971428571428572,2026-11-10,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gemini-4-carbon_medium,0.822857142857143,2026-11-10,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gemini-4-hydrogen_high,0.78,2026-11-12,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gemini-4-hydrogen_low,0.66,2026-11-12,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gemini-4-hydrogen_medium,0.7771428571428571,2026-11-12,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gemini-4-hydrogen_xhigh,0.8057142857142862,2026-11-12,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+gemini-4-neon_high,0.765714285714286,2026-11-18,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gemini-4-neon_low,0.78,2026-11-18,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gemini-4-neon_medium,0.78,2026-11-18,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gemini-4-neon_xhigh,0.774285714285714,2026-11-18,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+gemma-4-26b-a4b_thinking,0.142857142857143,2026-04-02,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+gemma-4-31b-it_thinking,0.117142857142857,2026-04-02,Google DeepMind,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+glm-5.3-flash_max,0.462857142857143,2026-08-20,Z.ai (Zhipu AI),CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+glm-5.3_low,0.457142857142857,2026-08-14,Z.ai (Zhipu AI),CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+glm-5.3_max,0.574285714285714,2026-08-14,Z.ai (Zhipu AI),CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+glm-5.4_high,0.682857142857143,2026-11-23,Z.ai (Zhipu AI),CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+glm-5.4_low,0.665714285714286,2026-11-23,Z.ai (Zhipu AI),CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+glm-5.4_max,0.7000000000000001,2026-11-23,Z.ai (Zhipu AI),CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-5-2025-08-07_high,0.288571428571429,2025-08-07,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gpt-5.6-luna_max,0.562857142857143,2026-07-09,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-5.6-sol_max,0.771428571428571,2026-07-09,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-5.6-terra_max,0.697142857142857,2026-07-09,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-6-astra_high,0.837142857142857,2026-09-03,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gpt-6-astra_low,0.788571428571429,2026-09-03,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gpt-6-astra_max,0.831428571428571,2026-09-03,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-6-astra_medium,0.84,2026-09-03,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gpt-6-astra_xhigh,0.8342857142857141,2026-09-03,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+gpt-6-luna_high,0.534285714285714,2026-09-22,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gpt-6-luna_low,0.197142857142857,2026-09-22,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gpt-6-luna_max,0.651428571428571,2026-09-22,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-6-luna_medium,0.471428571428571,2026-09-22,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gpt-6-luna_none,0.06,2026-09-22,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
+gpt-6-luna_xhigh,0.591428571428571,2026-09-22,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+gpt-6-sol_max,0.808571428571429,2026-09-22,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-6.1-sol_high,0.8200000000000001,2026-09-29,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gpt-6.1-sol_low,0.785714285714286,2026-09-29,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gpt-6.1-sol_max,0.825714285714286,2026-09-29,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-6.1-sol_medium,0.808571428571429,2026-09-29,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gpt-6.1-sol_xhigh,0.825714285714286,2026-09-29,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+gpt-6.1-terra_high,0.768571428571429,2026-10-26,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gpt-6.1-terra_low,0.6857142857142862,2026-10-26,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gpt-6.1-terra_max,0.814285714285714,2026-10-26,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-6.1-terra_medium,0.745714285714286,2026-10-26,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gpt-6.1-terra_none,0.491428571428571,2026-10-26,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
+gpt-6.1-terra_xhigh,0.771428571428571,2026-10-26,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+gpt-6.2-astra_high,0.837142857142857,2026-11-17,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gpt-6.2-astra_low,0.771428571428571,2026-11-17,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gpt-6.2-astra_max,0.837142857142857,2026-11-17,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-6.2-astra_medium,0.814285714285714,2026-11-17,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gpt-6.2-astra_xhigh,0.831428571428571,2026-11-17,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+gpt-6.2-sol_high,0.7771428571428571,2026-11-17,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gpt-6.2-sol_low,0.7142857142857141,2026-11-17,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gpt-6.2-sol_max,0.785714285714286,2026-11-17,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-6.2-sol_medium,0.782857142857143,2026-11-17,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gpt-6.2-sol_xhigh,0.782857142857143,2026-11-17,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+gpt-6.3-astra_high,0.831428571428571,2026-12-11,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+gpt-6.3-astra_low,0.7485714285714291,2026-12-11,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+gpt-6.3-astra_max,0.84,2026-12-11,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+gpt-6.3-astra_medium,0.7971428571428572,2026-12-11,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+gpt-6.3-astra_xhigh,0.8342857142857141,2026-12-11,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+gpt-oss-120b_high,0.0771428571428571,2025-08-05,OpenAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+grok-4.6_xhigh,0.622857142857143,2026-08-12,xAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+grok-4.7_high,0.557142857142857,2026-09-21,xAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+grok-4.7_low,0.622857142857143,2026-09-21,xAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+grok-4.7_xhigh,0.514285714285714,2026-09-21,xAI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+inkling-2-mini,0.314285714285714,2026-11-20,Thinking Machines,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+inkling-2-small,0.557142857142857,2026-11-05,Thinking Machines,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+inkling-small,0.34,2026-07-15,Thinking Machines,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+inkling-small_high,0.242857142857143,2026-07-15,Thinking Machines,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+kimi-k3.1-pro,0.705714285714286,2026-10-23,Moonshot,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+kimi-k3_low,0.137142857142857,2026-07-16,Moonshot,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+kimi-k3_max,0.62,2026-07-16,Moonshot,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+mimo-v2.6-flash,0.502857142857143,2026-09-21,Xiaomi Corp,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+mimo-v2.6-pro,0.568571428571429,2026-09-21,Xiaomi Corp,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+mistral-large-4-0,0.437142857142857,2026-10-06,Mistral AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+mistral-large-4-0-oss_high,0.502857142857143,2026-10-29,Mistral AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+mistral-large-4-0-oss_medium,0.437142857142857,2026-10-29,Mistral AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+mistral-medium-2604_high,0.0428571428571429,2026-04-28,Mistral AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+muse-ember-1.0_max,0.622857142857143,2026-11-09,Meta AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+muse-ember-1.0_xhigh,0.62,2026-11-09,Meta AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+muse-glimmer_high,0.242857142857143,2026-08-10,Meta AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+muse-spark-1.3_max,0.68,2026-09-02,Meta AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+muse-wonder-1.0_high,0.708571428571429,2026-10-12,Meta AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,high
+muse-wonder-1.0_max,0.711428571428571,2026-10-12,Meta AI,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,max
+nemotron-3-ultra_thinking,0.288571428571429,2026-06-04,NVIDIA,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+qwen3.8-27b_low,0.154285714285714,2026-08-14,Alibaba,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,low
+qwen3.8-27b_medium,0.24,2026-08-14,Alibaba,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,medium
+qwen3.8-27b_none,0.0371428571428571,2026-08-14,Alibaba,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,none
+qwen3.8-27b_xhigh,0.105714285714286,2026-08-14,Alibaba,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,xhigh
+qwen3.8-max-0902,0.514285714285714,2026-09-01,Alibaba,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+qwen4-max,0.66,2026-11-16,Alibaba,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
+step-5-preview,0.545714285714286,2026-09-18,StepFun,CritPt v2,,EpochAI,,epoch,Domain Specific Questions,0.0,,
 gemini-3-pro-preview_high,0.0,2025-11-18,Google DeepMind,CyScenarioBench,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,,high
 glm-5.2,0.0,2026-06-16,Z.ai (Zhipu AI),CyScenarioBench,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,,
 gpt-5.2-codex_xhigh,0.0,2025-12-18,OpenAI,CyScenarioBench,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,,xhigh
@@ -1966,6 +1857,7 @@ kimi-k3_max,0.6851441241685144,2026-07-16,Moonshot,DeepSWE,,https://deepswe.data
 muse-spark-1.1_xhigh,0.5331858407079646,2026-07-09,Meta AI,DeepSWE,,https://deepswe.datacurve.ai/,,epoch,Autonomous SWE,0.0,,xhigh
 muse-spark-1.2_xhigh,0.5486725663716814,2026-08-05,Meta AI,DeepSWE,,https://deepswe.datacurve.ai/,,epoch,Autonomous SWE,0.0,,xhigh
 qwen3.8-max_xhigh,0.5746102449888641,2026-08-02,Alibaba,DeepSWE,,https://deepswe.datacurve.ai/,,epoch,Autonomous SWE,0.0,,xhigh
+Ergo,0.4959,2026-12-01,Amazon,DrugDiscoveryBench,,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench,seal,Biology,0,,
 MiniMax-M3.1-Flash_xhigh,0.4106,2026-10-19,MiniMax,DrugDiscoveryBench,,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench,seal,Biology,0,,xhigh
 MiniMax-M3_xhigh,0.228,2026-06-01,MiniMax,DrugDiscoveryBench,,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench,seal,Biology,0,,xhigh
 Muse-Spark-Open-816B-A42B,0.4593,2026-10-15,Meta AI,DrugDiscoveryBench,,Scale SEAL (drugdiscoverybench),https://labs.scale.com/leaderboard/drugdiscoverybench,seal,Biology,0,,
@@ -2012,14 +1904,14 @@ claude-fable-5-1_max,0.5714285714285714,2026-09-01,Anthropic,EBR-bench,0.0602338
 claude-fable-5-2_max,0.9047619047619048,2026-11-09,Anthropic,EBR-bench,0.0150584650484208,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
 claude-fable-5_max,0.395238,2026-06-09,Anthropic,EBR-bench,0.020141,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
 claude-haiku-5-5_max,0.438095238095238,2026-10-07,Anthropic,EBR-bench,0.0178174161274949,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
-claude-opus-4-1-20250805_none,0.079365,2025-08-05,Anthropic,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,none
-claude-opus-4-5-20251101_128K,0.1428571428571428,2025-11-24,Anthropic,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,high
+claude-opus-4-1-20250805_24K,0.079365,2025-08-05,Anthropic,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,high
+claude-opus-4-5-20251101_48K,0.1428571428571428,2025-11-24,Anthropic,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,high
 claude-opus-4-6_max,0.126984,2026-02-05,Anthropic,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
 claude-opus-4-7_max,0.1904761904761904,2026-04-16,Anthropic,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
 claude-opus-4-8_max,0.2857142857142857,2026-05-28,Anthropic,EBR-bench,0.0141972569999986,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
 claude-opus-5-5_max,0.7142857142857142,2026-09-22,Anthropic,EBR-bench,0.0706304617818634,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
 claude-opus-5_max,0.4571428571428571,2026-07-24,Anthropic,EBR-bench,0.0356348322549899,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
-claude-sonnet-4-5-20250929_none,0.0238095238095238,2025-09-29,Anthropic,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,none
+claude-sonnet-4-5-20250929_48K,0.0238095238095238,2025-09-29,Anthropic,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,xhigh
 gemini-3.1-pro-preview_high,0.1428571428571428,2026-02-19,Google DeepMind,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,high
 gemini-3.5-flash_high,0.0476190476190476,2026-05-19,Google DeepMind,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,high
 gemini-4-argon_high,0.6476190476190476,2026-10-13,Google DeepMind,EBR-bench,0.0490268101951761,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,high
@@ -2038,7 +1930,9 @@ gpt-6.1-sol_max,0.5428571428571429,2026-09-29,OpenAI,EBR-bench,0.057538314159974
 gpt-6.1-terra_max,0.780952380952381,2026-10-26,OpenAI,EBR-bench,0.0512872838774714,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
 gpt-6.2-astra_max,0.9238095238095236,2026-11-17,OpenAI,EBR-bench,0.0490268101951762,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
 gpt-6.2-sol_max,0.6761904761904762,2026-11-17,OpenAI,EBR-bench,0.0277664375945014,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
+gpt-6.3-astra_max,1.0,2026-12-11,OpenAI,EBR-bench,0.0,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
 grok-4.6_xhigh,0.3047619047619047,2026-08-12,xAI,EBR-bench,0.0161873635352151,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,xhigh
+hy4-fp8-modal_high,0.4285714285714285,2026-11-04,Tencent,EBR-bench,0.026082026547865,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,high
 kimi-k2.6_thinking,0.0238095238095238,2026-04-20,Moonshot,EBR-bench,,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,
 kimi-k3.1-pro_max,0.3714285714285714,2026-10-23,Moonshot,EBR-bench,0.0277664375945014,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,max
 mistral-large-4-0-oss_high,0.1809523809523809,2026-10-29,Mistral AI,EBR-bench,0.0315869027652895,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0,1.0,high
@@ -2193,6 +2087,7 @@ swe-1.6,0.0939,2026-04-07,Cognition,FrontierCode,,https://cognition.com/frontier
 swe-1.7,0.4199,2026-07-08,Cognition,FrontierCode,,https://cognition.com/frontiercode,,epoch,Autonomous SWE,0.0,,
 swe-2_max,0.5,2026-09-10,Cognition,FrontierCode,,https://cognition.com/frontiercode,,epoch,Autonomous SWE,0.0,,max
 claude-fable-5-1_max,0.0,2026-09-01,Anthropic,FrontierMath Erdos,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
+claude-fable-5-2_max,0.0294117647058823,2026-11-09,Anthropic,FrontierMath Erdos,0.0206414713705157,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
 claude-fable-5_max,0.0,2026-06-09,Anthropic,FrontierMath Erdos,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
 claude-opus-5-5_max,0.0294,2026-09-22,Anthropic,FrontierMath Erdos,0.0206,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
 claude-opus-5_max,0.0,2026-07-24,Anthropic,FrontierMath Erdos,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
@@ -2207,11 +2102,16 @@ gpt-5.6-sol_max,0.0,2026-07-09,OpenAI,FrontierMath Erdos,0.0,Epoch AI internal e
 gpt-6-astra_max,0.0294117647058823,2026-09-03,OpenAI,FrontierMath Erdos,0.0206414713705158,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
 gpt-6-sol_max,0.0147058823529411,2026-09-22,OpenAI,FrontierMath Erdos,0.0147058823529411,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
 gpt-6.1-sol_max,0.0441176470588235,2026-09-29,OpenAI,FrontierMath Erdos,0.0250882859853723,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
+gpt-6.1-terra_max,0.0147058823529411,2026-10-26,OpenAI,FrontierMath Erdos,0.0147058823529411,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
 gpt-6.2-astra_max,0.1029411764705882,2026-11-17,OpenAI,FrontierMath Erdos,0.0371250992576067,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
+gpt-6.2-sol_max,0.1176470588235294,2026-11-17,OpenAI,FrontierMath Erdos,0.0393617414775415,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
+gpt-6.3-astra_max,0.3088235294117647,2026-12-11,OpenAI,FrontierMath Erdos,0.0564432824676486,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
 grok-4.7_xhigh,0.0,2026-09-21,xAI,FrontierMath Erdos,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,xhigh
 kimi-k3_max,0.0,2026-07-16,Moonshot,FrontierMath Erdos,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,max
+Ergo,0.5121951219512195,2026-12-01,Amazon,FrontierMath Tier 4 v2,0.0790334231513153,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,
 Inkling_xhigh,0.048780487804878,2026-07-15,Thinking Machines,FrontierMath Tier 4 v2,0.034059122057973,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjvJPoRYkPH9Sb5MX252oHp.eval,epoch_live,Mathematics,0.0,1.0,xhigh
 Muse-Spark-Open-816B-A42B_xhigh,0.3170731707317073,2026-10-15,Meta AI,FrontierMath Tier 4 v2,0.0735761128243822,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,xhigh
+Qwen4-35B-A3B_xhigh,0.1463414634146341,2026-12-04,Alibaba,FrontierMath Tier 4 v2,0.0558850694506809,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,xhigh
 claude-fable-5-1_max,0.8780487804878049,2026-09-01,Anthropic,FrontierMath Tier 4 v2,0.0517395205746254,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 claude-fable-5-2_max,1.0,2026-11-09,Anthropic,FrontierMath Tier 4 v2,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 claude-fable-5_max,0.902,2026-06-09,Anthropic,FrontierMath Tier 4 v2,0.046,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FReDAtJGGfRtrEGGWf4Zbsd.eval,epoch_live,Mathematics,0.0,1.0,max
@@ -2247,6 +2147,7 @@ gemini-4-neon_xhigh,0.975609756097561,2026-11-18,Google DeepMind,FrontierMath Ti
 glm-5.2_max,0.2926829268292683,2026-06-16,Z.ai (Zhipu AI),FrontierMath Tier 4 v2,0.0719408839207445,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJebA8dYLVov6H49ZQSLXh5.eval,epoch_live,Mathematics,0.0,1.0,max
 glm-5.3-flash_max,0.1707317073170731,2026-08-20,Z.ai (Zhipu AI),FrontierMath Tier 4 v2,0.0594941995982949,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 glm-5.3_max,0.2926829268292683,2026-08-14,Z.ai (Zhipu AI),FrontierMath Tier 4 v2,0.0719408839207445,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
+glm-5.4_max,0.4146341463414634,2026-11-23,Z.ai (Zhipu AI),FrontierMath Tier 4 v2,0.0778961923057137,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 gpt-5-2025-08-07_high,0.2195121951219512,2025-08-07,OpenAI,FrontierMath Tier 4 v2,0.065445892024384,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,high
 gpt-5-mini-2025-08-07_high,0.1219512195121951,2025-08-07,OpenAI,FrontierMath Tier 4 v2,0.0517395205746254,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2WxRbjq5ZWTgiXZPqYUG4R.eval,epoch_live,Mathematics,0.0,1.0,high
 gpt-5-nano-2025-08-07_high,0.024390243902439,2025-08-07,OpenAI,FrontierMath Tier 4 v2,0.024390243902439,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FP5v3FUnVVTbaqaCr43deKi.eval,epoch_live,Mathematics,0.0,1.0,high
@@ -2271,11 +2172,13 @@ gpt-6.1-sol_max,1.0,2026-09-29,OpenAI,FrontierMath Tier 4 v2,0.0,Epoch AI intern
 gpt-6.1-terra_max,0.926829268292683,2026-10-26,OpenAI,FrontierMath Tier 4 v2,0.0411754707710588,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 gpt-6.2-astra_max,1.0,2026-11-17,OpenAI,FrontierMath Tier 4 v2,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 gpt-6.2-sol_max,0.951219512195122,2026-11-17,OpenAI,FrontierMath Tier 4 v2,0.034059122057973,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
+gpt-6.3-astra_max,1.0,2026-12-11,OpenAI,FrontierMath Tier 4 v2,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 grok-4.20-0309-reasoning,0.1707317073170731,2026-02-17,xAI,FrontierMath Tier 4 v2,0.0594941995982949,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FSX5FCWMk3HF83gGsP3WFA6.eval,epoch_live,Mathematics,0.0,1.0,
 grok-4.3_high,0.1463414634146341,2026-04-17,xAI,FrontierMath Tier 4 v2,0.0558850694506809,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3iRQkf5v7Wu7YuZhxa76Gg.eval,epoch_live,Mathematics,0.0,1.0,high
 grok-4.5_high,0.2439024390243902,2026-07-08,xAI,FrontierMath Tier 4 v2,0.0678995654003661,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,high
 grok-4.6_xhigh,0.3170731707317073,2026-08-12,xAI,FrontierMath Tier 4 v2,0.0735761128243822,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fbg3JRdd33iWfvRoGSvyXXE.eval,epoch_live,Mathematics,0.0,1.0,xhigh
 grok-4.7_xhigh,0.1707317073170731,2026-09-21,xAI,FrontierMath Tier 4 v2,0.0594941995982949,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,xhigh
+hy4-fp8-modal_high,0.6341463414634146,2026-11-04,Tencent,FrontierMath Tier 4 v2,0.0761585121755902,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,high
 inkling-2-mini_xhigh,0.0975609756097561,2026-11-20,Thinking Machines,FrontierMath Tier 4 v2,0.0469155708821252,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,xhigh
 inkling-small_xhigh,0.1707317073170731,2026-07-15,Thinking Machines,FrontierMath Tier 4 v2,0.0594941995982949,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDVD8G8DHNyzkowBzK7JvMt.eval,epoch_live,Mathematics,0.0,1.0,xhigh
 kimi-k2.6_thinking,0.2564102564102564,2026-04-20,Moonshot,FrontierMath Tier 4 v2,0.0708341348016772,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeVKA2eavdRAbSN6AnzyBxA.eval,epoch_live,Mathematics,0.0,1.0,
@@ -2284,6 +2187,7 @@ kimi-k3.1-pro_max,0.6585365853658537,2026-10-23,Moonshot,FrontierMath Tier 4 v2,
 kimi-k3_max,0.3902439024390244,2026-07-16,Moonshot,FrontierMath Tier 4 v2,0.0771287234187409,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgZERSAQwxBAevQzBsWfUie.eval,epoch_live,Mathematics,0.0,1.0,max
 mistral-large-4-0_high,0.2682926829268293,2026-10-06,Mistral AI,FrontierMath Tier 4 v2,0.0700556420309515,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,high
 muse-ember-1.0_max,0.4390243902439024,2026-11-09,Meta AI,FrontierMath Tier 4 v2,0.0784668680104654,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
+muse-ember-1.1_max,0.6585365853658537,2026-12-08,Meta AI,FrontierMath Tier 4 v2,0.0749776885314117,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 muse-spark-1.3_max,0.4634146341463415,2026-09-02,Meta AI,FrontierMath Tier 4 v2,0.078845023781681,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 muse-spark-1.3_xhigh,0.4146341463414634,2026-09-02,Meta AI,FrontierMath Tier 4 v2,0.0778961923057137,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,xhigh
 muse-wonder-1.0_max,0.7073170731707317,2026-10-12,Meta AI,FrontierMath Tier 4 v2,0.0719408839207445,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
@@ -2293,8 +2197,10 @@ qwen3.7-max_thinking,0.3414634146341463,2026-05-19,Alibaba,FrontierMath Tier 4 v
 qwen3.8-max-0902_xhigh,0.3414634146341463,2026-09-01,Alibaba,FrontierMath Tier 4 v2,0.0749776885314117,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,xhigh
 qwen3.8-max_xhigh,0.4634146341463415,2026-08-02,Alibaba,FrontierMath Tier 4 v2,0.078845023781681,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPBRdMZyz4L4CqPpXyLD2Lk.eval,epoch_live,Mathematics,0.0,1.0,xhigh
 qwen4-max_xhigh,0.5365853658536586,2026-11-16,Alibaba,FrontierMath Tier 4 v2,0.078845023781681,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,xhigh
+Ergo,0.6982456140350877,2026-12-01,Amazon,FrontierMath Tiers 1-3 v2,0.0272377816331515,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,
 Inkling_xhigh,0.3333333333333333,2026-07-15,Thinking Machines,FrontierMath Tiers 1-3 v2,0.0279727119432229,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6KvQvuMMX5zAuteUc6pFcW.eval,epoch_live,Mathematics,0.0,1.0,xhigh
 Muse-Spark-Open-816B-A42B_xhigh,0.6982456140350877,2026-10-15,Meta AI,FrontierMath Tiers 1-3 v2,0.0272377816331515,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,xhigh
+Qwen4-35B-A3B_xhigh,0.4947368421052631,2026-12-04,Alibaba,FrontierMath Tiers 1-3 v2,0.0296678976674019,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,xhigh
 claude-fable-5-1_max,0.9017543859649124,2026-09-01,Anthropic,FrontierMath Tiers 1-3 v2,0.0176620677890317,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 claude-fable-5-2_max,0.950877192982456,2026-11-09,Anthropic,FrontierMath Tiers 1-3 v2,0.0128246237690553,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 claude-fable-5_max,0.8701754385964913,2026-06-09,Anthropic,FrontierMath Tiers 1-3 v2,0.019944477920133,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FE28uZiJvrPgKtawbJpoZQ8.eval,epoch_live,Mathematics,0.0,1.0,max
@@ -2336,6 +2242,7 @@ glm-5.2_max,0.592057761732852,2026-06-16,Z.ai (Zhipu AI),FrontierMath Tiers 1-3 
 glm-5.2_none,0.4245614035087719,2026-06-16,Z.ai (Zhipu AI),FrontierMath Tiers 1-3 v2,0.0293298997899438,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FECdG3m8n5ABfWVZ55rPFmT.eval,epoch_live,Mathematics,0.0,1.0,none
 glm-5.3-flash_max,0.5578947368421052,2026-08-20,Z.ai (Zhipu AI),FrontierMath Tiers 1-3 v2,0.0294699775282239,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 glm-5.3_max,0.6877192982456141,2026-08-14,Z.ai (Zhipu AI),FrontierMath Tiers 1-3 v2,0.0274991334732988,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
+glm-5.4_max,0.6736842105263158,2026-11-23,Z.ai (Zhipu AI),FrontierMath Tiers 1-3 v2,0.0278219815703244,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 gpt-3.5-turbo-0125,0.0,2024-01-25,OpenAI,FrontierMath Tiers 1-3 v2,0.0,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFNaBAvmeTiRRFDW63KemZ7.eval,epoch_live,Mathematics,0.0,1.0,
 gpt-4-turbo-2024-04-09,0.0070175438596491,2024-04-09,OpenAI,FrontierMath Tiers 1-3 v2,0.0049534089619636,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbC2dbN4x2GWWmnnfseKxgQ.eval,epoch_live,Mathematics,0.0,1.0,
 gpt-4.1-2025-04-14,0.0596491228070175,2025-04-14,OpenAI,FrontierMath Tiers 1-3 v2,0.0140536077463377,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkCG2nzspryMy7LBwWPqwXy.eval,epoch_live,Mathematics,0.0,1.0,
@@ -2373,6 +2280,7 @@ gpt-6.1-sol_max,0.936842105263158,2026-09-29,OpenAI,FrontierMath Tiers 1-3 v2,0.
 gpt-6.1-terra_max,0.9087719298245616,2026-10-26,OpenAI,FrontierMath Tiers 1-3 v2,0.0170856901441667,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 gpt-6.2-astra_max,0.9263157894736842,2026-11-17,OpenAI,FrontierMath Tiers 1-3 v2,0.0155027084918248,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 gpt-6.2-sol_max,0.9263157894736842,2026-11-17,OpenAI,FrontierMath Tiers 1-3 v2,0.0155027084918248,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
+gpt-6.3-astra_max,0.9438596491228072,2026-12-11,OpenAI,FrontierMath Tiers 1-3 v2,0.0136594150423,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 grok-4.20-0309-reasoning,0.4491228070175438,2026-02-17,xAI,FrontierMath Tiers 1-3 v2,0.0295155432455216,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFLDt53waLTeshC7PK9uVy2.eval,epoch_live,Mathematics,0.0,1.0,
 grok-4.3_high,0.4280701754385965,2026-04-17,xAI,FrontierMath Tiers 1-3 v2,0.0293609218790299,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbdsZjrG4ayzP8NAJg5q586.eval,epoch_live,Mathematics,0.0,1.0,high
 grok-4.5_high,0.5719298245614035,2026-07-08,xAI,FrontierMath Tiers 1-3 v2,0.0293609218790299,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,high
@@ -2386,6 +2294,7 @@ kimi-k3.1-pro_max,0.7824561403508772,2026-10-23,Moonshot,FrontierMath Tiers 1-3 
 kimi-k3_max,0.721830985915493,2026-07-16,Moonshot,FrontierMath Tiers 1-3 v2,0.0266366079351126,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 mistral-large-4-0_high,0.5859649122807018,2026-10-06,Mistral AI,FrontierMath Tiers 1-3 v2,0.0292277382394457,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,high
 muse-ember-1.0_max,0.7263157894736842,2026-11-09,Meta AI,FrontierMath Tiers 1-3 v2,0.0264562596386291,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
+muse-ember-1.1_max,0.8,2026-12-08,Meta AI,FrontierMath Tiers 1-3 v2,0.023735633163877,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 muse-spark-1.3_max,0.7403508771929824,2026-09-02,Meta AI,FrontierMath Tiers 1-3 v2,0.0260167508223855,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
 muse-spark-1.3_xhigh,0.743859649122807,2026-09-02,Meta AI,FrontierMath Tiers 1-3 v2,0.0259015247477732,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,xhigh
 muse-wonder-1.0_max,0.8210526315789474,2026-10-12,Meta AI,FrontierMath Tiers 1-3 v2,0.0227451595033274,Epoch AI internal evaluation,,epoch_live,Mathematics,0.0,1.0,max
@@ -2448,11 +2357,12 @@ muse-spark-1.3_max,0.2580214823529412,2026-09-02,Meta AI,FrontierSWE v2,,https:/
 muse-wonder-1.0_max,0.4024416470588235,2026-10-12,Meta AI,FrontierSWE v2,,https://www.frontierswe.com/,,epoch,Autonomous SWE,0,,max
 qwen3.8-max-0902_xhigh,0.178096494117647,2026-09-01,Alibaba,FrontierSWE v2,,https://www.frontierswe.com/,,epoch,Autonomous SWE,0,,xhigh
 qwen3.8-max_xhigh,0.1580935058823529,2026-08-02,Alibaba,FrontierSWE v2,,https://www.frontierswe.com/,,epoch,Autonomous SWE,0,,xhigh
+Qwen4-35B-A3B_xhigh,0.2916666666666667,2026-12-04,Alibaba,Furniture Assembly,0.0585749636393263,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
 claude-fable-5-1_max,0.7,2026-09-01,Anthropic,Furniture Assembly,0.0572436560519337,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
 claude-fable-5-2_max,0.9,2026-11-09,Anthropic,Furniture Assembly,0.0390566732942471,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
 claude-fable-5_max,0.3583333333333333,2026-06-09,Anthropic,Furniture Assembly,0.0618587632541833,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
 claude-haiku-5-5_max,0.475,2026-10-07,Anthropic,Furniture Assembly,0.0644676154850455,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
-claude-opus-4-5-20251101_64K,0.2833333333333333,2025-11-24,Anthropic,Furniture Assembly,0.0586653184231312,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,high
+claude-opus-4-5-20251101_60K,0.2833333333333333,2025-11-24,Anthropic,Furniture Assembly,0.0586653184231312,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,high
 claude-opus-4-6_max,0.2833333333333333,2026-02-05,Anthropic,Furniture Assembly,0.0586653184231312,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
 claude-opus-4-7_max,0.3333333333333333,2026-04-16,Anthropic,Furniture Assembly,0.0613716411932215,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
 claude-opus-4-8_max,0.425,2026-05-28,Anthropic,Furniture Assembly,0.0638069563889065,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
@@ -2468,6 +2378,7 @@ gemini-4-argon_high,0.725,2026-10-13,Google DeepMind,Furniture Assembly,0.056279
 gemini-4-carbon_high,0.775,2026-11-10,Google DeepMind,Furniture Assembly,0.0537111441476507,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,high
 gemini-4-hydrogen_xhigh,0.575,2026-11-12,Google DeepMind,Furniture Assembly,0.0626903879854217,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
 gemini-4-neon_xhigh,0.8916666666666667,2026-11-18,Google DeepMind,Furniture Assembly,0.0395805455456008,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
+glm-5.4_max,0.2333333333333333,2026-11-23,Z.ai (Zhipu AI),Furniture Assembly,0.0537659011647741,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
 gpt-5.2-2025-12-11_xhigh,0.3833333333333333,2025-12-11,OpenAI,Furniture Assembly,0.0632976408494014,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
 gpt-5.4-2026-03-05_xhigh,0.375,2026-03-05,OpenAI,Furniture Assembly,0.0624646792851135,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
 gpt-5.5_xhigh,0.4416666666666666,2026-04-23,OpenAI,Furniture Assembly,0.0641014232840684,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
@@ -2481,9 +2392,11 @@ gpt-6.1-sol_max,0.8,2026-09-29,OpenAI,Furniture Assembly,0.0492887262066432,Epoc
 gpt-6.1-terra_max,0.7916666666666666,2026-10-26,OpenAI,Furniture Assembly,0.0508288179896971,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
 gpt-6.2-astra_max,0.8916666666666667,2026-11-17,OpenAI,Furniture Assembly,0.0377541606691802,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
 gpt-6.2-sol_max,0.9083333333333332,2026-11-17,OpenAI,Furniture Assembly,0.0366146266555103,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
+gpt-6.3-astra_max,0.8916666666666667,2026-12-11,OpenAI,Furniture Assembly,0.0395805455456008,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
 grok-4.5_high,0.225,2026-07-08,xAI,Furniture Assembly,0.0537111441476507,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,high
 grok-4.6_xhigh,0.4,2026-08-12,xAI,Furniture Assembly,0.0626622188588656,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
 grok-4.7_xhigh,0.2083333333333333,2026-09-21,xAI,Furniture Assembly,0.0521997286974066,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
+hy4-fp8-modal_high,0.3916666666666666,2026-11-04,Tencent,Furniture Assembly,0.0618587632541833,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,high
 inkling-2-mini_xhigh,0.175,2026-11-20,Thinking Machines,Furniture Assembly,0.0487484607898396,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
 kimi-k2.6_thinking,0.2166666666666666,2026-04-20,Moonshot,Furniture Assembly,0.0523010984246205,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,
 kimi-k3.1-pro_max,0.5583333333333333,2026-10-23,Moonshot,Furniture Assembly,0.0641014232840684,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
@@ -2491,7 +2404,9 @@ kimi-k3_max,0.3416666666666667,2026-07-16,Moonshot,Furniture Assembly,0.06116993
 mistral-large-4-0-oss_high,0.3083333333333333,2026-10-29,Mistral AI,Furniture Assembly,0.0595316782531022,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,high
 mistral-large-4-0_high,0.2083333333333333,2026-10-06,Mistral AI,Furniture Assembly,0.0521997286974066,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,high
 muse-ember-1.0_max,0.4833333333333333,2026-11-09,Meta AI,Furniture Assembly,0.0639635607186754,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
+muse-ember-1.1_max,0.525,2026-12-08,Meta AI,Furniture Assembly,0.0644676154850455,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
 muse-wonder-1.0_max,0.5416666666666666,2026-10-12,Meta AI,Furniture Assembly,0.0643213887802023,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,max
+qwen3.8-27b_xhigh,0.15,2026-08-14,Alibaba,Furniture Assembly,0.0449418959468716,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
 qwen3.8-max-0902_xhigh,0.2,2026-09-01,Alibaba,Furniture Assembly,0.0520755643923295,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
 qwen4-max_xhigh,0.3416666666666667,2026-11-16,Alibaba,Furniture Assembly,0.0600043156012309,Epoch AI internal evaluation,,epoch_live,Multimodal Understanding,0.3,,xhigh
 MiniMax-M2.7,0.0,2026-03-18,MiniMax,GBAEval,,https://gbaeval.com/model/goose-minimax-m2-7,,epoch,Autonomous SWE,0.0,,
@@ -2536,6 +2451,7 @@ gpt-6-astra_max,0.504,2026-09-03,OpenAI,GDP.pdf v1.1,,https://surgehq.ai/benchma
 gpt-6.1-sol_max,0.516,2026-09-29,OpenAI,GDP.pdf v1.1,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,epoch,Domain Specific Questions,0.0,,max
 gpt-6.2-astra_max,0.492,2026-11-17,OpenAI,GDP.pdf v1.1,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,epoch,Domain Specific Questions,0.0,,max
 gpt-6.2-sol_max,0.488,2026-11-17,OpenAI,GDP.pdf v1.1,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,epoch,Domain Specific Questions,0.0,,max
+gpt-6.3-astra_max,0.5529999999999999,2026-12-11,OpenAI,GDP.pdf v1.1,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,epoch,Domain Specific Questions,0.0,,max
 grok-4.7_xhigh,0.488,2026-09-21,xAI,GDP.pdf v1.1,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,epoch,Domain Specific Questions,0.0,,xhigh
 hy4-preview_high,0.35,2026-08-28,Tencent,GDP.pdf v1.1,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,epoch,Domain Specific Questions,0.0,,high
 inkling-2-small_xhigh,0.436,2026-11-05,Thinking Machines,GDP.pdf v1.1,,https://surgehq.ai/benchmarks/gdp-pdf,https://surgehq.ai/benchmarks/gdp-pdf,epoch,Domain Specific Questions,0.0,,xhigh
@@ -2565,6 +2481,7 @@ DeepSeek-R1-Distill-Qwen-14B,0.4469696969696969,2025-01-20,DeepSeek,GPQA Diamond
 DeepSeek-R1-Distill-Qwen-32B,0.6414141414141414,2025-01-20,DeepSeek,GPQA Diamond,0.0275341770164617,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fdwyb2yzFewGT6w6oFdVMAc.eval,epoch_live,Domain Specific Questions,0.25,,
 DeepSeek-V3,0.5653409090909091,2024-12-26,DeepSeek,GPQA Diamond,0.0276399002995089,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVwo3nMA8g2gGBCyTdKFMQJ.eval,epoch_live,Domain Specific Questions,0.25,,
 DeepSeek-V3-0324,0.6761363636363636,2025-03-24,DeepSeek,GPQA Diamond,0.02683630252503,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVjfLwKbT6kTprYsMGcz2YT.eval,epoch_live,Domain Specific Questions,0.25,,
+Ergo,0.9154040404040404,2026-12-01,Amazon,GPQA Diamond,0.0167131467530123,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKnePW5CKfnPUogPwmptYFa.eval,epoch_live,Domain Specific Questions,0.25,,
 Eurus-2-7B-PRIME,0.3390151515151515,2024-12-31,"Tsinghua University,University of Illinois Urbana-Champaign (UIUC),Shanghai AI Lab,Peking University,Shanghai Jiao Tong University,CUHK Shenzhen Research Institute",GPQA Diamond,0.0210731743939474,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRJm4u2vXF6PUmThJGzAfHE.eval,epoch_live,Domain Specific Questions,0.25,,
 Hermes-2-Theta-Llama-3-70B,0.3746843434343434,2024-06-20,"Nous Research,Arcee AI",GPQA Diamond,0.0248030099939483,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDHdeZNynu4VtRp2VGkCGvd.eval,epoch_live,Domain Specific Questions,0.25,,
 Llama-2-70b-chat,0.2632575757575757,2023-07-18,Meta AI,GPQA Diamond,0.0199018085582841,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FevPjJw9SKqq3TieSdxrSQn.eval,epoch_live,Domain Specific Questions,0.25,,
@@ -2653,6 +2570,8 @@ doubao-seed-2.0-pro-260215_high,0.8819444444444444,2026-02-14,ByteDance,GPQA Dia
 doubao-seed-2.1-pro-260628_high,0.8933080808080808,2026-06-23,ByteDance,GPQA Diamond,0.0184171555039216,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7RKgYb6sU9XB5RVBRQ3nCB.eval,epoch_live,Domain Specific Questions,0.25,,high
 doubao-seed-2.1-turbo-260628_high,0.8958333333333334,2026-06-23,ByteDance,GPQA Diamond,0.0178958997743628,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeMBLN26MgdzXLL6XgwmKB9.eval,epoch_live,Domain Specific Questions,0.25,,high
 doubao-seed-evolving_high,0.9311868686868688,2026-11-02,ByteDance,GPQA Diamond,0.0156701355409281,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKWK3fWVchTtVXd4kAEhwK5.eval,epoch_live,Domain Specific Questions,0.25,,high
+flint,0.73989898989899,2026-10-21,Recursive,GPQA Diamond,0.0264517460092593,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3D3yEPVWsJ6NW6BChRHTbx.eval,epoch_live,Domain Specific Questions,0.25,,
+flint-int4-gguf,0.7089646464646465,2026-10-21,Recursive,GPQA Diamond,0.0274837623900305,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3fW8YxrH2qQ3ffEE3usEtA.eval,epoch_live,Domain Specific Questions,0.25,,
 gemini-1.0-pro-001,0.3396464646464646,2023-12-13,Google DeepMind,GPQA Diamond,0.0201109334051767,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FibpS8bs4z3wD3Hb6F3kpdV.eval,epoch_live,Domain Specific Questions,0.25,,
 gemini-1.5-flash-001,0.4037247474747474,2024-05-23,Google DeepMind,GPQA Diamond,0.0238524756040244,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHc2ycMP6DyCZxCPjKbZFQU.eval,epoch_live,Domain Specific Questions,0.25,,
 gemini-1.5-flash-002,0.4731691919191919,2024-09-24,Google DeepMind,GPQA Diamond,0.0277374082770409,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPCLvrs4TEBtqQqcYeU8pAG.eval,epoch_live,Domain Specific Questions,0.25,,
@@ -2695,6 +2614,7 @@ gemma-3-27b-it,0.4772727272727273,2025-03-12,Google DeepMind,GPQA Diamond,0.0269
 gemma-3-4b-it,0.2323232323232323,2025-03-12,Google DeepMind,GPQA Diamond,0.0186901423247181,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMcJyXLHBzx5VjAqXjmrrsb.eval,epoch_live,Domain Specific Questions,0.25,,
 gemma-4-26b-a4b_minimal,0.7323232323232324,2026-04-02,Google DeepMind,GPQA Diamond,0.0315444988827028,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FUsx9KaiXvHZU4qrzgc4sLg.eval,epoch_live,Domain Specific Questions,0.25,,minimal
 gemma-4-31b-it_minimal,0.7575757575757576,2026-04-02,Google DeepMind,GPQA Diamond,0.030532892233932,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FP5L8qbXo42vTvbU3UvTNjk.eval,epoch_live,Domain Specific Questions,0.25,,minimal
+gemma-4-31b-it_thinking,0.865530303030303,2026-04-02,Google DeepMind,GPQA Diamond,0.0193413167418154,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbpWovGLzH5MRm4E9A4X3ds.eval,epoch_live,Domain Specific Questions,0.25,,
 glm-4.7-flash_none,0.4513888888888889,2026-01-19,Z.ai (Zhipu AI),GPQA Diamond,0.0217510120108883,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGSde7u2Mb6GZGpubJjjPam.eval,epoch_live,Domain Specific Questions,0.25,,none
 glm-4.7_thinking,0.8333333333333334,2025-12-22,Z.ai (Zhipu AI),GPQA Diamond,0.0237490166626365,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6phXzd4aCbnBUSQmBsaywa.eval,epoch_live,Domain Specific Questions,0.25,,
 glm-5.1_thinking,0.898989898989899,2026-04-07,Z.ai (Zhipu AI),GPQA Diamond,0.0214697355760553,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FCBbeMKRRSeRsXnvSfn7Png.eval,epoch_live,Domain Specific Questions,0.25,,
@@ -2762,6 +2682,7 @@ gpt-6.1-sol_max,0.9539141414141414,2026-09-29,OpenAI,GPQA Diamond,0.013780748450
 gpt-6.1-terra_max,0.9431818181818182,2026-10-26,OpenAI,GPQA Diamond,0.0149116726835673,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F5Jm2Rvv9sNx7M8nodinFAp.eval,epoch_live,Domain Specific Questions,0.25,,max
 gpt-6.2-astra_max,0.9684343434343434,2026-11-17,OpenAI,GPQA Diamond,0.0122624216922145,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.25,,max
 gpt-6.2-sol_max,0.9621212121212122,2026-11-17,OpenAI,GPQA Diamond,0.0132733606340051,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FD2iF9SqjZaKyP3dyi7vHDq.eval,epoch_live,Domain Specific Questions,0.25,,max
+gpt-6.3-astra_max,0.9652777777777778,2026-12-11,OpenAI,GPQA Diamond,0.0124624850806339,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.25,,max
 gpt-oss-120b_high,0.7575757575757576,2025-08-05,OpenAI,GPQA Diamond,0.0274371634438837,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLC5Rhog6wt2PT84CtJ483h.eval,epoch_live,Domain Specific Questions,0.25,,high
 gpt-oss-20b_low,0.5315656565656566,2025-08-05,OpenAI,GPQA Diamond,0.0250250936188217,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDCJQMqipndGxwMXe8BDGeg.eval,epoch_live,Domain Specific Questions,0.25,,low
 gpt-oss-20b_medium,0.6079545454545454,2025-08-05,OpenAI,GPQA Diamond,0.024864059770258,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGEwyLqZT93Hp55fdtHrJhm.eval,epoch_live,Domain Specific Questions,0.25,,medium
@@ -2778,6 +2699,7 @@ grok-4.3_high,0.8882575757575758,2026-04-17,xAI,GPQA Diamond,0.0196384042004821,
 grok-4.5_high,0.9343434343434344,2026-07-08,xAI,GPQA Diamond,0.0143403954857388,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9kSgmUd9vh4CBXz3tJhctN.eval,epoch_live,Domain Specific Questions,0.25,,high
 grok-4.6_high,0.9400252525252524,2026-08-12,xAI,GPQA Diamond,0.0144800188129113,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhnP6Z88x8bPEBRZ2PW6kps.eval,epoch_live,Domain Specific Questions,0.25,,high
 grok-4.7_xhigh,0.92739898989899,2026-09-21,xAI,GPQA Diamond,0.0155058242955344,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhxAhYJfXdPNanxatXpG5hC.eval,epoch_live,Domain Specific Questions,0.25,,xhigh
+hy4-fp8-modal_high,0.9128787878787878,2026-11-04,Tencent,GPQA Diamond,0.0172614668995691,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.25,,high
 kimi-k2-thinking,0.8421717171717171,2025-11-06,Moonshot,GPQA Diamond,0.0208798457319857,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmuGecFpAg9wHd6gexWJ99L.eval,epoch_live,Domain Specific Questions,0.25,,
 kimi-k2.5_thinking,0.876,2026-01-27,Moonshot,GPQA Diamond,0.019,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFmqGUq87N4JcuSbo6Uu3U5.eval,epoch_live,Domain Specific Questions,0.25,,
 kimi-k2.6_thinking,0.9078282828282828,2026-04-20,Moonshot,GPQA Diamond,0.0171745162866666,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLjgJoDosTLkiGVT59smA7q.eval,epoch_live,Domain Specific Questions,0.25,,
@@ -4463,6 +4385,7 @@ o3-mini-2025-01-31,0.7771775265957447,2025-01-31,OpenAI,MMLU-Pro,0.0037936976913
 o4-mini-2025-04-16,0.7794215425531915,2025-04-16,OpenAI,MMLU-Pro,0.0037799918047177043,Kaggle Open Benchmarks (open-benchmarks/mmlu-pro),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu-pro,kaggle,Domain Specific Questions,0.1,,
 claude-fable-5-1_high,0.733,2026-09-01,Anthropic,MirrorCode,0.0917,Epoch AI internal evaluation,,epoch_live,Autonomous SWE,0,,high
 claude-fable-5-1_max,0.9333333333333332,2026-09-01,Anthropic,MirrorCode,0.0391713100928668,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fj3QzF2QVnNghvyFneqEuiu.eval,epoch_live,Autonomous SWE,0,,max
+claude-fable-5-2_max,0.9888888888888888,2026-11-09,Anthropic,MirrorCode,0.0111111111111111,Epoch AI internal evaluation,,epoch_live,Autonomous SWE,0,,max
 claude-fable-5_high,0.638888888888889,2026-06-09,Anthropic,MirrorCode,0.1040409294036806,Epoch AI internal evaluation,,epoch_live,Autonomous SWE,0,,high
 claude-fable-5_max,0.7,2026-06-09,Anthropic,MirrorCode,0.1044005311263831,Epoch AI internal evaluation,,epoch_live,Autonomous SWE,0,,max
 claude-haiku-5-5_max,0.7888888888888889,2026-10-07,Anthropic,MirrorCode,0.0804528628411059,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FifSAAMJA9S73m6pAyRWxUD.eval,epoch_live,Autonomous SWE,0,,max
@@ -4492,6 +4415,7 @@ gpt-5.5_high,0.1,2026-04-23,OpenAI,MirrorCode,0.0604217978116643,Epoch AI intern
 gpt-5.5_xhigh,0.2333333333333333,2026-04-23,OpenAI,MirrorCode,0.1013141168078282,Epoch AI internal evaluation,,epoch_live,Autonomous SWE,0,,xhigh
 gpt-5.6-luna_max,0.2111111111111111,2026-07-09,OpenAI,MirrorCode,0.0982204984406665,Epoch AI internal evaluation,,epoch_live,Autonomous SWE,0,,max
 gpt-5.6-sol_high,0.2,2026-07-09,OpenAI,MirrorCode,0.0922958206990897,Epoch AI internal evaluation,,epoch_live,Autonomous SWE,0,,high
+gpt-5.6-sol_max,0.5555555555555556,2026-07-09,OpenAI,MirrorCode,0.1099141881096131,Epoch AI internal evaluation,,epoch_live,Autonomous SWE,0,,max
 gpt-5.6-terra_max,0.4111111111111111,2026-07-09,OpenAI,MirrorCode,0.1237280969517782,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVubr2UGkJt5WdCCxePP6bL.eval,epoch_live,Autonomous SWE,0,,max
 gpt-6-astra_high,0.467,2026-09-03,OpenAI,MirrorCode,0.1186,Epoch AI internal evaluation,,epoch_live,Autonomous SWE,0,,high
 gpt-6-astra_max,0.6,2026-09-03,OpenAI,MirrorCode,0.1181873680570557,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFGZUtmNQZpZtk8ft5uCJkA.eval,epoch_live,Autonomous SWE,0,,max
@@ -4601,9 +4525,11 @@ o3-2025-04-16_high,0.455,2025-04-16,OpenAI,MultiNRC,,Scale SEAL (multinrc),https
 o3-2025-04-16_medium,0.4445,2025-04-16,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,medium
 o4-mini-2025-04-16_high,0.2218,2025-04-16,OpenAI,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,high
 qwen3-235b-a22b,0.17629999999999998,2025-04-29,Alibaba,MultiNRC,,Scale SEAL (multinrc),https://labs.scale.com/leaderboard/multinrc,seal,Advanced Language and Writing,0.0,,
+Ergo,0.41,2026-12-01,Amazon,Mystery Game Puzzles,0.049431107042371,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
 MiniMax-M3_none,0.08,2026-06-01,MiniMax,Mystery Game Puzzles,0.027265992434429,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,none
 MiniMax-M3_thinking,0.07,2026-06-01,MiniMax,Mystery Game Puzzles,0.0256432399976242,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
 Qwen3-235B-A22B-Thinking-2507,0.09,2025-07-25,Alibaba,Mystery Game Puzzles,0.0287623491264661,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
+Qwen4-35B-A3B_xhigh,0.26,2026-12-04,Alibaba,Mystery Game Puzzles,0.0440844002276808,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,xhigh
 claude-fable-5-1_max,0.58,2026-09-01,Anthropic,Mystery Game Puzzles,0.0496044963748858,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
 claude-fable-5-2_max,0.9,2026-11-09,Anthropic,Mystery Game Puzzles,0.0301511344577763,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
 claude-fable-5_max,0.52,2026-06-09,Anthropic,Mystery Game Puzzles,0.0502116731568678,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
@@ -4631,6 +4557,8 @@ deepseek-v4-pro-0813_max,0.43,2026-08-13,DeepSeek,Mystery Game Puzzles,0.0497569
 deepseek-v4-pro_none,0.17,2026-04-24,DeepSeek,Mystery Game Puzzles,0.0377525168068636,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,none
 deepseek-v4.1-flash-1017_max,0.49,2026-10-17,DeepSeek,Mystery Game Puzzles,0.0502418393795691,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
 deepseek-v4.1-flash_max,0.43,2026-09-09,DeepSeek,Mystery Game Puzzles,0.0497569851956243,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
+flint,0.09,2026-10-21,Recursive,Mystery Game Puzzles,0.0287623491264661,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
+flint-int4-gguf,0.13,2026-10-21,Recursive,Mystery Game Puzzles,0.0337997668989631,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
 gemini-3-flash-preview_high,0.2,2025-12-17,Google DeepMind,Mystery Game Puzzles,0.0402015126103684,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,high
 gemini-3-flash-preview_low,0.26,2025-12-17,Google DeepMind,Mystery Game Puzzles,0.0440844002276808,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,low
 gemini-3-flash-preview_minimal,0.25,2025-12-17,Google DeepMind,Mystery Game Puzzles,0.0435194139889244,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,minimal
@@ -4650,12 +4578,14 @@ gemini-4-argon_high,0.64,2026-10-13,Google DeepMind,Mystery Game Puzzles,0.04824
 gemini-4-carbon_high,0.73,2026-11-10,Google DeepMind,Mystery Game Puzzles,0.0446196043338473,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,high
 gemini-4-hydrogen_xhigh,0.65,2026-11-12,Google DeepMind,Mystery Game Puzzles,0.0479372485441102,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,xhigh
 gemini-4-neon_xhigh,0.85,2026-11-18,Google DeepMind,Mystery Game Puzzles,0.0358870281282636,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,xhigh
+gemma-4-31b-it_thinking,0.11,2026-04-02,Google DeepMind,Mystery Game Puzzles,0.031446603773522,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
 glm-5.2_low,0.19,2026-06-16,Z.ai (Zhipu AI),Mystery Game Puzzles,0.0394277244403662,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,low
 glm-5.2_medium,0.15,2026-06-16,Z.ai (Zhipu AI),Mystery Game Puzzles,0.0358870281282636,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,medium
 glm-5.2_minimal,0.18,2026-06-16,Z.ai (Zhipu AI),Mystery Game Puzzles,0.0386122919665369,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,minimal
 glm-5.2_none,0.18,2026-06-16,Z.ai (Zhipu AI),Mystery Game Puzzles,0.0386122919665369,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,none
 glm-5.3-flash_max,0.08,2026-08-20,Z.ai (Zhipu AI),Mystery Game Puzzles,0.027265992434429,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
 glm-5.3_max,0.33,2026-08-14,Z.ai (Zhipu AI),Mystery Game Puzzles,0.047258156262526,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
+glm-5.4_max,0.43,2026-11-23,Z.ai (Zhipu AI),Mystery Game Puzzles,0.0497569851956243,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
 gpt-3.5-turbo-0125,0.03,2024-01-25,OpenAI,Mystery Game Puzzles,0.0171446607997765,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
 gpt-4-0613,0.12,2023-06-13,OpenAI,Mystery Game Puzzles,0.032659863237109,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
 gpt-4.1-mini-2025-04-14,0.07,2025-04-14,OpenAI,Mystery Game Puzzles,0.0256432399976242,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
@@ -4711,10 +4641,12 @@ gpt-6.1-sol_max,0.8,2026-09-29,OpenAI,Mystery Game Puzzles,0.0402015126103684,Ep
 gpt-6.1-terra_max,0.74,2026-10-26,OpenAI,Mystery Game Puzzles,0.0440844002276808,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
 gpt-6.2-astra_max,0.95,2026-11-17,OpenAI,Mystery Game Puzzles,0.021904291355759,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
 gpt-6.2-sol_max,0.93,2026-11-17,OpenAI,Mystery Game Puzzles,0.0256432399976242,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
+gpt-6.3-astra_max,0.97,2026-12-11,OpenAI,Mystery Game Puzzles,0.0171446607997765,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
 gpt-oss-120b_high,0.0,2025-08-05,OpenAI,Mystery Game Puzzles,0.0,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,high
 gpt-oss-120b_medium,0.02,2025-08-05,OpenAI,Mystery Game Puzzles,0.0140705294136289,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,medium
 grok-4.6_xhigh,0.34,2026-08-12,xAI,Mystery Game Puzzles,0.0476095228569523,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,xhigh
 grok-4.7_xhigh,0.29,2026-09-21,xAI,Mystery Game Puzzles,0.0456048021572068,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,xhigh
+hy4-fp8-modal_high,0.38,2026-11-04,Tencent,Mystery Game Puzzles,0.0487831731214563,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,high
 inkling-small_xhigh,0.06,2026-07-15,Thinking Machines,Mystery Game Puzzles,0.0238683256575942,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,xhigh
 kimi-k2.6_none,0.12,2026-04-20,Moonshot,Mystery Game Puzzles,0.032659863237109,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,none
 kimi-k2.6_thinking,0.18,2026-04-20,Moonshot,Mystery Game Puzzles,0.0386122919665369,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
@@ -4724,6 +4656,7 @@ kimi-k3_max,0.26,2026-07-16,Moonshot,Mystery Game Puzzles,0.0440844002276808,Epo
 mistral-large-4-0-oss_high,0.2,2026-10-29,Mistral AI,Mystery Game Puzzles,0.0402015126103684,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,high
 mistral-large-4-0_high,0.17,2026-10-06,Mistral AI,Mystery Game Puzzles,0.0377525168068636,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,high
 muse-ember-1.0_max,0.28,2026-11-09,Meta AI,Mystery Game Puzzles,0.0451260859854212,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
+muse-ember-1.1_max,0.33,2026-12-08,Meta AI,Mystery Game Puzzles,0.047258156262526,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
 muse-spark-1.3_max,0.25,2026-09-02,Meta AI,Mystery Game Puzzles,0.0446404847311566,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
 muse-spark-1.3_xhigh,0.1414141414141414,2026-09-02,Meta AI,Mystery Game Puzzles,0.0351985885069277,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,xhigh
 muse-wonder-1.0_max,0.51,2026-10-12,Meta AI,Mystery Game Puzzles,0.0502418393795691,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,max
@@ -4751,6 +4684,7 @@ qwen3.7-max_none,0.26,2026-05-19,Alibaba,Mystery Game Puzzles,0.0440844002276808
 qwen3.7-max_thinking,0.32,2026-05-19,Alibaba,Mystery Game Puzzles,0.046882617226215,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
 qwen3.7-plus_none,0.17,2026-06-02,Alibaba,Mystery Game Puzzles,0.0377525168068636,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,none
 qwen3.7-plus_thinking,0.17,2026-06-02,Alibaba,Mystery Game Puzzles,0.0377525168068636,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,
+qwen3.8-27b_xhigh,0.17,2026-08-14,Alibaba,Mystery Game Puzzles,0.0377525168068636,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,xhigh
 qwen3.8-max_xhigh,0.38,2026-08-02,Alibaba,Mystery Game Puzzles,0.0487831731214563,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,xhigh
 qwen4-max_xhigh,0.36,2026-11-16,Alibaba,Mystery Game Puzzles,0.0482418151324421,Epoch AI internal evaluation,,epoch_live,General Reasoning,0.0922,,xhigh
 DeepSeek-V3.1_none,0.6744186046511628,2025-08-21,DeepSeek,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,none
@@ -4774,33 +4708,6 @@ claude-opus-4-8_high,0.39,2026-05-28,Anthropic,OEIS Open Lite,0.0490207130000197
 gemini-3.5-flash_high,0.29,2026-05-19,Google DeepMind,OEIS Open Lite,0.0456048021572068,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,high
 gpt-5.5_medium,0.36,2026-04-23,OpenAI,OEIS Open Lite,0.0482418151324421,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,medium
 gpt-5.6-sol_medium,0.43,2026-07-09,OpenAI,OEIS Open Lite,0.0495075751779462,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,medium
-Qwen2.5-VL-72B-Instruct,0.05,2025-01-27,Alibaba,OSWorld,,OS World Website,https://os-world.github.io/,epoch,Agentic Computer Use,0.0,,
-claude-3-7-sonnet-20250219_none,0.358,2025-02-24,Anthropic,OSWorld,,OS World Website,https://os-world.github.io/,epoch,Agentic Computer Use,0.0,,none
-claude-fable-5,0.8596,2026-06-09,Anthropic,OSWorld,,"OSWorld-Verified leaderboard (os-world.github.io, read 2026-11-17; general model, 100 steps, single rollout)",https://os-world.github.io/,board_rows,Agentic Computer Use,0.0,,
-claude-opus-4-5-20251101_64K,0.6629999999999999,2025-11-24,Anthropic,OSWorld,,Anthropic annoucement,https://www.anthropic.com/news/claude-opus-4-5,epoch,Agentic Computer Use,0.0,,high
-claude-opus-5,0.8339,2026-07-24,Anthropic,OSWorld,,"OSWorld-Verified leaderboard (os-world.github.io, read 2026-11-17; general model, 100 steps, single rollout)",https://os-world.github.io/,board_rows,Agentic Computer Use,0.0,,
-claude-sonnet-4-20250514_none,0.439,2025-05-22,Anthropic,OSWorld,,OS World Website,https://os-world.github.io/,epoch,Agentic Computer Use,0.0,,none
-claude-sonnet-4-5-20250929_none,0.629,2025-09-29,Anthropic,OSWorld,,OS World Website,https://os-world.github.io/,epoch,Agentic Computer Use,0.0,,none
-claude-sonnet-4-6_none,0.721,2026-02-17,Anthropic,OSWorld,,OS World Website,https://os-world.github.io/,epoch,Agentic Computer Use,0.0,,none
-computer-use-preview-2025-03-11,0.313,2025-03-11,OpenAI,OSWorld,,OS World Website,https://os-world.github.io/,epoch,Agentic Computer Use,0.0,,
-kimi-k2.5_thinking,0.633,2026-01-27,Moonshot,OSWorld,,OS World Website,https://os-world.github.io/,epoch,Agentic Computer Use,0.0,,
-kimi-k2.6,0.7306,2026-04-20,Moonshot,OSWorld,,"OSWorld-Verified leaderboard (os-world.github.io, read 2026-11-17; general model, 100 steps, single rollout)",https://os-world.github.io/,board_rows,Agentic Computer Use,0.0,,
-o3-2025-04-16_medium,0.23,2025-04-16,OpenAI,OSWorld,,OS World Website,https://os-world.github.io/,epoch,Agentic Computer Use,0.0,,medium
-qwen3.7-plus,0.733,2026-06-02,Alibaba,OSWorld,,"OSWorld-Verified leaderboard (os-world.github.io, read 2026-11-17; general model, 100 steps, single rollout)",https://os-world.github.io/,board_rows,Agentic Computer Use,0.0,,
-MiniMax-M3,0.046,2026-06-01,MiniMax,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,
-claude-opus-4-7_max,0.182,2026-04-16,Anthropic,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,max
-claude-opus-4-8_max,0.206,2026-05-28,Anthropic,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,max
-claude-opus-5_high,0.2898,2026-07-24,Anthropic,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,high
-claude-opus-5_low,0.2232,2026-07-24,Anthropic,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,low
-claude-opus-5_max,0.3143,2026-07-24,Anthropic,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,max
-claude-opus-5_medium,0.2532999999999999,2026-07-24,Anthropic,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,medium
-claude-opus-5_xhigh,0.3021,2026-07-24,Anthropic,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,xhigh
-claude-sonnet-4-6_max,0.083,2026-02-17,Anthropic,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,max
-claude-sonnet-4-6_medium,0.093,2026-02-17,Anthropic,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,medium
-gpt-5.5_xhigh,0.13,2026-04-23,OpenAI,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,xhigh
-gpt-5.6-sol_max,0.2734,2026-07-09,OpenAI,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,max
-kimi-k2.6_thinking,0.046,2026-04-20,Moonshot,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,
-qwen3.7-plus_thinking,0.0279999999999999,2026-06-02,Alibaba,OSWorld 2.0,,https://osworld-v2.xlang.ai/,,epoch,Agentic Computer Use,0.0,,
 DeepSeek-R1,0.5333333333333333,2025-01-20,DeepSeek,OTIS Mock AIME 2024-2025,0.0752101433090354,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbBY5VZzpDkmTBdSSvu5Ups.eval,epoch_live,Mathematics,0.001,1.0,
 DeepSeek-R1-0528,0.6638888888888889,2025-05-28,DeepSeek,OTIS Mock AIME 2024-2025,0.0491117795557599,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbBV5wCrrZtihrgxEsg9jPD.eval,epoch_live,Mathematics,0.001,1.0,
 DeepSeek-R1-Distill-Llama-70B,0.5138888888888888,2025-01-20,DeepSeek,OTIS Mock AIME 2024-2025,0.0605402631047315,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F89zcekqEYnE8zhwG4pR5Nu.eval,epoch_live,Mathematics,0.001,1.0,
@@ -4809,6 +4716,7 @@ DeepSeek-R1-Distill-Qwen-14B,0.5055555555555555,2025-01-20,DeepSeek,OTIS Mock AI
 DeepSeek-R1-Distill-Qwen-32B,0.5555555555555556,2025-01-20,DeepSeek,OTIS Mock AIME 2024-2025,0.0619999637956521,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKbUNQf8nnwPa8ixg6AnEwB.eval,epoch_live,Mathematics,0.001,1.0,
 DeepSeek-V3,0.1583333333333333,2024-12-26,DeepSeek,OTIS Mock AIME 2024-2025,0.0433650088193118,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7saSEhfVvXuz4yTcGy5u2y.eval,epoch_live,Mathematics,0.001,1.0,
 DeepSeek-V3-0324,0.3777777777777777,2025-03-24,DeepSeek,OTIS Mock AIME 2024-2025,0.0623722038007193,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVpsMexBEhXkPYJBe7v6Fk9.eval,epoch_live,Mathematics,0.001,1.0,
+Ergo,0.9722222222222222,2026-12-01,Amazon,OTIS Mock AIME 2024-2025,0.0136981857122379,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F79Q2QUT6JgPFvfsiHdjtoW.eval,epoch_live,Mathematics,0.001,1.0,
 Hermes-2-Theta-Llama-3-70B,0.025,2024-06-20,"Nous Research,Arcee AI",OTIS Mock AIME 2024-2025,0.0123091490979332,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F63MnE4e4AXvbQ585MaWTFv.eval,epoch_live,Mathematics,0.001,1.0,
 Llama-2-70b-chat,0.0,2023-07-18,Meta AI,OTIS Mock AIME 2024-2025,0.0,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNLk2oE4rzSFihPzF95peHr.eval,epoch_live,Mathematics,0.001,1.0,
 Llama-3.1-405B-Instruct,0.0972222222222222,2024-07-23,Meta AI,OTIS Mock AIME 2024-2025,0.0321864460916233,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F2fQJP3brRApfBdQq7Zy3bm.eval,epoch_live,Mathematics,0.001,1.0,
@@ -4897,6 +4805,8 @@ doubao-seed-2.0-pro-260215_high,0.9388888888888888,2026-02-14,ByteDance,OTIS Moc
 doubao-seed-2.1-pro-260628_high,0.9555555555555556,2026-06-23,ByteDance,OTIS Mock AIME 2024-2025,0.0292357287217969,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjL9Sf6dcoTTRSSUFXTG7py.eval,epoch_live,Mathematics,0.001,1.0,high
 doubao-seed-2.1-turbo-260628_high,0.9611111111111112,2026-06-23,ByteDance,OTIS Mock AIME 2024-2025,0.0247532718421451,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmXHskR6CPxcMBRzmWaPvcq.eval,epoch_live,Mathematics,0.001,1.0,high
 doubao-seed-evolving_high,0.9916666666666668,2026-11-02,ByteDance,OTIS Mock AIME 2024-2025,0.0047006339568147,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRG3zEJdwgXxoYZjFkHc6pa.eval,epoch_live,Mathematics,0.001,1.0,high
+flint,0.825,2026-10-21,Recursive,OTIS Mock AIME 2024-2025,0.0479043132956024,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVyDkEkHB5m3W5MLSQEKS4f.eval,epoch_live,Mathematics,0.001,1.0,
+flint-int4-gguf,0.8305555555555556,2026-10-21,Recursive,OTIS Mock AIME 2024-2025,0.0471999353230548,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9xhDvJoN3s98iXv8bzQaaY.eval,epoch_live,Mathematics,0.001,1.0,
 gemini-1.0-pro-001,0.0111111111111111,2023-12-13,Google DeepMind,OTIS Mock AIME 2024-2025,0.0060540263104731,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNpJvYQDcmwbGgS5MzZUPUg.eval,epoch_live,Mathematics,0.001,1.0,
 gemini-1.5-flash-001,0.0388888888888888,2024-05-23,Google DeepMind,OTIS Mock AIME 2024-2025,0.0143637264875207,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FU9GVBhYjRzU55YVjna5mMT.eval,epoch_live,Mathematics,0.001,1.0,
 gemini-1.5-flash-002,0.1625,2024-09-24,Google DeepMind,OTIS Mock AIME 2024-2025,0.0411137557161944,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FQdGZ2m52PWt3EkLPbcoRwz.eval,epoch_live,Mathematics,0.001,1.0,
@@ -4937,12 +4847,14 @@ gemma-3-27b-it,0.225,2025-03-12,Google DeepMind,OTIS Mock AIME 2024-2025,0.05279
 gemma-3-4b-it,0.075,2025-03-12,Google DeepMind,OTIS Mock AIME 2024-2025,0.0276385399196283,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKAPGpH2CLMafAt8MnAQJT3.eval,epoch_live,Mathematics,0.001,1.0,
 gemma-4-26b-a4b_minimal,0.8222222222222222,2026-04-02,Google DeepMind,OTIS Mock AIME 2024-2025,0.0576377479502509,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmstwSH7noJfvhGcd6Lz5kd.eval,epoch_live,Mathematics,0.001,1.0,minimal
 gemma-4-31b-it_minimal,0.7333333333333333,2026-04-02,Google DeepMind,OTIS Mock AIME 2024-2025,0.0666666666666666,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjFJucVunfLgoQqoFvPVQWP.eval,epoch_live,Mathematics,0.001,1.0,minimal
+gemma-4-31b-it_thinking,0.8444444444444444,2026-04-02,Google DeepMind,OTIS Mock AIME 2024-2025,0.0488432408561189,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFK4DXxvtPapJwDzJLVRDCX.eval,epoch_live,Mathematics,0.001,1.0,
 glm-4.7-flash_none,0.25,2026-01-19,Z.ai (Zhipu AI),OTIS Mock AIME 2024-2025,0.0494604729439416,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfPE4Zajhq5WfccSxEYXXR7.eval,epoch_live,Mathematics,0.001,1.0,none
 glm-4.7-flash_thinking,0.5833333333333334,2026-01-19,Z.ai (Zhipu AI),OTIS Mock AIME 2024-2025,0.0656407809308521,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9ekki5tJhyjmA7ZMLoUxzo.eval,epoch_live,Mathematics,0.001,1.0,
 glm-4.7_thinking,0.8333333333333334,2025-12-22,Z.ai (Zhipu AI),OTIS Mock AIME 2024-2025,0.0476731294622796,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FGYzmrzMfeSjNjm2J6L9PeT.eval,epoch_live,Mathematics,0.001,1.0,
 glm-5.1_thinking,0.9333333333333332,2026-04-07,Z.ai (Zhipu AI),OTIS Mock AIME 2024-2025,0.0376050716545177,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fb7Lw9ExxAhVY3hdExoh4MP.eval,epoch_live,Mathematics,0.001,1.0,
 glm-5.2_low,0.7555555555555555,2026-06-16,Z.ai (Zhipu AI),OTIS Mock AIME 2024-2025,0.06478835438717,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9uKmMPn6eiRPsfcLKod7M7.eval,epoch_live,Mathematics,0.001,1.0,low
 glm-5.2_none,0.2888888888888888,2026-06-16,Z.ai (Zhipu AI),OTIS Mock AIME 2024-2025,0.068329432425405,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJ8hYKbXiGhetQRwu5bUSp6.eval,epoch_live,Mathematics,0.001,1.0,none
+glm-5.4_max,0.9722222222222222,2026-11-23,Z.ai (Zhipu AI),OTIS Mock AIME 2024-2025,0.0131094417701185,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FfzUyoADBkyjvbCA9uBYHCU.eval,epoch_live,Mathematics,0.001,1.0,max
 glm-5_thinking,0.8,2026-02-11,Z.ai (Zhipu AI),OTIS Mock AIME 2024-2025,0.06,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fccbx7KQY9bTD563vzBXwSg.eval,epoch_live,Mathematics,0.001,1.0,
 gpt-3.5-turbo-0125,0.0222222222222222,2024-01-25,OpenAI,OTIS Mock AIME 2024-2025,0.0222222222222222,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7ZVhkukwaRXU2Sx2ttibPF.eval,epoch_live,Mathematics,0.001,1.0,
 gpt-4-0314,0.0055555555555555,2023-03-14,OpenAI,OTIS Mock AIME 2024-2025,0.0038834738634418,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FcLTgetxaaTCZoA9vwY4SdL.eval,epoch_live,Mathematics,0.001,1.0,
@@ -5003,6 +4915,7 @@ gpt-6.1-sol_max,1.0,2026-09-29,OpenAI,OTIS Mock AIME 2024-2025,0.0,Epoch AI inte
 gpt-6.1-terra_max,1.0,2026-10-26,OpenAI,OTIS Mock AIME 2024-2025,0.0,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FYnwukT2gyJHGKzPNPU9hry.eval,epoch_live,Mathematics,0.001,1.0,max
 gpt-6.2-astra_max,1.0,2026-11-17,OpenAI,OTIS Mock AIME 2024-2025,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0.001,1.0,max
 gpt-6.2-sol_max,1.0,2026-11-17,OpenAI,OTIS Mock AIME 2024-2025,0.0,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FZA6kkyfAkRdACfwiGPgab8.eval,epoch_live,Mathematics,0.001,1.0,max
+gpt-6.3-astra_max,1.0,2026-12-11,OpenAI,OTIS Mock AIME 2024-2025,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0.001,1.0,max
 gpt-oss-120b_high,0.8888888888888888,2025-08-05,OpenAI,OTIS Mock AIME 2024-2025,0.0446334365561327,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F3QjP5HPi8tKUzHtNJktfv4.eval,epoch_live,Mathematics,0.001,1.0,high
 gpt-oss-20b_low,0.4027777777777778,2025-08-05,OpenAI,OTIS Mock AIME 2024-2025,0.0631767513249025,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FcMwETYmC6b4yKupyJfEHv2.eval,epoch_live,Mathematics,0.001,1.0,low
 gpt-oss-20b_medium,0.6527777777777778,2025-08-05,OpenAI,OTIS Mock AIME 2024-2025,0.0593111883162336,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDB8ja6pEZWGocQbdciyisL.eval,epoch_live,Mathematics,0.001,1.0,medium
@@ -5020,6 +4933,7 @@ grok-4.5_high,0.9777777777777776,2026-07-08,xAI,OTIS Mock AIME 2024-2025,0.01274
 grok-4.6_high,0.9777777777777776,2026-08-12,xAI,OTIS Mock AIME 2024-2025,0.0099627533053428,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FjtfdCURnwfZzak4BSiBKzx.eval,epoch_live,Mathematics,0.001,1.0,high
 grok-4.6_xhigh,0.9916666666666668,2026-08-12,xAI,OTIS Mock AIME 2024-2025,0.0047006339568147,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7crLvnfQc987dC6mr3iGbf.eval,epoch_live,Mathematics,0.001,1.0,xhigh
 grok-4.7_xhigh,0.9805555555555556,2026-09-21,xAI,OTIS Mock AIME 2024-2025,0.0142994863069263,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJhgwm7QpspGcvm7DUVqUDg.eval,epoch_live,Mathematics,0.001,1.0,xhigh
+hy4-fp8-modal_high,1.0,2026-11-04,Tencent,OTIS Mock AIME 2024-2025,0.0,Epoch AI internal evaluation,,epoch_live,Mathematics,0.001,1.0,high
 kimi-k2-thinking,0.8305555555555556,2025-11-06,Moonshot,OTIS Mock AIME 2024-2025,0.0481926432580485,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F8BM7dCHaUZgcYJwZWiBhiQ.eval,epoch_live,Mathematics,0.001,1.0,
 kimi-k2.5_thinking,0.922,2026-01-27,Moonshot,OTIS Mock AIME 2024-2025,0.039,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmbfZvrSNoXSJqCyD4VKqLe.eval,epoch_live,Mathematics,0.001,1.0,
 kimi-k2.6_thinking,0.9611111111111112,2026-04-20,Moonshot,OTIS Mock AIME 2024-2025,0.0237776361744107,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBTeRdhgt6TFBj6QkGX2j6P.eval,epoch_live,Mathematics,0.001,1.0,
@@ -5039,6 +4953,7 @@ mistral-small-3-2501,0.0666666666666666,2025-01-30,Mistral AI,OTIS Mock AIME 202
 mistral-small-3.1-2503,0.0583333333333333,2025-03-17,Mistral AI,OTIS Mock AIME 2024-2025,0.0226830377599695,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJxqtHWrwCtYoQYBB3jVqB9.eval,epoch_live,Mathematics,0.001,1.0,
 mistral-small-3.2-2506,0.3027777777777777,2025-06-20,Mistral AI,OTIS Mock AIME 2024-2025,0.057774499712758,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FHyKzRUkV42yTmGrbYQvZxQ.eval,epoch_live,Mathematics,0.001,1.0,
 muse-ember-1.0_max,0.9888888888888888,2026-11-09,Meta AI,OTIS Mock AIME 2024-2025,0.0053628183286856,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnZUF7ahsSbH2hAZGWixCza.eval,epoch_live,Mathematics,0.001,1.0,max
+muse-ember-1.1_max,0.9972222222222222,2026-12-08,Meta AI,OTIS Mock AIME 2024-2025,0.0027777777777777,Epoch AI internal evaluation,,epoch_live,Mathematics,0.001,1.0,max
 muse-spark,0.889,2026-04-08,Meta AI,OTIS Mock AIME 2024-2025,0.047,Epoch AI internal evaluation,,epoch_live,Mathematics,0.001,1.0,
 muse-spark-1.3_xhigh,0.9916666666666668,2026-09-02,Meta AI,OTIS Mock AIME 2024-2025,0.0061545745489666,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWmxkx5m3qaQuwzem6gzZmg.eval,epoch_live,Mathematics,0.001,1.0,xhigh
 muse-wonder-1.0_max,0.9944444444444444,2026-10-12,Meta AI,OTIS Mock AIME 2024-2025,0.0038834738634418,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FAFigcTGzpgZgMi6j2fpboa.eval,epoch_live,Mathematics,0.001,1.0,max
@@ -5348,6 +5263,7 @@ gemini-3.8-flash,0.0583,2026-09-02,Google DeepMind,Remote Labor Index,,EpochAI,,
 gemini-4-argon,0.1707999999999999,2026-10-13,Google DeepMind,Remote Labor Index,,EpochAI,,epoch,Core AGI Progress,0.0,,
 gemini-4-carbon,0.2,2026-11-10,Google DeepMind,Remote Labor Index,,EpochAI,,epoch,Core AGI Progress,0.0,,
 gemini-4-hydrogen,0.15,2026-11-12,Google DeepMind,Remote Labor Index,,Scale SEAL (rli),https://labs.scale.com/leaderboard/rli,seal,Core AGI Progress,0.0,,
+gemini-4-neon,0.23329999999999998,2026-11-18,Google DeepMind,Remote Labor Index,,Scale SEAL (rli),https://labs.scale.com/leaderboard/rli,seal,Core AGI Progress,0.0,,
 gpt-5-2025-08-07,0.0167,2025-08-07,OpenAI,Remote Labor Index,,EpochAI,,epoch,Core AGI Progress,0.0,,
 gpt-5.2-2025-12-11,0.0208,2025-12-11,OpenAI,Remote Labor Index,,EpochAI,,epoch,Core AGI Progress,0.0,,
 gpt-5.2-2025-12-11_medium,0.025,2025-12-11,OpenAI,Remote Labor Index,,EpochAI,,epoch,Core AGI Progress,0.0,,medium
@@ -5537,16 +5453,17 @@ qwen3.8-27b,0.6020000000000001,2026-08-14,Alibaba,SimpleBench,,https://simple-be
 DeepSeek-R1-0528,0.2857142857142857,2025-05-28,DeepSeek,SimpleQA Verified,0.01442347551993,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 DeepSeek-V3,0.2738336713995943,2024-12-26,DeepSeek,SimpleQA Verified,0.015650922380160356,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 DeepSeek-V3.1,0.2426065162907268,2025-08-21,DeepSeek,SimpleQA Verified,0.013604433463530274,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
+Ergo,0.393,2026-12-01,Amazon,SimpleQA Verified,0.0154528246540815,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FauEB5bUpZzBCWLUf9rJyfv.eval,epoch_live,Domain Specific Questions,0.0,,
 Inkling_xhigh,0.403,2026-07-15,Thinking Machines,SimpleQA Verified,0.0155187574190665,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbpnzC6CCi3hWuKCfqX4KEY.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
 Mixtral-8x22B-Instruct-v0.1,0.1784424961320268,2024-04-17,Mistral AI,SimpleQA Verified,0.012050693641875613,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 Muse-Spark-Open-816B-A42B_xhigh,0.566,2026-10-15,Meta AI,SimpleQA Verified,0.015680876566375,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdNuxLdV4DWqfSvtTq6NnK8.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
 Qwen3-235B-A22B-Thinking-2507,0.5371642723297938,2025-07-25,Alibaba,SimpleQA Verified,0.017376746914103725,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
+Qwen4-35B-A3B_xhigh,0.129,2026-12-04,Alibaba,SimpleQA Verified,0.0106052567847964,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7RQ4abX6PfmL9cWTb8YQNV.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
 claude-3-opus-20240229,0.126,2024-02-29,Anthropic,SimpleQA Verified,0.0104992492224079,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNxVp4VF8uQbL5S6hx6HFRB.eval,epoch_live,Domain Specific Questions,0.0,,
 claude-fable-5-1_max,0.708,2026-09-01,Anthropic,SimpleQA Verified,0.0143855115634774,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FExyL3GN8s34tizrXV3VmS3.eval,epoch_live,Domain Specific Questions,0.0,,max
 claude-fable-5-2_max,0.94,2026-11-09,Anthropic,SimpleQA Verified,0.0075137511574749,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.0,,max
 claude-fable-5_xhigh,0.707,2026-06-09,Anthropic,SimpleQA Verified,0.0143999429984412,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.0,,xhigh
 claude-haiku-4-5-20251001_32K,0.126,2025-10-15,Anthropic,SimpleQA Verified,0.0104992492224079,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVhBM9HgJ2RuSVwXriRXMVJ.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
-claude-haiku-4-5-20251001_none,0.132,2025-10-15,Anthropic,SimpleQA Verified,0.0107093739635279,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.0,,none
 claude-haiku-5-5,0.23890339425587467,2026-10-07,Anthropic,SimpleQA Verified,0.01526557913306549,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 claude-haiku-5-5_max,0.238,2026-10-07,Anthropic,SimpleQA Verified,0.013473586661967,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FNwnrUMtveqHDYB2Um4ycmA.eval,epoch_live,Domain Specific Questions,0.0,,max
 claude-opus-4-1-20250805_none,0.3102493074792243,2025-08-05,Anthropic,SimpleQA Verified,0.016820504175354745,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,none
@@ -5584,6 +5501,8 @@ doubao-seed-2.0-pro-260215_high,0.394,2026-02-14,ByteDance,SimpleQA Verified,0.0
 doubao-seed-2.1-pro-260628_high,0.447,2026-06-23,ByteDance,SimpleQA Verified,0.0157301760460091,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7TdGnviq5zZhNSXK5nJSAL.eval,epoch_live,Domain Specific Questions,0.0,,high
 doubao-seed-2.1-turbo-260628_high,0.297,2026-06-23,ByteDance,SimpleQA Verified,0.0144568322948009,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9wS2NJacFaJp9tkq8FSRyF.eval,epoch_live,Domain Specific Questions,0.0,,high
 doubao-seed-evolving_high,0.419,2026-11-02,ByteDance,SimpleQA Verified,0.0156103389675779,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FPWieWgMJqvCcm7zkN9iYqH.eval,epoch_live,Domain Specific Questions,0.0,,high
+flint,0.069,2026-10-21,Recursive,SimpleQA Verified,0.0080189340503151,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLf3T589zGDPoh8PrabxDPh.eval,epoch_live,Domain Specific Questions,0.0,,
+flint-int4-gguf,0.073,2026-10-21,Recursive,SimpleQA Verified,0.0082303547152439,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FY2mhcfQXzu7qru4Zew496b.eval,epoch_live,Domain Specific Questions,0.0,,
 gemini-2.5-flash,0.2805429864253393,2025-06-17,Google DeepMind,SimpleQA Verified,0.014173576590528775,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 gemini-3-flash-preview_high,0.668,2025-12-17,Google DeepMind,SimpleQA Verified,0.0148995972428115,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F7cc6cDCXjsPjtKt36bbeMR.eval,epoch_live,Domain Specific Questions,0.0,,high
 gemini-3-pro-preview_high,0.7210300429,2025-11-18,Google DeepMind,SimpleQA Verified,0.014760747668367347,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,high
@@ -5606,10 +5525,12 @@ gemma-3-27b-it,0.1071071071071071,2025-03-12,Google DeepMind,SimpleQA Verified,0
 gemma-3-4b-it,0.046046046046046,2025-03-12,Google DeepMind,SimpleQA Verified,0.007134678041560051,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 gemma-4-26b-a4b,0.09051254089422028,2026-04-02,Google DeepMind,SimpleQA Verified,0.009642115862114735,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 gemma-4-31b-it,0.10683760683760683,2026-04-02,Google DeepMind,SimpleQA Verified,0.010461433627028498,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
+gemma-4-31b-it_thinking,0.109,2026-04-02,Google DeepMind,SimpleQA Verified,0.0098598284070371,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fb4oYaNUkP5yEZnyqT4H4k6.eval,epoch_live,Domain Specific Questions,0.0,,
 glm-4.7_thinking,0.322,2025-12-22,Z.ai (Zhipu AI),SimpleQA Verified,0.0147829136009967,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FaYau6EG7CCaWVSyVq3vvQc.eval,epoch_live,Domain Specific Questions,0.0,,
 glm-5.1_thinking,0.34,2026-04-07,Z.ai (Zhipu AI),SimpleQA Verified,0.0149874822643639,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FR2fMFAtRXah864hMifdQGV.eval,epoch_live,Domain Specific Questions,0.0,,
 glm-5.2_max,0.342,2026-06-16,Z.ai (Zhipu AI),SimpleQA Verified,0.0150087061821218,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FWgjFZzojpiv54XqUhvfuUG.eval,epoch_live,Domain Specific Questions,0.0,,max
 glm-5.3_max,0.41,2026-08-14,Z.ai (Zhipu AI),SimpleQA Verified,0.0155609171369216,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTY8R8FV7zCwByEipkqyg2P.eval,epoch_live,Domain Specific Questions,0.0,,max
+glm-5.4_max,0.37,2026-11-23,Z.ai (Zhipu AI),SimpleQA Verified,0.0152752523165194,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJjagkYRRaBuoTJpLYDh9De.eval,epoch_live,Domain Specific Questions,0.0,,max
 gpt-3.5-turbo-1106,0.1118951612903225,2023-11-06,OpenAI,SimpleQA Verified,0.01031288935436546,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 gpt-4.1-2025-04-14,0.311,2025-04-14,OpenAI,SimpleQA Verified,0.0146455963857226,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FavdYKfKUuY6EvfVdxftBE8.eval,epoch_live,Domain Specific Questions,0.0,,
 gpt-4.1-mini-2025-04-14,0.127,2025-04-14,OpenAI,SimpleQA Verified,0.0105347986208556,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FgYV4CJTjSd7VonfzMmnwcw.eval,epoch_live,Domain Specific Questions,0.0,,
@@ -5646,6 +5567,8 @@ gpt-6.1-sol_max,0.739,2026-09-29,OpenAI,SimpleQA Verified,0.0138950376779651,Epo
 gpt-6.1-terra_max,0.573,2026-10-26,OpenAI,SimpleQA Verified,0.0156497896444621,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBixeio8A6SejZtUzFXFSXK.eval,epoch_live,Domain Specific Questions,0.0,,max
 gpt-6.2-astra_max,0.785,2026-11-17,OpenAI,SimpleQA Verified,0.0129978438190318,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.0,,max
 gpt-6.2-sol_max,0.708,2026-11-17,OpenAI,SimpleQA Verified,0.0143855115634774,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FF59Jq8ubsUwmvwK7q7xUfq.eval,epoch_live,Domain Specific Questions,0.0,,max
+gpt-6.3-astra,0.7631441957313899,2026-12-11,OpenAI,SimpleQA Verified,0.013199063517766577,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
+gpt-6.3-astra_max,0.764,2026-12-11,OpenAI,SimpleQA Verified,0.0134344514024386,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.0,,max
 gpt-oss-120b_medium,0.131198347107438,2025-08-05,OpenAI,SimpleQA Verified,0.010541406645302703,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,medium
 gpt-oss-20b,0.0594503645541222,2025-08-05,OpenAI,SimpleQA Verified,0.008315897849622195,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 granite-4.0-h-small,0.0856983861992209,2025-10-02,IBM,SimpleQA Verified,0.009511851858105918,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
@@ -5663,7 +5586,8 @@ grok-4.6_high,0.493,2026-08-12,xAI,SimpleQA Verified,0.0158177495618435,Epoch AI
 grok-4.6_xhigh,0.489,2026-08-12,xAI,SimpleQA Verified,0.0158154711952925,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdKCWFaoGCWJTnD5CPWQGru.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
 grok-4.7,0.5936794582392777,2026-09-21,xAI,SimpleQA Verified,0.016110478021560053,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 grok-4.7_xhigh,0.56,2026-09-21,xAI,SimpleQA Verified,0.0157049879543617,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F6izDCw5ygCLZJEKPS8jV5T.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
-inkling-2-mini_xhigh,0.09,2026-11-20,Thinking Machines,SimpleQA Verified,0.0090543902048664,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiknVxrjw7i3eAx5FyBzmXU.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
+hy4-fp8-modal_high,0.613,2026-11-04,Tencent,SimpleQA Verified,0.015410011955494,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.0,,high
+inkling-2-mini_xhigh,0.086,2026-11-20,Thinking Machines,SimpleQA Verified,0.0088703259625947,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FBe4tQutqhefHtcCuqYBcbW.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
 inkling-small_xhigh,0.191,2026-07-15,Thinking Machines,SimpleQA Verified,0.0124367871121794,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FeJfbDKqeg9kNXFoxpeV7HG.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
 kimi-k2.5_thinking,0.343,2026-01-27,Moonshot,SimpleQA Verified,0.015019206922357,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FRbXXg4JEbTSBnzw3CMSHnD.eval,epoch_live,Domain Specific Questions,0.0,,
 kimi-k2.6_thinking,0.349,2026-04-20,Moonshot,SimpleQA Verified,0.015080663991563,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.0,,
@@ -5675,6 +5599,7 @@ ministral-8b-2410,0.0681699003670686,2024-10-16,Mistral AI,SimpleQA Verified,0.0
 mistral-large-2411,0.222684703433923,2024-11-18,Mistral AI,SimpleQA Verified,0.013213411790491021,Kaggle Open Benchmarks (deepmind/simpleqa-verified),https://www.kaggle.com/benchmarks/deepmind/simpleqa-verified,kaggle,Domain Specific Questions,0.0,,
 mistral-large-4-0-oss_high,0.224,2026-10-29,Mistral AI,SimpleQA Verified,0.0131908300723645,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FJYSfRXRddi6hYzpnSD3G7V.eval,epoch_live,Domain Specific Questions,0.0,,high
 mistral-large-4-0_high,0.2,2026-10-06,Mistral AI,SimpleQA Verified,0.0126554399433666,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FhvNNKdnzLvr9X8zVxWKcfk.eval,epoch_live,Domain Specific Questions,0.0,,high
+muse-ember-1.1_max,0.296,2026-12-08,Meta AI,SimpleQA Verified,0.014442734941575,Epoch AI internal evaluation,,epoch_live,Domain Specific Questions,0.0,,max
 muse-spark-1.1,0.5778894472361809,2026-07-09,Meta AI,SimpleQA Verified,0.0156654290722388,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FbCdwpRXgZtvQLYC4wA9JXr.eval,epoch_live,Domain Specific Questions,0.0,,
 muse-spark-1.2_xhigh,0.6030150753768844,2026-08-05,Meta AI,SimpleQA Verified,0.0155187915636064,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmLLmVVvo6t23MM5yxq7ryW.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
 o1-2024-12-17_high,0.411,2024-12-05,OpenAI,SimpleQA Verified,0.0155666734185991,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FLQfu4ngArcgMEyQZxuR7r4.eval,epoch_live,Domain Specific Questions,0.0,,high
@@ -5691,6 +5616,7 @@ qwen3.6-flash_thinking,0.1591591591591591,2026-04-27,Alibaba,SimpleQA Verified,0
 qwen3.6-max-preview_thinking,0.5200400801603207,2026-04-20,Alibaba,SimpleQA Verified,0.0158224348163524,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FiyPiR8GUuyNNA6Fssziq32.eval,epoch_live,Domain Specific Questions,0.0,,
 qwen3.6-plus_thinking,0.4414414414414414,2026-03-31,Alibaba,SimpleQA Verified,0.0157183022387942,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F4LWNorP8Fy8V8doxirNFcH.eval,epoch_live,Domain Specific Questions,0.0,,
 qwen3.7-max_thinking,0.5576730190571715,2026-05-19,Alibaba,SimpleQA Verified,0.0157373593971801,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FDMjUrG6eZEqwcQ4SqUoViu.eval,epoch_live,Domain Specific Questions,0.0,,
+qwen3.8-27b_xhigh,0.097,2026-08-14,Alibaba,SimpleQA Verified,0.009363689373248,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FMm5YCJDDbSJ22vmf54BvCy.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
 qwen3.8-max-0902_xhigh,0.473,2026-09-01,Alibaba,SimpleQA Verified,0.0157962185513027,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnBcLJJomVoeg2zh5F8Mnsu.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
 qwen3.8-max_xhigh,0.458,2026-08-02,Alibaba,SimpleQA Verified,0.0157633906404835,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fbfftd5EzUK9yAekafEofvK.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
 qwen4-max_xhigh,0.541,2026-11-16,Alibaba,SimpleQA Verified,0.0157660257378823,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FkJsZPr4qVFgYzKv39fBRk6.eval,epoch_live,Domain Specific Questions,0.0,,xhigh
@@ -5751,7 +5677,6 @@ Qwen3-Coder-480B-A35B-Instruct,0.27191011236,2025-07-31,Alibaba,Terminal Bench 2
 claude-haiku-4-5-20251001,0.355056179775,2025-10-15,Anthropic,Terminal Bench 2.0,,https://www.tbench.ai/leaderboard/terminal-bench/2.0,,epoch,Agentic Computer Use,0.0,,
 claude-opus-4-1-20250805,0.379775280899,2025-08-05,Anthropic,Terminal Bench 2.0,,https://www.tbench.ai/leaderboard/terminal-bench/2.0,,epoch,Agentic Computer Use,0.0,,
 claude-opus-4-5-20251101,0.631460674157,2025-11-24,Anthropic,Terminal Bench 2.0,,https://www.tbench.ai/leaderboard/terminal-bench/2.0,,epoch,Agentic Computer Use,0.0,,
-claude-opus-4-5-20251101_128K,0.591,2025-11-24,Anthropic,Terminal Bench 2.0,,Terminal-Bench v2 Leaderboard,,epoch,Agentic Computer Use,0.0,,high
 claude-opus-4-6,0.76404494382,2026-02-05,Anthropic,Terminal Bench 2.0,,https://www.tbench.ai/leaderboard/terminal-bench/2.0,,epoch,Agentic Computer Use,0.0,,
 claude-opus-4-7_thinking,0.8022471910110001,2026-04-16,Anthropic,Terminal Bench 2.0,,https://www.tbench.ai/leaderboard/terminal-bench/2.0,,epoch,Agentic Computer Use,0.0,,
 claude-sonnet-4-5-20250929,0.465168539326,2025-09-29,Anthropic,Terminal Bench 2.0,,https://www.tbench.ai/leaderboard/terminal-bench/2.0,,epoch,Agentic Computer Use,0.0,,
