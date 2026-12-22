@@ -18,6 +18,8 @@ class Record(NamedTuple):
         source_url: link to that publication, '' when the feed gives none.
         mode: thinking mode the source's convention establishes for a hybrid model when the
             name does not ('thinking' or 'none', `config.CLAUDE_HYBRID_BASES`), '' otherwise.
+        benchmark_version: version of the benchmark the score was measured on ('1.0'), when the
+            series mixes several; '' when it has one.
     """
 
     raw_name: Any
@@ -30,3 +32,4 @@ class Record(NamedTuple):
     source_label: str = ""
     source_url: str = ""
     mode: str = ""
+    benchmark_version: str = ""

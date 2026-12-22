@@ -44,6 +44,18 @@ def test_relabel_and_drop(tmp_path):
     assert len(fixed) == 3
 
 
+def test_a_moved_score_keeps_the_version_it_was_measured_on(tmp_path):
+    """The fix moves the score to another identity; the run, and its benchmark, stay the same."""
+    bare = model_id(split_name("m-2025-01-01"))
+    fixes = _write(tmp_path, f"epoch,B,{bare},m-2025-01-01,0.5,relabel,_high,,u,n,\n"
+                             f"epoch,B,{bare},m-2025-01-01,0.6,remodel,,,u,n,m2_low\n")
+    result = _result()
+    for score in (0.5, 0.6, 0.7):
+        _take(result, "epoch", Record("m-2025-01-01", "B", score, benchmark_version="1.0"), {},
+              fixes, set())
+    assert [s["benchmark_version"] for s in result.scores] == ["1.0"] * 3
+
+
 def test_with_effort_keeps_the_rest_of_the_identity():
     ident = split_name("Qwen3-32B")
     assert _with_effort(ident, "_thinking") == split_name("Qwen3-32B_thinking")
@@ -70,6 +82,17 @@ def test_remodel_moves_the_score_to_another_model(tmp_path):
     v3 = model_id(split_name("DeepSeek-V3"))
     assert _take(result, "epoch", Record("deepseek-chat", "LMCA", 0.15), {}, fixes, fixed) == v3
     assert result.names[(v3, "DeepSeek-V3")] == 1
+
+
+def test_remodel_leaves_the_source_model_metadata_behind(tmp_path):
+    """The record's date and FLOP describe the model the source named, not the one it moves to."""
+    small = model_id(split_name("small-model"))
+    fixes = _write(tmp_path, f"epoch,B,{small},small-model,0.5,remodel,,,u,n,big-model\n")
+    result, meta = _result(), {"publication_date": "2025-01-01", "training_flop": 1e24}
+    _take(result, "epoch", Record("small-model", "B", 0.5, meta=meta), {}, fixes, set())
+    assert result.meta_obs == []
+    _take(result, "epoch", Record("small-model", "B", 0.6, meta=meta), {}, fixes, set())
+    assert result.meta_obs == [{"model_id": small, **meta}]
 
 
 def test_remodel_needs_a_model(tmp_path):

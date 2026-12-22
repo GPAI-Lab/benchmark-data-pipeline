@@ -14,11 +14,12 @@ import urllib.error
 import urllib.request
 import zipfile
 from datetime import UTC, datetime
+from functools import partial
 from pathlib import Path
 
 from benchmark_data import config
 from benchmark_data.sources.kaggle import KAGGLE_SPEC, board_filename
-from benchmark_data.sources.seal import SEAL_SPEC
+from benchmark_data.sources.seal import SEAL_SPEC, SEAL_TABLE, seal_entries
 
 log = logging.getLogger(__name__)
 
@@ -45,9 +46,16 @@ class Refresher:
         # keeps its entry instead of vanishing from the rewritten file.
         self.provenance = json.loads(self.prov_path.read_text()) if self.prov_path.exists() else {}
 
-    def fetch(self, key: str, url: str, headers=None) -> bytes:
+    def fetch(self, key: str, url: str, headers=None, usable=None) -> bytes:
+        """Download `url` and record it under `key`.
+
+        Raises:
+            ValueError: `usable(data)` is false; the provenance keeps its previous entry.
+        """
         with urllib.request.urlopen(urllib.request.Request(url, headers=headers or {})) as r:
             data = r.read()
+        if usable is not None and not usable(data):
+            raise ValueError(f"{len(data):,} bytes without the expected data")
         self.provenance[key] = {"url": url, "fetched_at": self.fetched_at,
                                 "sha256": hashlib.sha256(data).hexdigest(), "byte_size": len(data)}
         log.info("%s: %s bytes", key, f"{len(data):,}")
@@ -84,13 +92,18 @@ class Refresher:
                 self.fetch(f"0_input/feed/kaggle/{name}", KAGGLE_URL.format(board)))
 
     def seal(self) -> None:
-        """One HTML page per board; a board that stops answering keeps its page (stale > empty)."""
+        """One HTML page per board; a board that stops answering, or answers with a page the
+        build would read no score from, keeps its page (stale > empty)."""
+        def readable(page: bytes, slug: str) -> bool:
+            return bool(seal_entries(page.decode("utf-8", "replace"), SEAL_TABLE.get(slug)))
+
         for slug in SEAL_SPEC:
             try:
                 data = self.fetch(f"0_input/feed/seal/{slug}.html", SEAL_URL.format(slug),
-                                  SEAL_HEADERS)
-            except (urllib.error.URLError, TimeoutError) as e:
-                # HTTPError is a URLError; a stalled connection raises TimeoutError.
+                                  SEAL_HEADERS, partial(readable, slug=slug))
+            except (urllib.error.URLError, TimeoutError, ValueError) as e:
+                # HTTPError is a URLError; a stalled connection raises TimeoutError; ValueError is
+                # a page without entries (an error page served as 200, or a new page layout).
                 log.warning("seal/%s: %s, existing page kept", slug, getattr(e, "code", e))
                 continue
             (self.feed_dir / "seal" / f"{slug}.html").write_bytes(data)

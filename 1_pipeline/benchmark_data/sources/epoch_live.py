@@ -41,7 +41,7 @@ LIVE_TASK_SKIP = {
     'EBR-bench (before practice)':           "EBR-bench's score before the practice phase, on the same runs; Epoch keeps it out of the ECI. One series per benchmark: the EBR-bench task is kept (2026-12-15)",
     'FrontierMath-2025-02-28-Public':        '10-problem public split; the information would be manufactured by the clip at the bounds',
     'FrontierMath-Tier-4-2025-07-01-Public': '2-problem public split; only 3 distinct values',
-    'SimpleQA Verified (anti-abstention)':   'protocol variant of SimpleQA Verified (abstention disallowed), same items; one series per benchmark',
+    'SimpleQA Verified (anti-abstention)':   'former name of a protocol variant; since 2026-08-27 the instruction not to abstain is part of the task `SimpleQA Verified` itself, whose earlier scores Epoch retired',
     'SpireClimb (Slay the Spire 1, Ascension 20 Heart)': "one of SpireClimb's two settings; the SpireClimb task is their mean (user, 2026-10-19: the main score only)",
     'SpireClimb (Slay the Spire 2, Ascension 10)':       "one of SpireClimb's two settings; the SpireClimb task is their mean (user, 2026-10-19: the main score only)",
 }
@@ -51,6 +51,19 @@ if set(LIVE_TASK_SPEC) & set(LIVE_TASK_SKIP):
 
 
 SOURCE_LABEL = "Epoch AI internal evaluation"
+
+# The column Epoch's benchmark_metadata.csv declares as the score of the benchmarks it rates
+# (four of the tasks ingested here declare none: SWE-Bench verified, FrontierMath-Erdos and the
+# two OEIS Open tasks, where the two columns agree anyway). Where a run has several scorers,
+# among them a stricter answer extraction (GPQA Diamond of Grok 3: 0.76 and 0.59), `mean_score`
+# can be lower; the two columns differ on six runs, five of GPQA Diamond and one of OTIS.
+SCORE_COLUMN = "Best score (across scorers)"
+
+# The published `stderr` goes with `mean_score`: on those six runs it is below the binomial
+# standard error of either scorer, and on two of them it rounds to the published uncertainty of
+# the scorer that is NOT read (Claude 3.7 Sonnet 64K: scorers 0.77+-0.03 and 0.8+-0.02, score
+# read 0.797, stderr 0.0265). No standard error is published for the value read, so those runs
+# get none (code review, 2026-12-22).
 
 
 def translate(feed_dir: Path) -> Iterator[Record]:
@@ -71,8 +84,10 @@ def translate(feed_dir: Path) -> Iterator[Record]:
         bad = sorted(set(ver[~ver.str.startswith(ver_prefix)])) if ver_prefix else []
         if bad:
             raise ValueError(f"{task}: unexpected problem-set version(s) {bad}")
-        score = pandas.to_numeric(sub["mean_score"], errors="coerce")
-        stderr = pandas.to_numeric(sub["stderr"], errors="coerce")
+        score = pandas.to_numeric(sub[SCORE_COLUMN], errors="coerce")
+        mean = pandas.to_numeric(sub["mean_score"], errors="coerce")
+        stderr = pandas.to_numeric(sub["stderr"], errors="coerce").where(
+            (score - mean).abs() <= 1e-9)
         url = (sub["log viewer"].fillna("").astype(str) if "log viewer" in sub.columns
                else pandas.Series("", index=sub.index))
         for i, raw in sub["model"].items():

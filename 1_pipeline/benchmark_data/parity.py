@@ -52,7 +52,7 @@ def compare(golden: pandas.DataFrame, candidate: pandas.DataFrame, status: dict[
     included = bench_status == config.STATUS_INCLUDED
     part = lost["benchmark"].isin(merged_parts)
     out = {
-        "lost_excluded": lost[bench_status.isin(["excluded", "review", "no_source"])],
+        "lost_excluded": lost[bench_status.isin(["excluded", "review", "no_source"]) & ~part],
         "lost_merged_part": lost[part],
         "lost_renamed_model": lost[included & ~part & ~known_model],
         "lost_other": lost[included & ~part & known_model],

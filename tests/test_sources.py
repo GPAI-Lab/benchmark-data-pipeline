@@ -5,6 +5,7 @@ import json
 import pandas
 import pytest
 
+from benchmark_data import config
 from benchmark_data.sources import epoch_live, epoch_zip, gpai_runs, kaggle, rand, seal
 
 
@@ -47,12 +48,98 @@ def test_epoch_zip_ignores_skipped_files_and_reports_unknown_ones(tmp_path, capl
     assert "mystery_external.csv" in caplog.text
 
 
+def test_epoch_zip_reads_the_named_stderr_and_link_columns(tmp_path):
+    d = tmp_path / "epoch"
+    d.mkdir()
+    pandas.DataFrame({"Model version": ["m-1"], "Pass@1 score": [0.5],
+                      "Pass@1 Standard Error": [5.0], "Source link": ["https://a"],
+                      }).to_csv(d / "apex_agents_external.csv", index=False)
+    pandas.DataFrame({"Model version": ["m-1"], "Accuracy mean": [0.4], "Accuracy SE": [0.03],
+                      "Source Link": ["https://b"]}).to_csv(d / "terminalbench_external.csv",
+                                                            index=False)
+    # BlueprintBench 2's error is the raw score's; a row clipped at 0 keeps none.
+    pandas.DataFrame({"Model version": ["m-1", "m-2"], "Score": [0.5, 0.0],
+                      "Raw score": [0.77, 0.4], "Raw score standard error": [0.00922, 0.02],
+                      }).to_csv(d / "blueprint_bench_2_external.csv", index=False)
+    blueprint = {r.raw_name: r for r in epoch_zip.translate(tmp_path)
+                 if r.benchmark == "BlueprintBench 2"}
+    assert blueprint["m-1"].stderr == pytest.approx(0.02)
+    assert pandas.isna(blueprint["m-2"].stderr)
+    recs = {r.benchmark: r for r in epoch_zip.translate(tmp_path)}
+    apex, terminal = recs["APEX-Agents"], recs["Terminal Bench 2.0"]
+    assert (apex.score, apex.stderr, apex.source_url) == (0.5, pytest.approx(0.05), "https://a")
+    assert (terminal.score, terminal.stderr, terminal.source_url) == (0.4, 0.03, "https://b")
+
+
+def test_epoch_zip_keeps_an_earlier_version_only_where_the_current_one_is_missing(tmp_path):
+    d = tmp_path / "epoch"
+    d.mkdir()
+    now, old = "METR-Horizon-v1.1", "METR-Horizon-v1.0"
+    rows = [("m-2025-01-01", 0.30, now), ("m-2025-01-01_16K", 0.40, None),  # another effort
+            ("m-2024-01-01", 0.20, None),                                  # another snapshot
+            ("old", 0.10, old), ("both", None, now), ("both_high", 0.50, old)]
+    frame = pandas.DataFrame(rows, columns=["Model version", "average_score", "METR version"])
+    path = d / "metr_time_horizons_external.csv"
+    frame.to_csv(path, index=False)
+    assert [(r.raw_name, r.score, r.benchmark_version) for r in epoch_zip.translate(tmp_path)] == [
+        ("m-2025-01-01", 0.3, "1.1"), ("m-2024-01-01", 0.2, "1.0"), ("old", 0.1, "1.0"),
+        ("both_high", 0.5, "1.0")]
+    # A new version upstream stops the build instead of being taken for an earlier one, on every
+    # row or on one.
+    for versions in ("METR-Horizon-v2.0", [now, None, None, old, now, "METR-Horizon-v2.0"]):
+        frame.assign(**{"METR version": versions}).to_csv(path, index=False)
+        with pytest.raises(ValueError, match="unknown version"):
+            list(epoch_zip.translate(tmp_path))
+    frame.assign(**{"METR version": old}).to_csv(path, index=False)
+    with pytest.raises(ValueError, match="no row at version '1.1'"):
+        list(epoch_zip.translate(tmp_path))
+
+
+def test_epoch_zip_reads_the_proofbench_version_off_the_note(tmp_path):
+    d = tmp_path / "epoch"
+    d.mkdir()
+    earlier = epoch_zip.PROOFBENCH_V1_0_NOTE + " (vals.ai re-grade 2026-08-14) and not re-run."
+    regraded = "ProofBench v1.1 re-grade: [...] Not comparable to v1.0-era values."
+    frame = pandas.DataFrame({"Model version": ["m-1", "m-2", "m-3"], "Accuracy": [0.5, 0.6, 0.7],
+                              "Notes": [earlier, regraded, None]})
+    path = d / "proofbench_external.csv"
+    frame.to_csv(path, index=False)
+    recs = list(epoch_zip.translate(tmp_path))
+    assert {r.benchmark for r in recs} == {"ProofBench"}
+    assert [r.benchmark_version for r in recs] == ["1.0", "1.1", "1.1"]
+    # A reworded mark would file every 1.0 score under 1.1: the build stops instead.
+    frame.assign(Notes="v1.0 value").to_csv(path, index=False)
+    with pytest.raises(ValueError, match="ProofBench"):
+        list(epoch_zip.translate(tmp_path))
+
+
+def test_a_benchmark_of_one_version_names_none(tmp_path):
+    d = tmp_path / "epoch"
+    d.mkdir()
+    pandas.DataFrame({"Model version": ["m-1"], "Score": [0.5]}).to_csv(
+        d / "arc_agi_external.csv", index=False)
+    assert [r.benchmark_version for r in epoch_zip.translate(tmp_path)] == [""]
+    versioned = set(epoch_zip.FILE_ROW_VERSION)
+    assert set(epoch_zip.FILE_VERSION) <= versioned <= set(epoch_zip.FILE_SPEC)
+
+
+def test_the_committed_feed_states_the_version_of_every_mixed_file():
+    """ProofBench: 35 scores of 1.0 and 50 of 1.1 in the feed of 2026-12-15; no release on both,
+    which the one-row-per-model table and Multiaxis_ECI's split rest on."""
+    recs = [r for r in epoch_zip.translate(config.FEED_DIR) if r.benchmark == "ProofBench"]
+    releases = {v: {epoch_zip._release(r.raw_name) for r in recs if r.benchmark_version == v}
+                for v in ("1.0", "1.1")}
+    assert {r.benchmark_version for r in recs} == set(releases)
+    assert not releases["1.0"] & releases["1.1"]
+
+
 def test_epoch_live_guards_the_problem_set_version(tmp_path):
     task, (bench, prefix) = next((t, v) for t, v in epoch_live.LIVE_TASK_SPEC.items() if v[1])
     d = tmp_path / "epoch_live"
     d.mkdir()
     frame = pandas.DataFrame({
-        "task": [task, task], "model": ["m-1", "m-2"], "mean_score": [0.3, 0.4],
+        "task": [task, task], "model": ["m-1", "m-2"], "mean_score": [0.2, 0.4],
+        "Best score (across scorers)": [0.3, 0.4],
         "stderr": [0.01, 0.02], "task version": [prefix + "x", prefix + "x"],
         "Version release date": ["2025-01-01", "2025-01-02"], "log viewer": ["https://log/1", ""],
     })
@@ -60,6 +147,9 @@ def test_epoch_live_guards_the_problem_set_version(tmp_path):
     recs = list(epoch_live.translate(tmp_path))
     assert [(r.raw_name, r.benchmark, r.score, r.source_url) for r in recs] == [
         ("m-1", bench, 0.3, "https://log/1"), ("m-2", bench, 0.4, "")]
+    # The published stderr goes with `mean_score`: m-1's scorers disagree, so it loses it.
+    assert [r.stderr for r in recs][1] == 0.02
+    assert pandas.isna(recs[0].stderr)
     frame.loc[0, "task version"] = "other-set"
     frame.to_csv(d / "epoch_live_benchmarks.csv", index=False)
     with pytest.raises(ValueError):
@@ -84,6 +174,17 @@ def test_kaggle_strips_default_tag_and_converts_the_interval(tmp_path):
     assert (r.raw_name, r.benchmark, r.score, r.harness) == ("m-1", bench, 0.6, kaggle.HARNESS)
     assert r.stderr == pytest.approx(0.1)
     assert board in r.source_label and r.source_url == kaggle.BOARD_URL.format(board)
+
+
+def test_kaggle_leaves_simpleqa_verified_to_epoch(tmp_path, caplog):
+    d = tmp_path / "kaggle"
+    d.mkdir()
+    result = {"numericResult": {"value": 0.6}}
+    row = {"modelVersionSlug": "m-1", "taskResults": [{"result": result}]}
+    for board in [*kaggle.KAGGLE_SPEC, *kaggle.KAGGLE_SKIP]:
+        (d / kaggle.board_filename(board)).write_text(json.dumps({"rows": [row]}))
+    assert {r.benchmark for r in kaggle.translate(tmp_path)} == {"MMLU", "MMLU-Pro"}
+    assert not caplog.records  # set aside with a reason, so not reported as unknown
 
 
 def test_rand_melts_the_wide_table_and_skips_human_rows_and_na(tmp_path):

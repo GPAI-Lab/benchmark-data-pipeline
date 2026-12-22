@@ -1,4 +1,4 @@
-"""The full build reproduces the blessed copy byte for byte, twice in a row."""
+"""The full build reproduces the blessed copy byte for byte, and itself twice in a row."""
 
 import filecmp
 
@@ -13,13 +13,23 @@ pytestmark = pytest.mark.skipif(
 )
 
 
-def test_build_matches_expected_and_is_deterministic(tmp_path):
-    first, second = tmp_path / "a", tmp_path / "b"
-    build(out_dir=first, views_dir=first / "views")
-    build(out_dir=second, views_dir=second / "views")
+@pytest.fixture(scope="module")
+def built(tmp_path_factory):
+    out = tmp_path_factory.mktemp("build")
+    build(out_dir=out, views_dir=out / "views")
+    return out
+
+
+def test_build_matches_expected(built):
     for f in config.TABLE_FILES:
-        assert filecmp.cmp(first / f, config.EXPECTED_DIR / f, shallow=False), f"{f} != expected"
-        assert filecmp.cmp(first / f, second / f, shallow=False), f"{f} not deterministic"
+        assert filecmp.cmp(built / f, config.EXPECTED_DIR / f, shallow=False), f"{f} != expected"
     for f in config.VIEW_FILES:
-        assert filecmp.cmp(first / "views" / f, config.EXPECTED_VIEWS_DIR / f, shallow=False), f
-        assert filecmp.cmp(first / "views" / f, second / "views" / f, shallow=False), f
+        assert filecmp.cmp(built / "views" / f, config.EXPECTED_VIEWS_DIR / f, shallow=False), f
+
+
+def test_build_is_deterministic(built, tmp_path):
+    build(out_dir=tmp_path, views_dir=tmp_path / "views")
+    for f in config.TABLE_FILES:
+        assert filecmp.cmp(built / f, tmp_path / f, shallow=False), f"{f} not deterministic"
+    for f in config.VIEW_FILES:
+        assert filecmp.cmp(built / "views" / f, tmp_path / "views" / f, shallow=False), f

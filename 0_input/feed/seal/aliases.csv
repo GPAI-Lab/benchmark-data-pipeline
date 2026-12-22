@@ -95,8 +95,8 @@ Gemini 2.0 Flash Thinking Experimental,gemini-2.0-flash-thinking-exp-1219,,,,,,"
 Gemini 2.0 Flash Thinking Experimental (January 2025),gemini-2.0-flash-thinking-exp-01-21,,,,,,Scale SEAL display name
 Gemini 2.0 Pro Experimental (Feb 2025),gemini-2.0-pro-exp-02-05,,,,,,
 Gemini 2.0 Pro Experimental (February 2025),gemini-2.0-pro-exp-02-05,,,,,,
-Gemini 2.5 Flash (April 2025),gemini-2.5-flash,,,2025-04,,,"Scale SEAL alias (auto, verified checkpoint) | snapshot depuis la date en parenthèses (collision de checkpoints)"
-Gemini 2.5 Flash Preview (May 2025),gemini-2.5-flash,,,2025-05,,,"Scale SEAL alias (auto, verified checkpoint) | snapshot depuis la date en parenthèses (collision de checkpoints)"
+Gemini 2.5 Flash (April 2025),gemini-2.5-flash-preview-04-17,,,,,,"Scale SEAL alias (VISTA): the preview of April 2025, under the name Epoch and Google give it (code review, 2026-12-22)"
+Gemini 2.5 Flash Preview (May 2025),gemini-2.5-flash-preview-05-20,,,,,,"Scale SEAL alias (VISTA): the preview of May 2025, under the name Epoch and Google give it (code review, 2026-12-22)"
 Gemini 2.5 Pro Experimental (March 2025),gemini-2.5-pro-exp-03-25,,,,,,"Scale SEAL alias (auto, verified checkpoint)"
 Gemini 2.5 Pro Preview,gemini-2.5-pro,,,,,,"Scale SEAL alias (auto, verified checkpoint)"
 Gemini 2.5 Pro Preview (May 06 2025),gemini-2.5-pro-preview-05-06,,,,,,"Scale SEAL alias (auto, verified checkpoint)"
@@ -125,8 +125,8 @@ gemini-3-pro-preview,gemini-3-pro-preview,,,,,,REVIEW: auto-slicé
 gemini-3-pro-preview (Thinking),gemini-3-pro-preview,,,,,,SEAL marker-stripped; thinking IS the default mode
 gemini-3.1-flash-lite (high),gemini-3.1-flash-lite,high,,,,,SEAL display → underscore form
 gemini-3.1-flash-lite-preview,gemini-3.1-flash-lite,,,,,,"Scale SEAL alias (auto, high-confidence)"
-gemini-3.1-flash-live-preview,gemini-3.1-flash-live-preview,,,,,,REVIEW: auto-slicé
-gemini-3.1-flash-live-preview (Thinking),gemini-3.1-flash-live-preview,,,,,,SEAL marker-stripped; thinking IS the default mode
+gemini-3.1-flash-live-preview,gemini-3.1-flash-live-preview,minimal,,,,,"Plain run, at the API default thinking level, minimal (Google's model page); the board lists a plain and a thinking run, which shared one identity, so only the higher score was kept (code review, 2026-12-22)"
+gemini-3.1-flash-live-preview (Thinking),gemini-3.1-flash-live-preview,,,,thinking,,"Thinking run, level not stated; the board lists a plain and a thinking run, which shared one identity, so only the higher score was kept (code review, 2026-12-22)"
 gemini-3.1-pro,gemini-3.1-pro-preview,,,,,,Scale SEAL alias (round 2: new boards)
 Gemini-3.1-Pro (Gemini CLI),gemini-3.1-pro-preview,,,,,Gemini CLI,Scale SEAL agentic board: model (harness) effort; effort-less -> no effort stated (2026-09-04)
 Gemini-3.1-Pro (Mini-SWE),gemini-3.1-pro-preview,,,,,mini-SWE-agent,Scale SEAL agentic board: model (harness) effort; effort-less -> no effort stated (2026-09-04)
@@ -506,8 +506,8 @@ Gemini 2.5 Pro max,gemini-2.5-pro,,,,,,SEAL display name after Scale's relabel o
 Gemini 3 Flash (mcp-atlas) high,gemini-3-flash-preview,high,,,,,SEAL display name after Scale's relabel of late November 2026 (refresh of 2026-12-02); same row as 'gemini-3-flash-preview' on 2026-11-17; effort high taken: a setting of gemini-3-flash-preview in other sources
 Gemini 3 Pro (mcp-atlas) high,gemini-3-pro-preview,high,,,,,SEAL display name after Scale's relabel of late November 2026 (refresh of 2026-12-02); same row as 'gemini-3-pro-preview' on 2026-11-17; effort high taken: a setting of gemini-3-pro-preview in other sources
 Gemini 3 Pro high,gemini-3-pro-preview,high,,,,,SEAL display name after Scale's relabel of late November 2026 (refresh of 2026-12-02); same row as 'gemini-3-pro-preview (Thinking)' on 2026-11-17; effort high taken: a setting of gemini-3-pro-preview in other sources
-Gemini 3.1 Flash Live,gemini-3.1-flash-live-preview,,,,,,SEAL display name after Scale's relabel of late November 2026 (refresh of 2026-12-02); same row as 'gemini-3.1-flash-live-preview' on 2026-11-17; no effort shown: previous identity
-Gemini 3.1 Flash Live max,gemini-3.1-flash-live-preview,,,,,,SEAL display name after Scale's relabel of late November 2026 (refresh of 2026-12-02); same row as 'gemini-3.1-flash-live-preview (Thinking)' on 2026-11-17; effort max not taken: not a setting of gemini-3.1-flash-live-preview in any other source: previous identity
+Gemini 3.1 Flash Live,gemini-3.1-flash-live-preview,minimal,,,,,"SEAL display name after Scale's relabel of late November 2026 (refresh of 2026-12-02); same row as 'gemini-3.1-flash-live-preview' on 2026-11-17; no effort shown: minimal, the API default, as that row (code review, 2026-12-22)"
+Gemini 3.1 Flash Live max,gemini-3.1-flash-live-preview,,,,thinking,,"SEAL display name after Scale's relabel of late November 2026 (refresh of 2026-12-02); same row as 'gemini-3.1-flash-live-preview (Thinking)' on 2026-11-17; effort max not taken: not a setting of gemini-3.1-flash-live-preview in any other source: thinking run, level unknown (code review, 2026-12-22)"
 Gemini 3.1 Flash-Lite,gemini-3.1-flash-lite,,,,,,SEAL display name after Scale's relabel of late November 2026 (refresh of 2026-12-02); same row as 'gemini-3.1-flash-lite-preview' on 2026-11-17; no effort shown: previous identity
 Gemini 3.1 Flash-Lite (mcp-atlas) high,gemini-3.1-flash-lite,high,,,,,SEAL display name after Scale's relabel of late November 2026 (refresh of 2026-12-02); same row as 'gemini-3.1-flash-lite (high)' on 2026-11-17; effort shown = previous effort
 Gemini 3.1 Pro,gemini-3.1-pro-preview,,,,,,SEAL display name after Scale's relabel of late November 2026 (refresh of 2026-12-02); same row as 'gemini-3.1-pro-preview' on 2026-11-17; no effort shown: previous identity

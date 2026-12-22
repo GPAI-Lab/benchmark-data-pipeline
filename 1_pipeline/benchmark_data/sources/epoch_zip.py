@@ -11,7 +11,7 @@ from pathlib import Path
 import pandas
 
 from benchmark_data.config import CLAUDE_HYBRID_BASES
-from benchmark_data.identity import hybrid_mode
+from benchmark_data.identity import hybrid_mode, split_name, strip_name
 from benchmark_data.sources.record import Record
 
 log = logging.getLogger(__name__)
@@ -133,12 +133,79 @@ FILE_HARNESS_COLUMN = {
     'terminalbench_external.csv':  'Agent',
 }
 
+# Column holding the published standard error, and its divisor, in the files that name it otherwise
+# than "<score column> Standard Error" or "stderr". APEX-Agents publishes it in points on a score
+# in [0, 1]; BlueprintBench 2's is that of the raw score, which the score read here rescales from the
+# random baseline: (raw - 0.539) / 0.461. Not read: WeirdML v2's `Accuracy SE` (median 1.4e-4 on
+# accuracies near 0.46, about a hundred times too small for a standard error of these runs; its unit
+# is not documented).
+FILE_STDERR_COLUMN = {
+    'apex_agents_external.csv':       ('Pass@1 Standard Error', 100.0),
+    'balrog_external.csv':            ('Average Standard error', 1.0),
+    'blueprint_bench_2_external.csv': ('Raw score standard error', 0.461),
+    'terminalbench_external.csv':     ('Accuracy SE', 1.0),
+}
+# Files whose score is clipped at 0 when the raw one falls below the baseline: such a row keeps no
+# standard error, which would describe the raw score and not the 0 (user, 2026-12-22).
+FILE_CLIPPED_AT_ZERO = frozenset({'blueprint_bench_2_external.csv'})
+
+# Spellings of the column that links to the publication, in order of preference.
+SOURCE_LINK_COLUMNS = ("Source link", "Source Link", "Source link (site from table)")
+
 # Refusal-rate column of the files whose score counts a refused item as wrong, and the rate from
 # which a run is left out (user, 2026-10-05): GeoBench's country accuracy treats a refused image as
 # a miss, and its average score is taken over the answered images only, so neither measures the
 # model on the full set. o3 at high effort refuses 18% of the images (country accuracy 0.60, against
 # 0.74 at medium with no refusal), o4-mini 9-10%, Llama 3.2 90B Vision 7%; every other run 0%.
 FILE_REFUSAL = {'geobench_external.csv': ('ACW Refusal', 0.05)}
+
+# `METR version` of METR Time Horizons -> version. The rows with none are 1.0's: their values follow
+# METR's benchmark_results_1_0.yaml.
+METR_VERSIONS = {'METR-Horizon-v1.0': '1.0', 'METR-Horizon-v1.1': '1.1'}
+# How the note of a ProofBench row starts when its score is of version 1.0.
+PROOFBENCH_V1_0_NOTE = "ProofBench v1.0-era value; model absent from the v1.1 board"
+
+
+def _metr_version(df: pandas.DataFrame) -> pandas.Series:
+    """The version of each METR Time Horizons row.
+
+    Raises:
+        ValueError: a version METR_VERSIONS does not name.
+    """
+    column = df["METR version"]
+    unknown = sorted(set(column.dropna()) - set(METR_VERSIONS))
+    if unknown:
+        raise ValueError(f"METR Time Horizons: unknown version(s) {unknown} (METR_VERSIONS)")
+    return column.map(METR_VERSIONS).fillna("1.0")
+
+
+def _proofbench_version(df: pandas.DataFrame) -> pandas.Series:
+    """The version of each ProofBench row, read off its note: Epoch marks the scores of models
+    absent from the 1.1 board, and every other row is on that board.
+
+    Raises:
+        ValueError: no row carries the mark. Reworded upstream, it would file every 1.0 score
+            under 1.1 without a word.
+    """
+    earlier = df["Notes"].fillna("").str.startswith(PROOFBENCH_V1_0_NOTE)
+    if not earlier.any():
+        raise ValueError(f"ProofBench: no note starts with {PROOFBENCH_V1_0_NOTE!r}; read the notes "
+                         "again, or retire the file from FILE_ROW_VERSION if 1.0 is gone")
+    return earlier.map({True: "1.0", False: "1.1"})
+
+
+# Files that mix two versions of a benchmark -> the version of each row, passed on with the score
+# (`benchmark_version`): benchmark-forecasting reads the series as one, Multiaxis_ECI splits
+# ProofBench (user, 2026-12-22).
+FILE_ROW_VERSION = {'metr_time_horizons_external.csv': _metr_version,
+                    'proofbench_external.csv': _proofbench_version}
+
+# Those of them where a release may be scored on both, and the current version. A release scored on
+# the current version keeps those rows only, whatever the effort of the others; a release scored on
+# an earlier version only keeps them (user, 2026-12-22). METR Time Horizons: 1.1 grows the suite
+# from 170 to 228 tasks and reads 0.04 lower on average on the nine releases scored on both, a gap
+# accepted to keep the releases METR did not run again (most open-weights models).
+FILE_VERSION = {'metr_time_horizons_external.csv': '1.1'}
 
 # Effort sometimes hidden in the displayed `Name`: "Gemini 3 Flash Preview (High)".
 EFFORT_RE = r"(?i)\((?:thinking,\s*)?(minimal|low|medium|high|x-high|xhigh|max|none)\)\s*$"
@@ -152,12 +219,18 @@ if _both:
 SOURCE_LABEL = "EpochAI"
 
 
+def _release(raw) -> tuple:
+    """The release a machine name belongs to, whatever its effort: (base model, snapshot, pro)."""
+    ident = split_name(strip_name(raw))
+    return ident["base_model"], ident["snapshot"], ident["variant"] == "pro"
+
+
 def translate(feed_dir: Path) -> Iterator[Record]:
     """One file = one benchmark; every row with a score and a `Model version` becomes a Record.
 
     Files in neither FILE_SPEC nor FILE_SKIP are reported and never ingested.
     """
-    unrecognized, blank, skipped, refused = [], 0, 0, 0
+    unrecognized, blank, skipped, refused, superseded = [], 0, 0, 0, 0
     for path in sorted((feed_dir / "epoch").glob("*.csv")):
         if path.name == "aliases.csv":  # the dictionary is not data
             continue
@@ -170,7 +243,14 @@ def translate(feed_dir: Path) -> Iterator[Record]:
         bench, score_col, divisor = FILE_SPEC[path.name]
         df = pandas.read_csv(path, low_memory=False)
         score = pandas.to_numeric(df[score_col], errors="coerce") / divisor
-        se = next((df[c] for c in (f"{score_col} Standard Error", "stderr") if c in df.columns), None)
+        if path.name in FILE_STDERR_COLUMN:
+            col, se_divisor = FILE_STDERR_COLUMN[path.name]
+            se = pandas.to_numeric(df[col], errors="coerce") / se_divisor
+            if path.name in FILE_CLIPPED_AT_ZERO:
+                se = se.where(score > 0)
+        else:
+            se = next((df[c] for c in (f"{score_col} Standard Error", "stderr") if c in df.columns),
+                      None)
         if "Name" in df.columns:
             effort = (df["Name"].astype(str).str.extract(EFFORT_RE, expand=False).str.lower()
                       .str.replace("x-high", "xhigh", regex=False).fillna(""))
@@ -184,7 +264,8 @@ def translate(feed_dir: Path) -> Iterator[Record]:
                      if c in df.columns}
         label = (df["Source"].fillna("").astype(str).str.strip() if "Source" in df.columns
                  else pandas.Series("", index=df.index))
-        url = (df["Source link"].fillna("").astype(str).str.strip() if "Source link" in df.columns
+        link_col = next((c for c in SOURCE_LINK_COLUMNS if c in df.columns), None)
+        url = (df[link_col].fillna("").astype(str).str.strip() if link_col
                else pandas.Series("", index=df.index))
         notes = (df["Notes"].fillna("").astype(str) if "Notes" in df.columns
                  else pandas.Series("", index=df.index))
@@ -192,6 +273,17 @@ def translate(feed_dir: Path) -> Iterator[Record]:
             col, cap = FILE_REFUSAL[path.name]
             out = pandas.to_numeric(df[col], errors="coerce").fillna(0.0) >= cap
             refused += int((out & score.notna()).sum())
+            score = score.where(~out)
+        version = (FILE_ROW_VERSION[path.name](df) if path.name in FILE_ROW_VERSION
+                   else pandas.Series("", index=df.index))
+        if path.name in FILE_VERSION:
+            current = FILE_VERSION[path.name]
+            if not (version == current).any():
+                raise ValueError(f"{path.name}: no row at version {current!r}, the one kept")
+            release = df["Model version"].map(_release)
+            is_current = (version == current) & score.notna()
+            out = release.isin(set(release[is_current])) & (version != current)
+            superseded += int((out & score.notna()).sum())
             score = score.where(~out)
         for i, raw in df["Model version"].items():
             if pandas.isna(score[i]):
@@ -202,8 +294,10 @@ def translate(feed_dir: Path) -> Iterator[Record]:
             yield Record(raw, bench, score[i], se[i] if se is not None else "",
                          effort[i], harness[i], {k: v[i] for k, v in meta_cols.items()},
                          label[i] or SOURCE_LABEL, url[i],
-                         hybrid_mode(raw, CLAUDE_HYBRID_BASES, notes[i]))
+                         hybrid_mode(raw, CLAUDE_HYBRID_BASES, notes[i]), version[i])
     log.info("epoch: %d row(s) dropped for a blank `Model version`, %d file(s) skipped, "
-             "%d run(s) left out for refusing too many items (FILE_REFUSAL)", blank, skipped, refused)
+             "%d run(s) left out for refusing too many items (FILE_REFUSAL), %d for an earlier version "
+             "of a benchmark whose current one scored the release (FILE_VERSION)", blank, skipped,
+             refused, superseded)
     for name in unrecognized:
         log.warning("epoch: ? %s: in neither FILE_SPEC nor FILE_SKIP", name)

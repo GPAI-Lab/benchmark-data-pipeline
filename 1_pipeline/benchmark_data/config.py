@@ -27,8 +27,11 @@ MODEL_COLS = [
     "view_exclusion",
 ]
 BENCH_COLS = ["benchmark_id", "name", "category", "floor", "ceiling", "access", "release_date"]
+# `benchmark_version`: the version a score was measured on, filled for the benchmarks whose series
+# mixes several (sources/epoch_zip.py, FILE_ROW_VERSION) and empty for every other. A consumer reads
+# the series as one benchmark, or splits it on this column.
 SCORE_COLS = ["model_id", "benchmark_id", "score", "stderr", "harness", "feed", "source_label",
-              "source_url"]
+              "source_url", "benchmark_version"]
 HUMAN_COLS = ["benchmark_id", "name", "group", "score", "note", "source"]
 
 MODEL_NAMES_COLS = ["model_id", "feed", "raw_name", "n_records"]
@@ -44,7 +47,8 @@ EXPECTED_VIEWS_DIR = ROOT / "tests" / "expected_views"
 VIEW_FILES = ("all_scores_flat.csv", "dated_scores_flat.csv", "human_baselines.csv")
 # Both score views carry the benchmark's floor (`lower_bound`) and known ceiling (`ceiling`), and
 # the model's `reasoning_level` (the effort of the run, empty when the name gives none), so that a
-# consumer can set aside the runs at effort `none` or `low` without parsing model names.
+# consumer can set aside the runs at effort `none` or `low` without parsing model names. The last
+# column is the version of the benchmark, as in SCORE_COLS.
 # A run with a thinking budget instead of an effort (`_16K`, kept apart in the model's identity as
 # `reasoning_tokens`) shows in the views at the level of the largest threshold its budget reaches
 # (user, 2026-11-24): cuts between the budgets of the Gemini API's OpenAI compatibility table (low
@@ -60,7 +64,7 @@ BUDGET_EFFORT_DEFAULT = {"claude-opus-4-5": "high", "claude-opus-4-6": "high",
                          "claude-sonnet-4-6": "high"}
 ALL_SCORES_COLS = ["model_version", "score", "release_date", "organization", "benchmark", "stderr",
                    "source", "source_url", "feed", "category", "lower_bound", "ceiling",
-                   "reasoning_level"]
+                   "reasoning_level", "benchmark_version"]
 DATED_SCORES_COLS = ALL_SCORES_COLS
 VIEW_HUMAN_COLS = ["benchmark", "group", "score", "note", "source"]
 # feed -> coarse label, used when a row has no `source_label` of its own (a defensive fallback:

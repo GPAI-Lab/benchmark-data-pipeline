@@ -14,7 +14,8 @@ def dedup(scores: pandas.DataFrame):
     Pass 1: exact duplicates on (model_id, benchmark_id, score rounded to 1e-9); the rounding
     matters: 2.502/100 (SEAL) != 0.02502 (ZIP) in the last bit.
     Pass 2: remaining disagreements -> the max score (best elicitation across harnesses, feeds
-    and protocols). The winning row's `harness` and `feed` say where it came from.
+    and protocols). The winning row's `harness`, `feed` and `benchmark_version` say where it came
+    from.
     """
     key = ["model_id", "benchmark_id"]
     d = scores.assign(_k=scores["score"].round(9))

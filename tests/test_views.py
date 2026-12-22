@@ -22,6 +22,7 @@ SCORES = pandas.DataFrame({
     "model_id": ["m1", "m2"], "benchmark_id": ["b1", "b1"], "score": [0.5, 0.4],
     "stderr": ["", 0.01], "harness": ["", ""], "feed": ["epoch", "seal"],
     "source_label": ["Paper", ""], "source_url": ["https://p", ""],
+    "benchmark_version": ["1.1", "1.0"],
 })
 HUMAN = pandas.DataFrame({
     "benchmark_id": ["b1"], "name": ["Bench"], "group": ["Average Human"], "score": [0.9],
@@ -51,6 +52,14 @@ def test_views_carry_the_effort_of_the_run():
     assert views["dated_scores_flat.csv"]["reasoning_level"].tolist() == ["high"]
 
 
+def test_views_carry_the_version_of_the_benchmark():
+    views = build_views(MODELS, BENCHMARKS, SCORES, HUMAN)
+    flat = views["all_scores_flat.csv"].set_index("model_version")
+    assert flat["benchmark_version"].to_dict() == {"ghost-1": "1.0", "gpt-x_high": "1.1"}
+    assert set(flat["benchmark"]) == {"Bench"}, "one benchmark, split by whoever wants it split"
+    assert views["dated_scores_flat.csv"]["benchmark_version"].tolist() == ["1.1"]
+
+
 def test_a_thinking_budget_shows_as_the_level_it_stands_for():
     """`_16K` and the like: thresholds at 1, 4, 16 and 32 thousand tokens; an effort level wins."""
     budgets = ["", "500", "1000", "8000", "15000", "16000", "32000", "128000", "16000"]
@@ -64,7 +73,7 @@ def test_a_thinking_budget_shows_as_the_level_it_stands_for():
     scores = pandas.DataFrame({
         "model_id": list(models["model_id"]), "benchmark_id": ["b1"] * n, "score": [0.5] * n,
         "stderr": [""] * n, "harness": [""] * n, "feed": ["epoch"] * n, "source_label": ["P"] * n,
-        "source_url": [""] * n,
+        "source_url": [""] * n, "benchmark_version": [""] * n,
     })
     flat = build_views(models, BENCHMARKS, scores, HUMAN)["all_scores_flat.csv"]
     assert flat.set_index("model_version")["reasoning_level"].to_dict() == {
@@ -83,7 +92,7 @@ def test_a_budget_run_of_a_model_with_an_effort_parameter_shows_its_default_effo
     scores = pandas.DataFrame({
         "model_id": ["a", "b", "c"], "benchmark_id": ["b1"] * 3, "score": [0.5] * 3,
         "stderr": [""] * 3, "harness": [""] * 3, "feed": ["epoch"] * 3, "source_label": ["P"] * 3,
-        "source_url": [""] * 3,
+        "source_url": [""] * 3, "benchmark_version": [""] * 3,
     })
     flat = build_views(models, BENCHMARKS, scores, HUMAN)["all_scores_flat.csv"]
     assert flat.set_index("model_version")["reasoning_level"].to_dict() == {

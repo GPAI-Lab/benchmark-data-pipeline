@@ -12,7 +12,8 @@ jobs:
       - uses: astral-sh/setup-uv@v3
       - run: uv venv --python 3.11 .venv && uv pip install --python .venv/bin/python -e . --group dev
       - run: .venv/bin/ruff check .
-      # The golden test skips here: Scale's pages are not redistributed, so no build runs on a
-      # fresh checkout (it runs in the `refresh` workflow, which fetches the feeds). The parity
-      # tests run against the committed views.
+      # The build tests skip here: Scale's pages are not redistributed, so no build runs on a
+      # fresh checkout. The `refresh` workflow, which fetches the feeds, checks that the build is
+      # deterministic; the comparison with the blessed copies runs on a developer's machine only.
+      # The parity tests run against the committed views.
       - run: .venv/bin/pytest -q

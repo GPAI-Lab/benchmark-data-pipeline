@@ -5,9 +5,10 @@ Multiaxis_ECI's `benchmarks_merged.csv` schema, plus `source_url`, the feed, and
 floor (`lower_bound`) and known ceiling (`ceiling`, empty when none is established), and the
 model's `reasoning_level` (the run's effort; for a thinking budget, the default effort of a model
 that takes one beside its budget, `config.BUDGET_EFFORT_DEFAULT`, else the level the budget stands
-for, `config.BUDGET_LEVELS`; empty when its name gives neither). `source` is
-the fine label the feed publishes for the row (a leaderboard, a technical report), the feed's
-name when it publishes none.
+for, `config.BUDGET_LEVELS`; empty when its name gives neither), and the `benchmark_version` the
+score was measured on (empty for a benchmark whose series has one). `source` is the fine label the
+feed publishes for the row (a leaderboard, a technical report), the feed's name when it publishes
+none.
 """
 
 import pandas

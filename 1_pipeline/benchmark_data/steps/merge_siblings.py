@@ -67,6 +67,7 @@ def merge_siblings(scores: pandas.DataFrame, benchmarks: pandas.DataFrame,
                   .reset_index())
         mid = benchmark_id(merged)
         agg["benchmark_id"] = mid
+        agg["benchmark_version"] = ""  # a part's version is not one of the merged series
         counts = agg["n_boards"].value_counts().sort_index(ascending=False).to_dict()
         log.info("%s: %d rows on %d boards -> %d merged models (boards per model: %s)",
                  merged, len(sub), len(part_ids), len(agg), counts)

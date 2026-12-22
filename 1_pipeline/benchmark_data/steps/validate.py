@@ -11,11 +11,16 @@ class ValidationError(Exception):
 
 def validate(models: pandas.DataFrame, benchmarks: pandas.DataFrame,
              scores: pandas.DataFrame, human: pandas.DataFrame | None = None) -> None:
-    """Unique keys, no orphan, scores in [0, 1].
+    """Unique keys, no orphan, scores in [0, 1], a `benchmark_version` on all the scores of a
+    benchmark or on none (a consumer that splits the series on it could not place the others).
 
     Raises:
         ValidationError: the first violated invariant.
     """
+    versioned = scores["benchmark_version"].fillna("") != ""
+    per_benchmark = versioned.groupby(scores["benchmark_id"]).mean()
+    partly = per_benchmark.index[per_benchmark.between(0, 1, inclusive="neither")]
+    names = sorted(benchmarks.loc[benchmarks["benchmark_id"].isin(partly), "name"])
     checks = [
         (not models.duplicated(IDENT_COLS).any(), "duplicated identity tuple"),
         (not models.duplicated("model_version").any(), "duplicated model_version"),
@@ -24,6 +29,7 @@ def validate(models: pandas.DataFrame, benchmarks: pandas.DataFrame,
         (set(scores["model_id"]) <= set(models["model_id"]), "orphan model_id"),
         (set(scores["benchmark_id"]) <= set(benchmarks["benchmark_id"]), "orphan benchmark_id"),
         (bool(scores["score"].between(0, 1).all()), "score outside [0, 1]"),
+        (not names, f"benchmark_version on some of the scores only: {names}"),
     ]
     if human is not None:
         checks += [

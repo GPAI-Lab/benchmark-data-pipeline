@@ -20,7 +20,8 @@ BENCH = pandas.DataFrame({"benchmark_id": ["b1"], "name": ["B"], "category": ["C
                           "release_date": ["2024-01-01"]})
 SCORES = pandas.DataFrame({"model_id": ["m1"], "benchmark_id": ["b1"], "score": [0.5],
                            "stderr": [""], "harness": [""], "feed": ["epoch"],
-                           "source_label": ["Paper"], "source_url": [""]})
+                           "source_label": ["Paper"], "source_url": [""],
+                           "benchmark_version": [""]})
 HUMAN = pandas.DataFrame({"benchmark_id": ["b1"], "name": ["B"], "group": ["Average Human"],
                           "score": [0.9], "note": [""], "source": ["s"]})
 
@@ -40,6 +41,16 @@ def test_validate_checks_human_baselines_too():
     with pytest.raises(ValidationError, match="human"):
         validate(MODELS, BENCH, SCORES, HUMAN.assign(benchmark_id="ghost"))
     validate(MODELS, BENCH, SCORES, HUMAN)
+
+
+def test_a_version_covers_every_score_of_a_benchmark_or_none():
+    models = pandas.concat([MODELS, MODELS.assign(model_id="m2", base_model="y",
+                                                  model_version="y")])
+    scores = pandas.concat([SCORES, SCORES.assign(model_id="m2")])
+    for versions in (["1.0", "1.1"], ["", ""]):
+        validate(models, BENCH, scores.assign(benchmark_version=versions))
+    with pytest.raises(ValidationError, match=r"on some of the scores only: \['B'\]"):
+        validate(models, BENCH, scores.assign(benchmark_version=["1.0", ""]))
 
 
 def test_export_writes_every_table_and_view_with_the_declared_columns(tmp_path):

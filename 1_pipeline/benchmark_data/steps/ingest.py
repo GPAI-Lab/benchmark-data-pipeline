@@ -75,7 +75,9 @@ def _take(result: IngestResult, feed: str, rec: Record, aliases: dict,
     `effort` (read from Epoch's displayed `Name`) only completes an identity with no known
     effort; variant='thinking' is left alone, its machine name already stated its configuration.
     `fixes` (score_variant_fixes.csv) then moves one score to the effort its source states, or
-    drops it as a copy of a labelled score; applied keys are added to `fixed`.
+    drops it as a copy of a labelled score; applied keys are added to `fixed`. The record's date
+    and FLOP go to `meta_obs`, except when a fix moves the score to another model: they describe
+    the model the source named.
     """
     status, ident, alias_harness = resolve_model(rec.raw_name, aliases, config.SPLITTABLE[feed])
     if status != "ok":
@@ -92,7 +94,7 @@ def _take(result: IngestResult, feed: str, rec: Record, aliases: dict,
         ident = ({**ident, "variant": "thinking"} if rec.mode == "thinking"
                  else {**ident, "reasoning_level": "none"})
         by_convention = True
-    suffix, spelled_as = "", ""
+    suffix, spelled_as, meta = "", "", rec.meta
     if fixes:
         fix = _variant_fix(fixes, feed, rec, model_id(ident))
         if fix is not None:
@@ -101,7 +103,7 @@ def _take(result: IngestResult, feed: str, rec: Record, aliases: dict,
                 return None
         if fix is not None and fix.fix == "remodel":
             ident, spelled_as = normalize(split_name(fix.new_model)), fix.new_model
-            by_convention = False
+            by_convention, meta = False, {}
         elif fix is not None:
             ident, suffix = _with_effort(ident, fix.suffix), fix.suffix
             by_convention = False
@@ -125,7 +127,10 @@ def _take(result: IngestResult, feed: str, rec: Record, aliases: dict,
     result.scores.append({"model_id": mid, "benchmark_id": bid, "score": float(rec.score),
                           "stderr": stderr, "harness": rec.harness or alias_harness, "feed": feed,
                           "source_label": rec.source_label, "source_url": rec.source_url,
+                          "benchmark_version": rec.benchmark_version,
                           "effort_by_convention": by_convention})
+    if meta:
+        result.meta_obs.append({"model_id": mid, **meta})
     return mid
 
 
@@ -331,9 +336,7 @@ def ingest(feed_dir: Path = config.FEED_DIR,
             if status[rec.benchmark] != config.STATUS_INCLUDED:
                 result.excluded[rec.benchmark] += 1
                 continue
-            mid = _take(result, feed, rec, aliases[feed], fixes, fixed)
-            if mid and rec.meta:
-                result.meta_obs.append({"model_id": mid, **rec.meta})
+            _take(result, feed, rec, aliases[feed], fixes, fixed)
         _check_unit_range(result, feed)
     if unknown_benchmarks:
         raise ValueError(f"benchmarks with no row in {config.BENCHMARKS_FILE}: "

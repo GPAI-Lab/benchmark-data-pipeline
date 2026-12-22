@@ -21,7 +21,7 @@ jobs:
       - run: .venv/bin/python -m benchmark_data build
       # The golden test compares the fresh build with the blessed copies, which a refresh is
       # meant to change; `check` below reports that difference instead. Every other test runs.
-      - run: .venv/bin/pytest -q --deselect tests/test_build_golden.py
+      - run: .venv/bin/pytest -q --deselect tests/test_build_golden.py::test_build_matches_expected
       # Differences against the blessed copies are expected after a refresh: report, do not fail.
       - run: .venv/bin/python -m benchmark_data check || true
       - run: .venv/bin/python -m benchmark_data parity

@@ -32,6 +32,13 @@ def test_best_harness_wins_and_is_kept():
     assert d["harness"].tolist() == ["Claude Code"]
 
 
+def test_the_version_rides_with_the_winner():
+    rows = _scores([("m", "b", 0.4, "", "", "epoch"), ("m", "b", 0.6, "", "", "epoch"),
+                    ("n", "b", 0.3, "", "", "epoch")])
+    d, _, _ = dedup(rows.assign(benchmark_version=["1.1", "1.0", "1.1"]))
+    assert d.set_index("model_id")["benchmark_version"].to_dict() == {"m": "1.0", "n": "1.1"}
+
+
 def test_feeds_are_just_harnesses_max_wins():
     rows = [("m", "b", 0.9, "", "", "epoch"),
             ("m", "b", 0.7, "", "Kaggle Open Benchmarks", "kaggle")]
