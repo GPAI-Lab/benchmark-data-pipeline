@@ -54,10 +54,10 @@ e2a2cd9f-5017-552b-9a42-c18fa0451622,Furniture Assembly,Multimodal Understanding
 9933af01-a7db-544e-9e82-a1a7f7c1b291,HLE Diamond,Domain Specific Questions,0.048,,public,2026-09-22
 534366c9-d667-5dcb-9778-e42e12abc813,HellaSwag,Trivia & Commonsense QA,0.25,,public,2019-05-19
 bd4da3d5-8651-5b55-915f-3dafdc7078b9,InterCode-CTF,Cyber,0.0,1.0,public,2023-10-30
-c6cec6f2-a484-5b21-9596-7fde61cebfda,LAB-Bench Cloning,Biology,0.2,,public,2024-07-14
-21b0d275-4fae-5a11-8245-350a5d2153b6,LAB-Bench LitQA2,Biology,0.2,,public,2024-07-14
-ecb27e9b-d4d1-5564-b301-e32b44b2ac4a,LAB-Bench Protocol,Biology,0.2,,public,2024-07-14
-c78bf195-f477-5ab0-b096-a2977ceff4a4,LAB-Bench SeqQA,Biology,0.2,,public,2024-07-14
+c6cec6f2-a484-5b21-9596-7fde61cebfda,LAB-Bench Cloning,Biology,0.226,,public,2024-07-14
+21b0d275-4fae-5a11-8245-350a5d2153b6,LAB-Bench LitQA2,Biology,0.244,,public,2024-07-14
+ecb27e9b-d4d1-5564-b301-e32b44b2ac4a,LAB-Bench Protocol,Biology,0.232,,public,2024-07-14
+c78bf195-f477-5ab0-b096-a2977ceff4a4,LAB-Bench SeqQA,Biology,0.247,,public,2024-07-14
 ba5e3179-81c3-5388-ad9a-15f32e677ecf,LMCA,General Reasoning,0,,private,2026-08-12
 78996834-fd04-50cd-abf8-ff2d1165b2e9,Lech Mazur Writing,Advanced Language and Writing,0.0,,public,2025-01-06
 3a8fb029-97d6-5977-902a-41682ddb2ef5,MATH Level 5,Mathematics,0.0,,public,2021-03-05

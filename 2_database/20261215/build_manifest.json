@@ -1,7 +1,7 @@
 {
   "schema_version": "2.4",
-  "built_at": "2026-12-22T19:23:54+01:00",
-  "git_commit": "ca2da719d69ea64fc163dd092652bac11b9709e4",
+  "built_at": "2026-12-22T20:14:04+01:00",
+  "git_commit": "012a6d5ce78a474fe670842fb70c8bca55deb332",
   "feeds": {
     "0_input/feed/board_rows/board_rows.csv": {
       "byte_size": 3472,
@@ -1885,7 +1885,7 @@
     "0_input/feed/rand/aliases.csv": "4f341eebe565f13bf09755234ac72913e74804b0bbaad0ef17e596db2d1c00f0",
     "0_input/feed/seal/aliases.csv": "99eb5b9526a2c0320ba9b481f016e9819558d92ae3e55e6ab981c62cc871bb7d",
     "0_input/metadata/benchmark_release_dates.csv": "f9cdc16f0d37863639eae6ab1eeb18e8a51396ae9d8e469f64994e1a6038032f",
-    "0_input/metadata/benchmarks.csv": "0f74901ced25e2ceca2daed9d21e774a77751b66270b674e416ff046636fdcc1",
+    "0_input/metadata/benchmarks.csv": "ea4892155b4a49a2ef928464b2b2980e6f5a48b5fc19afe91855765d379adb8b",
     "0_input/metadata/human_baselines.csv": "05b7a0879b6d424bd4d6f3ea177cabe81bc45354091bf96b43e7701b6651372a",
     "0_input/metadata/model_exclusions.csv": "b2f7dce59e456d5f1851a79d18f56eebc49aebbe7596405063b68ef1529e5276",
     "0_input/metadata/organizations.csv": "9412264e8a931c1e94e32f1b52c1571f20f9fce8c4a50c2b42e3399cd5ff4eb8",
