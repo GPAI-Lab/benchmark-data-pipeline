@@ -44,6 +44,17 @@ def test_relabel_and_drop(tmp_path):
     assert len(fixed) == 3
 
 
+@pytest.mark.parametrize("former", ["_max", "_thinking", "_16K", "_unknown", ""])
+def test_a_relabelled_run_drops_its_former_effort_from_its_name(tmp_path, former):
+    """Claude Opus 5 on FrontierCode, `_max` in the feed and moved to medium, once named the
+    medium identity `claude-opus-5_max_medium`."""
+    source = model_id(split_name(f"m-2025-01-01{former}"))
+    fixes = _write(tmp_path, f"epoch,B,{source},m-2025-01-01{former},0.5,relabel,_medium,,u,n,\n")
+    result = _result()
+    mid = _take(result, "epoch", Record(f"m-2025-01-01{former}", "B", 0.5), {}, fixes, set())
+    assert result.names == {(mid, "m-2025-01-01_medium"): 1}
+
+
 def test_a_moved_score_keeps_the_version_it_was_measured_on(tmp_path):
     """The fix moves the score to another identity; the run, and its benchmark, stay the same."""
     bare = model_id(split_name("m-2025-01-01"))

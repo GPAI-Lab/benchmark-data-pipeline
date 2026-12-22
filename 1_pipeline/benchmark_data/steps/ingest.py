@@ -15,6 +15,7 @@ import pandas
 
 from benchmark_data import config
 from benchmark_data.identity import (
+    EFFORTS,
     IDENT_COLS,
     benchmark_id,
     load_aliases,
@@ -27,6 +28,10 @@ from benchmark_data.identity import (
 from benchmark_data.sources import TRANSLATE, Record
 
 log = logging.getLogger(__name__)
+
+# An effort, a budget, thinking or `_unknown` at the end of a machine name (`identity.split_name`).
+_EFFORT_SUFFIX = re.compile(rf"_({'|'.join(sorted(EFFORTS))}|thinking|unknown|\d+k)$",
+                            re.IGNORECASE)
 
 
 @dataclass
@@ -113,9 +118,9 @@ def _take(result: IngestResult, feed: str, rec: Record, aliases: dict,
     if config.SPLITTABLE[feed] and name not in aliases and not rec.effort and not rec.mode:
         spelled = name.split("/", 1)[1] if name.count("/") == 1 else name
         # A relabelled run votes for its bare spelling plus the effort it was moved to, so it
-        # does not lend the bare model's name to another identity.
+        # lends neither the bare model's name nor its former effort to another identity.
         if suffix:
-            spelled = re.sub(r"_unknown$", "", spelled) + suffix
+            spelled = _EFFORT_SUFFIX.sub("", spelled) + suffix
         result.names[(mid, spelled_as or spelled)] += 1
     if mid not in result.models:
         result.models[mid] = {"model_id": mid, **ident}
