@@ -25,6 +25,7 @@ beside it (GSM8K_TEMPLATE, parse_number).
       --out evals/raw/<run_id>.jsonl      # resumable; ANTHROPIC_API_KEY from the environment
   uv run evals/rand_protocol.py package evals/raw/<run_id>.jsonl --run-id <run_id> \
       --model claude-sonnet-5 --regime none [--notes notes.json]
+  uv run evals/rand_protocol.py rescore <run_id> ... --reason "..."   # again, with no raw log
 
 `package` writes 0_input/feed/gpai_runs/runs/<run_id>/ (manifest.json, samples.csv without any
 question text, transcripts.zip) and the run's rows of 0_input/feed/gpai_runs/scores.csv. GPQA
@@ -262,16 +263,38 @@ MAX_TOKENS = 16000
 # so starting at 64,000 saves the tokens of the first, cut attempt (about $45 of the $229
 # campaign of 2026-11-23, where 57 calls cut at 32,000 were run again at 64,000).
 DEFAULT_MAX_TOKENS = 64000
-# Calls with no answer to score: refusals by the API's safety layer, and answers cut by their
+# Calls with no answer to score: refusals the API's safety layer flagged, answers cut by their
 # max_tokens budget (user, 2026-10-15: a cut answer is a measurement gap, reported, never scored
-# wrong). Refusals depend on the question (the same ones are refused in every epoch) and fall on
-# harder questions than average, so neither "missing = wrong" (RAND) nor "answered questions
-# only" measures the capability. A missing call gets the credit the model would be expected to
-# earn on that question (impute_missing); a cell where more than this share of the calls is
-# missing would rest mostly on the imputation: kept in the run's manifest, left out of
-# scores.csv.
-MISSING = ("refusal", "max_tokens")
+# wrong), and calls that end with no answer the parser can read, nearly all of them refusals the
+# model wrote out in prose (user, 2026-12-22). Refusals depend on the question (the same ones are
+# refused in every epoch) and fall on harder questions than average, so neither "missing = wrong"
+# (RAND) nor "answered questions only" measures the capability. A missing call gets the credit
+# the model would be expected to earn on that question (impute_missing); a cell where more than
+# this share of the calls is missing would rest mostly on the imputation: kept in the run's
+# manifest, left out of scores.csv.
+MISSING = ("refusal", "max_tokens")      # the stop reasons the API itself reports
 MAX_MISSING_SHARE = 0.30
+
+SCORING_NOTE = (
+    "a call with no answer to score - refused by the API's safety layer, cut at max_tokens, or "
+    "ended with no answer the parser can read (nearly always a refusal the model wrote out) - "
+    "earns the credit the model is expected to earn on that question (impute_missing: its own "
+    "score on the question in other epochs, else a Rasch model, item difficulties from the other "
+    "published runs); score = mean credit over questions and epochs; stderr = sd of per-question "
+    "means / sqrt(n_items), imputation uncertainty not included. RAND's missing = wrong is "
+    "results.<bench>.score_refusals_wrong")
+
+
+def is_missing(s: dict) -> bool:
+    """The call carries no answer to score, whatever ended it.
+
+    Whether a refusal reaches us as `stop_reason: refusal` or as prose the parser cannot read is
+    a property of the provider's safety layer, not of the model's capability: over the runs of
+    2026-12-22, Claude Haiku 4.5 had no flagged refusal in 25,036 calls and yet declined in
+    writing 82 times. Of the 254 calls that ended with no readable answer, 237 declined from
+    their first words and 9 were answers the parser could not read; both are gaps in the
+    measurement rather than wrong answers, so both are imputed."""
+    return s["stop_reason"] in MISSING or not (s["answer"] or "")
 EFFORTS = ("low", "medium", "high", "xhigh", "max")
 
 
@@ -774,7 +797,8 @@ def _fit_theta(logits: list[float], ys: list) -> float:
 
 def impute_missing(samples: list[dict], run_id: str) -> dict:
     """Fill `credit` for every sample: 0/1 for an answer, an expected score for a missing call
-    (a refusal or an answer cut at max_tokens), and `imputation` naming how it was set.
+    (is_missing: refused, cut at max_tokens, or ended with no readable answer), and `imputation`
+    naming how it was set.
 
     - `own`: the run finished the same question in other epochs; the credit is its mean
       score there.
@@ -798,7 +822,7 @@ def impute_missing(samples: list[dict], run_id: str) -> dict:
             continue
         with open(path, newline="") as f:
             for r in csv.DictReader(f):
-                if r["subset"] in benches and r["stop_reason"] not in MISSING:
+                if r["subset"] in benches and not is_missing(r):
                     refs[(r["subset"], r["record_id"])].append(r["correct"] == "True")
                     used[r["subset"]].add(other)
     out = {}
@@ -807,10 +831,10 @@ def impute_missing(samples: list[dict], run_id: str) -> dict:
         s["imputation"] = None
     for bench in sorted(benches):
         rows = [s for s in samples if s["subset"] == bench]
-        missing = [s for s in rows if s["stop_reason"] in MISSING]
+        missing = [s for s in rows if is_missing(s)]
         if not missing:
             continue
-        answered = [s for s in rows if s["stop_reason"] not in MISSING]
+        answered = [s for s in rows if not is_missing(s)]
         own = defaultdict(list)
         for s in answered:
             own[s["record_id"]].append(int(s["correct"]))
@@ -878,7 +902,9 @@ def summarize(samples: list[dict]) -> dict:
             n_refusals=sum(s["stop_reason"] == "refusal" for s in rows),
             refusal_share=round(sum(s["stop_reason"] == "refusal" for s in rows) / len(rows), 4),
             n_truncated=sum(s["stop_reason"] == "max_tokens" for s in rows),
-            missing_share=round(sum(s["stop_reason"] in MISSING for s in rows) / len(rows), 4),
+            n_unanswered=sum(is_missing(s) and s["stop_reason"] not in MISSING for s in rows),
+            n_missing=sum(is_missing(s) for s in rows),
+            missing_share=round(sum(is_missing(s) for s in rows) / len(rows), 4),
             visible_reasoning_share=round(
                 sum(bool(s["visible_reasoning"]) for s in rows) / len(rows), 3))
     return out
@@ -898,6 +924,46 @@ SAMPLE_COLS = ["subset", "record_id", "epoch", "target", "answer", "correct", "a
                "completion_chars", "completion_sha256", "model", "message_id", "request_id",
                "started", "max_tokens"]
 SCORE_COLS = ["model", "benchmark", "score", "stderr", "n_items", "n_epochs", "run_id"]
+
+
+def _excluded(results: dict) -> dict:
+    """Benchmarks left out of scores.csv: too many calls imputed, or off RAND's scale."""
+    out = {b: f"{v['n_missing']} of {v['n_items'] * v['n_epochs']} calls without an answer "
+              f"({v['n_refusals']} refused by the API's safety layer, {v['n_truncated']} cut at "
+              f"max_tokens, {v['n_unanswered']} ended with no readable answer; "
+              f"> {MAX_MISSING_SHARE:.0%}): the score would rest mostly on the imputation, left "
+              "out of scores.csv"
+           for b, v in results.items() if v["missing_share"] > MAX_MISSING_SHARE}
+    out.update({b: NOT_ON_RAND_SCALE[b] for b in results if b in NOT_ON_RAND_SCALE})
+    return out
+
+
+def _write_scores(run_id: str, model: str, results: dict, excluded: dict) -> None:
+    """Replace the run's rows of the feed's scores.csv, the excluded benchmarks left out."""
+    path = FEED / "scores.csv"
+    keep = []
+    if path.exists():
+        with open(path, newline="") as f:
+            keep = [r for r in csv.DictReader(f) if r["run_id"] != run_id]
+    keep += [dict(model=model, benchmark=b, score=v["score"], stderr=v["stderr"],
+                  n_items=v["n_items"], n_epochs=v["n_epochs"], run_id=run_id)
+             for b, v in results.items() if b not in excluded]
+    with open(path, "w", newline="") as f:
+        w = csv.DictWriter(f, SCORE_COLS, lineterminator="\n")
+        w.writeheader()
+        w.writerows(sorted(keep, key=lambda r: (r["run_id"], r["benchmark"])))
+
+
+def _read_samples(path: Path) -> list[dict]:
+    """samples.csv back as `package` held it: the columns scoring reads, with their types."""
+    with open(path, newline="") as f:
+        rows = [dict(r) for r in csv.DictReader(f)]
+    for r in rows:
+        r["epoch"] = int(r["epoch"])
+        for col in ("correct", "correct_strict", "visible_reasoning"):
+            r[col] = r[col] == "True"
+        r["credit"] = float(r["credit"])
+    return rows
 
 
 def package(args) -> None:
@@ -980,13 +1046,7 @@ def package(args) -> None:
                if "triviaqa" in kinds else {}),
             "parser": "inspect_ai parse_answers() single-answer branch, commit ccdc03f",
             "shuffle": "random.Random(f'{record_id}|{epoch}').shuffle over the choices",
-            "scoring": "unparseable answers incorrect; a refused call earns the credit the "
-                       "model is expected to earn on that question (impute_missing: its own "
-                       "score on the question in other epochs, else a Rasch "
-                       "model, item difficulties from the other published runs); score = mean "
-                       "credit over questions and epochs; stderr = sd of per-question means / "
-                       "sqrt(n_items), imputation uncertainty not included. RAND's refusal = "
-                       "wrong is results.<bench>.score_refusals_wrong",
+            "scoring": SCORING_NOTE,
             "missing_imputation": imputation,
             "truncated_calls": manifest_truncated,
             "notes": {k: PROTOCOL_NOTES[k] for k in kinds if k in PROTOCOL_NOTES},
@@ -1008,27 +1068,11 @@ def package(args) -> None:
                       for p in sorted(run_dir.glob("*")) if p.name != "manifest.json"},
         results=results,
     )
-    excluded = {b: f"{v['n_refusals'] + v['n_truncated']} of {v['n_items'] * v['n_epochs']} calls "
-                   f"without an answer ({v['n_refusals']} refused by the API's safety layer, "
-                   f"{v['n_truncated']} cut at max_tokens; > {MAX_MISSING_SHARE:.0%}): the score "
-                   "would rest mostly on the imputation, left out of scores.csv"
-                for b, v in results.items() if v["missing_share"] > MAX_MISSING_SHARE}
-    excluded.update({b: NOT_ON_RAND_SCALE[b] for b in results if b in NOT_ON_RAND_SCALE})
+    excluded = _excluded(results)
     manifest["excluded_from_scores"] = excluded
     (run_dir / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
 
-    path = FEED / "scores.csv"
-    keep = []
-    if path.exists():
-        with open(path, newline="") as f:
-            keep = [r for r in csv.DictReader(f) if r["run_id"] != args.run_id]
-    keep += [dict(model=f"{args.model}_{args.regime}", benchmark=b, score=v["score"],
-                  stderr=v["stderr"], n_items=v["n_items"], n_epochs=v["n_epochs"],
-                  run_id=args.run_id) for b, v in results.items() if b not in excluded]
-    with open(path, "w", newline="") as f:
-        w = csv.DictWriter(f, SCORE_COLS, lineterminator="\n")
-        w.writeheader()
-        w.writerows(sorted(keep, key=lambda r: (r["run_id"], r["benchmark"])))
+    _write_scores(args.run_id, f"{args.model}_{args.regime}", results, excluded)
     print(json.dumps({b: {k: v[k] for k in ("score", "stderr", "n_unparsed", "stop_reasons")}
                       for b, v in results.items()}, indent=1))
     if excluded:
@@ -1040,6 +1084,46 @@ def package(args) -> None:
         for t in manifest_truncated:
             print(f"  {t['subset']} {t['record_id']} epoch {t['epoch']} (max_tokens "
                   f"{t['max_tokens']})", file=sys.stderr)
+
+
+def rescore(args) -> None:
+    """Score packaged runs again from their samples.csv, without their raw logs.
+
+    A scoring rule can change after a run is packaged (2026-12-22: which calls count as missing),
+    and the raw logs of the first campaigns are not kept, so `package` cannot always be run
+    again. Everything scoring needs is in samples.csv: no answer is parsed again, only the
+    credit, the imputation and the summary are computed afresh, and the manifest's results,
+    imputation details, exclusions, scoring note and file hashes follow. A run whose calls all
+    carry an answer comes out byte for byte as it was."""
+    for run_id in args.run_id:
+        run_dir = FEED / "runs" / run_id
+        samples = _read_samples(run_dir / "samples.csv")
+        manifest = json.loads((run_dir / "manifest.json").read_text())
+        was = {b: v["score"] for b, v in manifest["results"].items()}
+        imputation = impute_missing(samples, run_id)
+        results = summarize(samples)
+        with open(run_dir / "samples.csv", "w", newline="") as f:
+            w = csv.DictWriter(f, SAMPLE_COLS, lineterminator="\n")
+            w.writeheader()
+            w.writerows(samples)
+        excluded = _excluded(results)
+        manifest["results"] = results
+        manifest["protocol"]["missing_imputation"] = imputation
+        manifest["protocol"]["scoring"] = SCORING_NOTE
+        manifest["excluded_from_scores"] = excluded
+        manifest["rescored"] = {"date": datetime.now(UTC).date().isoformat(),
+                                "reason": args.reason}
+        manifest["software"]["script_sha256"] = hashlib.sha256(
+            Path(__file__).read_bytes()).hexdigest()
+        manifest["output_files"] = {f.name: hashlib.sha256(f.read_bytes()).hexdigest()
+                                    for f in sorted(run_dir.glob("*"))
+                                    if f.name != "manifest.json"}
+        (run_dir / "manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
+        _write_scores(run_id, f"{manifest['requested_model']}_{manifest['regime']}",
+                      results, excluded)
+        moved = {b: {"was": was[b], "now": v["score"], "n_missing": v["n_missing"]}
+                 for b, v in results.items() if abs(was[b] - v["score"]) > 5e-7}
+        print(run_id, json.dumps(moved, indent=1) if moved else "unchanged")
 
 
 def main() -> None:
@@ -1074,6 +1158,12 @@ def main() -> None:
     p.add_argument("--notes", help="JSON file of notes merged into the manifest")
     p.add_argument("--epochs", type=int, help="keep the first N epochs (a run stopped early)")
     p.set_defaults(func=package)
+    s = sub.add_parser("rescore")
+    s.add_argument("run_id", nargs="+")
+    s.add_argument("--reason", required=True,
+                   help="what changed, kept in the manifest (e.g. the missing-call rule of "
+                        "2026-12-22)")
+    s.set_defaults(func=rescore)
     args = ap.parse_args()
     args.func(args)
 

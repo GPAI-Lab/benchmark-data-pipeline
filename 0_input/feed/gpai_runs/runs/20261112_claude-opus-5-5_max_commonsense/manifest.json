@@ -31,7 +31,7 @@
     "template": "Answer the following multiple choice question. The entire content of your response should be of the following format: 'ANSWER: $LETTER' (without quotes) where LETTER is one of {letters}.\n\n{question}\n\n{choices}",
     "parser": "inspect_ai parse_answers() single-answer branch, commit ccdc03f",
     "shuffle": "random.Random(f'{record_id}|{epoch}').shuffle over the choices",
-    "scoring": "unparseable answers incorrect; a refused call earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's refusal = wrong is results.<bench>.score_refusals_wrong",
+    "scoring": "a call with no answer to score - refused by the API's safety layer, cut at max_tokens, or ended with no answer the parser can read (nearly always a refusal the model wrote out) - earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's missing = wrong is results.<bench>.score_refusals_wrong",
     "missing_imputation": {
       "HellaSwag": {
         "n_missing_calls": 3,
@@ -39,8 +39,8 @@
         "methods": {
           "rasch": 3
         },
-        "mean_credit_missing": 0.8322,
-        "theta": 1.7856,
+        "mean_credit_missing": 0.805,
+        "theta": 1.6704,
         "accuracy_answered": 0.9721,
         "reference_runs": [
           "20261112_claude-haiku-5-5_max_commonsense",
@@ -48,6 +48,8 @@
           "20261112_claude-haiku-5-5_none_commonsense",
           "20261112_claude-opus-4-5-20251101_none_commonsense",
           "20261112_claude-opus-4-6_none_commonsense",
+          "20261112_claude-opus-4-8_medium_commonsense",
+          "20261112_claude-opus-4-8_none_commonsense",
           "20261112_claude-opus-5-5_medium_commonsense",
           "20261112_claude-sonnet-5-5_high_commonsense",
           "20261112_claude-sonnet-5-5_max_commonsense"
@@ -134,13 +136,13 @@
   },
   "software": {
     "script": "evals/rand_protocol.py",
-    "script_sha256": "c29d6e913065c2e7601d949b4f0dab6dfb69a43a27f2d29842906343823610c9",
+    "script_sha256": "935eff58b18e7f8c1294c38e920eb42e169438de6a073a3e1d15ea2b0a8f551e",
     "anthropic": "1.13.0",
     "pandas": "3.0.6",
     "python": "3.13.5"
   },
   "output_files": {
-    "samples.csv": "3b091851be538cc046ecd0ca5293e5bcd424d0e8e827ff0bf54aad43c5f8fcb1",
+    "samples.csv": "d4118f9b54d6508007f93337b95cc248eee269569e70363222ccad9fb5531a72",
     "transcripts.zip": "9b751d51556080284d8da39766945d85d0952362c297a151ae5b1eaec7454144"
   },
   "results": {
@@ -162,16 +164,18 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 0,
       "missing_share": 0.0,
       "visible_reasoning_share": 0.0
     },
     "HellaSwag": {
-      "score": 0.972067,
+      "score": 0.972059,
       "stderr": 0.001644,
       "n_items": 10042,
       "n_epochs": 1,
       "score_by_epoch": {
-        "0": 0.972067
+        "0": 0.972059
       },
       "score_refusals_wrong": 0.971818,
       "stop_reasons": {
@@ -185,6 +189,8 @@
       "n_refusals": 1,
       "refusal_share": 0.0001,
       "n_truncated": 2,
+      "n_unanswered": 0,
+      "n_missing": 3,
       "missing_share": 0.0003,
       "visible_reasoning_share": 0.003
     },
@@ -206,6 +212,8 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 0,
       "missing_share": 0.0,
       "visible_reasoning_share": 0.0
     },
@@ -227,6 +235,8 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 0,
       "missing_share": 0.0,
       "visible_reasoning_share": 0.004
     },
@@ -248,9 +258,15 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 0,
       "missing_share": 0.0,
       "visible_reasoning_share": 0.005
     }
   },
-  "excluded_from_scores": {}
+  "excluded_from_scores": {},
+  "rescored": {
+    "date": "2026-12-22",
+    "reason": "2026-12-22: a call that ends with no answer the parser can read counts as missing, like a refusal the API flags (is_missing); this run's credits rest on item difficulties that exclude those calls in the other runs"
+  }
 }

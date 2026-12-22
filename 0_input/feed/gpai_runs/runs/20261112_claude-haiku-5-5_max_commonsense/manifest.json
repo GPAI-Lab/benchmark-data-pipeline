@@ -31,7 +31,7 @@
     "template": "Answer the following multiple choice question. The entire content of your response should be of the following format: 'ANSWER: $LETTER' (without quotes) where LETTER is one of {letters}.\n\n{question}\n\n{choices}",
     "parser": "inspect_ai parse_answers() single-answer branch, commit ccdc03f",
     "shuffle": "random.Random(f'{record_id}|{epoch}').shuffle over the choices",
-    "scoring": "unparseable answers incorrect; a refused call earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's refusal = wrong is results.<bench>.score_refusals_wrong",
+    "scoring": "a call with no answer to score - refused by the API's safety layer, cut at max_tokens, or ended with no answer the parser can read (nearly always a refusal the model wrote out) - earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's missing = wrong is results.<bench>.score_refusals_wrong",
     "missing_imputation": {
       "ARC AI2": {
         "n_missing_calls": 1,
@@ -39,8 +39,8 @@
         "methods": {
           "rasch": 1
         },
-        "mean_credit_missing": 0.9084,
-        "theta": 1.1956,
+        "mean_credit_missing": 0.8251,
+        "theta": 1.0406,
         "accuracy_answered": 0.9718,
         "reference_runs": [
           "20261112_claude-haiku-5-5_medium_commonsense",
@@ -48,6 +48,8 @@
           "20261112_claude-opus-4-5-20251101_none_commonsense",
           "20261112_claude-opus-4-6_medium_openbookqa-arc",
           "20261112_claude-opus-4-6_none_commonsense",
+          "20261112_claude-opus-4-8_medium_commonsense",
+          "20261112_claude-opus-4-8_none_commonsense",
           "20261112_claude-opus-5-5_max_commonsense",
           "20261112_claude-opus-5-5_medium_commonsense",
           "20261112_claude-sonnet-5-5_high_commonsense",
@@ -60,14 +62,16 @@
         "methods": {
           "rasch": 76
         },
-        "mean_credit_missing": 0.8437,
-        "theta": 0.0011,
+        "mean_credit_missing": 0.8544,
+        "theta": -0.1537,
         "accuracy_answered": 0.8978,
         "reference_runs": [
           "20261112_claude-haiku-5-5_medium_commonsense",
           "20261112_claude-haiku-5-5_none_commonsense",
           "20261112_claude-opus-4-5-20251101_none_commonsense",
           "20261112_claude-opus-4-6_none_commonsense",
+          "20261112_claude-opus-4-8_medium_commonsense",
+          "20261112_claude-opus-4-8_none_commonsense",
           "20261112_claude-opus-5-5_max_commonsense",
           "20261112_claude-opus-5-5_medium_commonsense",
           "20261112_claude-sonnet-5-5_high_commonsense",
@@ -80,14 +84,16 @@
         "methods": {
           "rasch": 1
         },
-        "mean_credit_missing": 0.9303,
-        "theta": 1.1243,
+        "mean_credit_missing": 0.9296,
+        "theta": 1.1138,
         "accuracy_answered": 0.9423,
         "reference_runs": [
           "20261112_claude-haiku-5-5_medium_commonsense",
           "20261112_claude-haiku-5-5_none_commonsense",
           "20261112_claude-opus-4-5-20251101_none_commonsense",
           "20261112_claude-opus-4-6_none_commonsense",
+          "20261112_claude-opus-4-8_medium_commonsense",
+          "20261112_claude-opus-4-8_none_commonsense",
           "20261112_claude-opus-5-5_max_commonsense",
           "20261112_claude-opus-5-5_medium_commonsense",
           "20261112_claude-sonnet-5-5_high_commonsense",
@@ -625,23 +631,23 @@
   },
   "software": {
     "script": "evals/rand_protocol.py",
-    "script_sha256": "c29d6e913065c2e7601d949b4f0dab6dfb69a43a27f2d29842906343823610c9",
+    "script_sha256": "935eff58b18e7f8c1294c38e920eb42e169438de6a073a3e1d15ea2b0a8f551e",
     "anthropic": "1.13.0",
     "pandas": "3.0.6",
     "python": "3.13.5"
   },
   "output_files": {
-    "samples.csv": "921f679b933371fe48e467e962f83bbe12af8e3a42c05ebf8f55945b741fff5f",
+    "samples.csv": "67d323f15147a81fd9e1db32994482ddb5c16c67b1be999462dfb98e20f19473",
     "transcripts.zip": "c4f1bc939d3638d8d40ba3c232e502e0b08cd9b0cb0e313aa3280e27bb52d637"
   },
   "results": {
     "ARC AI2": {
-      "score": 0.971765,
-      "stderr": 0.004834,
+      "score": 0.971694,
+      "stderr": 0.004836,
       "n_items": 1172,
       "n_epochs": 1,
       "score_by_epoch": {
-        "0": 0.971765
+        "0": 0.971694
       },
       "score_refusals_wrong": 0.97099,
       "stop_reasons": {
@@ -654,16 +660,18 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 1,
+      "n_unanswered": 0,
+      "n_missing": 1,
       "missing_share": 0.0009,
       "visible_reasoning_share": 0.001
     },
     "HellaSwag": {
-      "score": 0.897343,
+      "score": 0.897424,
       "stderr": 0.003014,
       "n_items": 10042,
       "n_epochs": 1,
       "score_by_epoch": {
-        "0": 0.897343
+        "0": 0.897424
       },
       "score_refusals_wrong": 0.890958,
       "stop_reasons": {
@@ -676,6 +684,8 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 76,
+      "n_unanswered": 0,
+      "n_missing": 76,
       "missing_share": 0.0076,
       "visible_reasoning_share": 0.008
     },
@@ -697,6 +707,8 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 0,
       "missing_share": 0.0,
       "visible_reasoning_share": 0.0
     },
@@ -718,16 +730,18 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 0,
       "missing_share": 0.0,
       "visible_reasoning_share": 0.0
     },
     "WinoGrande": {
-      "score": 0.942329,
+      "score": 0.942328,
       "stderr": 0.006549,
       "n_items": 1267,
       "n_epochs": 1,
       "score_by_epoch": {
-        "0": 0.942329
+        "0": 0.942328
       },
       "score_refusals_wrong": 0.941594,
       "stop_reasons": {
@@ -740,9 +754,15 @@
       "n_refusals": 1,
       "refusal_share": 0.0008,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 1,
       "missing_share": 0.0008,
       "visible_reasoning_share": 0.001
     }
   },
-  "excluded_from_scores": {}
+  "excluded_from_scores": {},
+  "rescored": {
+    "date": "2026-12-22",
+    "reason": "2026-12-22: a call that ends with no answer the parser can read counts as missing, like a refusal the API flags (is_missing); this run's credits rest on item difficulties that exclude those calls in the other runs"
+  }
 }

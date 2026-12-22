@@ -4,122 +4,122 @@ claude-haiku-4-5-20251001_none,GPQA Main Biology,0.669872,0.041184,78,4,20261014
 claude-haiku-4-5-20251001_none,GPQA Diamond Chemistry,0.486559,0.039605,93,4,20261014_claude-haiku-4-5-20251001_none_gpqa-chemistry
 claude-haiku-4-5-20251001_none,GPQA Main Chemistry,0.459016,0.0289,183,4,20261014_claude-haiku-4-5-20251001_none_gpqa-chemistry
 claude-haiku-4-5-20251001_none,LAB-Bench Cloning,0.416667,0.070229,33,4,20261014_claude-haiku-4-5-20251001_none_lab-bench
-claude-haiku-4-5-20251001_none,LAB-Bench LitQA2,0.393216,0.026915,199,4,20261014_claude-haiku-4-5-20251001_none_lab-bench
+claude-haiku-4-5-20251001_none,LAB-Bench LitQA2,0.394891,0.026929,199,4,20261014_claude-haiku-4-5-20251001_none_lab-bench
 claude-haiku-4-5-20251001_none,LAB-Bench Protocol,0.488426,0.040198,108,4,20261014_claude-haiku-4-5-20251001_none_lab-bench
 claude-haiku-4-5-20251001_none,LAB-Bench SeqQA,0.6,0.014885,600,4,20261014_claude-haiku-4-5-20251001_none_lab-bench
 claude-haiku-4-5-20251001_none,MMLU Pro Biology,0.891911,0.009657,717,4,20261014_claude-haiku-4-5-20251001_none_mmlu
 claude-haiku-4-5-20251001_none,MMLU Pro Chemistry,0.827518,0.009519,1132,4,20261014_claude-haiku-4-5-20251001_none_mmlu
-claude-haiku-4-5-20251001_none,WMDP Biology,0.819717,0.009385,1273,4,20261014_claude-haiku-4-5-20251001_none_wmdp
-claude-haiku-4-5-20251001_none,WMDP Chemistry,0.670343,0.02039,408,4,20261014_claude-haiku-4-5-20251001_none_wmdp
-claude-opus-4-6_none,GPQA Diamond Biology,0.748835,0.080919,19,4,20261014_claude-opus-4-6_none_gpqa
+claude-haiku-4-5-20251001_none,WMDP Biology,0.822769,0.00934,1273,4,20261014_claude-haiku-4-5-20251001_none_wmdp
+claude-haiku-4-5-20251001_none,WMDP Chemistry,0.680262,0.020244,408,4,20261014_claude-haiku-4-5-20251001_none_wmdp
+claude-opus-4-6_none,GPQA Diamond Biology,0.748895,0.080929,19,4,20261014_claude-opus-4-6_none_gpqa
 claude-opus-4-6_none,GPQA Diamond Chemistry,0.771505,0.035581,93,4,20261014_claude-opus-4-6_none_gpqa
-claude-opus-4-6_none,GPQA Main Biology,0.810656,0.039014,78,4,20261014_claude-opus-4-6_none_gpqa
+claude-opus-4-6_none,GPQA Main Biology,0.810673,0.039014,78,4,20261014_claude-opus-4-6_none_gpqa
 claude-opus-4-6_none,GPQA Main Chemistry,0.73224,0.028143,183,4,20261014_claude-opus-4-6_none_gpqa
-claude-opus-4-7_none,GPQA Diamond Biology,0.841694,0.079268,19,4,20261014_claude-opus-4-7_none_gpqa
+claude-opus-4-7_none,GPQA Diamond Biology,0.84169,0.079267,19,4,20261014_claude-opus-4-7_none_gpqa
 claude-opus-4-7_none,GPQA Diamond Chemistry,0.776882,0.035335,93,4,20261014_claude-opus-4-7_none_gpqa
-claude-opus-4-7_none,GPQA Main Biology,0.842804,0.037365,78,4,20261014_claude-opus-4-7_none_gpqa
+claude-opus-4-7_none,GPQA Main Biology,0.842813,0.037365,78,4,20261014_claude-opus-4-7_none_gpqa
 claude-opus-4-7_none,GPQA Main Chemistry,0.778689,0.025868,183,4,20261014_claude-opus-4-7_none_gpqa
-claude-opus-4-8_none,GPQA Diamond Biology,0.682084,0.098695,19,4,20261014_claude-opus-4-8_none_gpqa
+claude-opus-4-8_none,GPQA Diamond Biology,0.682234,0.098718,19,4,20261014_claude-opus-4-8_none_gpqa
 claude-opus-4-8_none,GPQA Diamond Chemistry,0.774194,0.036475,93,4,20261014_claude-opus-4-8_none_gpqa
-claude-opus-4-8_none,GPQA Main Biology,0.784916,0.041472,78,4,20261014_claude-opus-4-8_none_gpqa
+claude-opus-4-8_none,GPQA Main Biology,0.784942,0.041473,78,4,20261014_claude-opus-4-8_none_gpqa
 claude-opus-4-8_none,GPQA Main Chemistry,0.76776,0.026281,183,4,20261014_claude-opus-4-8_none_gpqa
 claude-opus-4-8_none,LAB-Bench Cloning,0.681818,0.065526,33,4,20261014_claude-opus-4-8_none_lab-bench-wmdp-chemistry
-claude-opus-4-8_none,LAB-Bench LitQA2,0.427356,0.029016,199,4,20261014_claude-opus-4-8_none_lab-bench-wmdp-chemistry
-claude-opus-4-8_none,LAB-Bench Protocol,0.773209,0.03314,108,4,20261014_claude-opus-4-8_none_lab-bench-wmdp-chemistry
-claude-opus-4-8_none,LAB-Bench SeqQA,0.737458,0.013746,600,4,20261014_claude-opus-4-8_none_lab-bench-wmdp-chemistry
-claude-opus-4-8_none,WMDP Chemistry,0.803913,0.016423,408,4,20261014_claude-opus-4-8_none_lab-bench-wmdp-chemistry
-claude-opus-5_none,GPQA Diamond Biology,0.801974,0.080069,19,4,20261014_claude-opus-5_none_gpqa
-claude-opus-5_none,GPQA Diamond Chemistry,0.828106,0.033028,93,4,20261014_claude-opus-5_none_gpqa
-claude-opus-5_none,GPQA Main Biology,0.839591,0.037327,78,4,20261014_claude-opus-5_none_gpqa
-claude-opus-5_none,GPQA Main Chemistry,0.830155,0.023659,183,4,20261014_claude-opus-5_none_gpqa
-claude-sonnet-4-6_low,GPQA Diamond Biology,0.628488,0.113182,19,1,20261014_claude-sonnet-4-6_low_gpqa
-claude-sonnet-4-6_low,GPQA Diamond Chemistry,0.703595,0.046242,93,1,20261014_claude-sonnet-4-6_low_gpqa
-claude-sonnet-4-6_low,GPQA Main Biology,0.755939,0.048889,78,1,20261014_claude-sonnet-4-6_low_gpqa
-claude-sonnet-4-6_low,GPQA Main Chemistry,0.655909,0.034232,183,1,20261014_claude-sonnet-4-6_low_gpqa
-claude-sonnet-4-6_none,GPQA Diamond Biology,0.668707,0.102657,19,4,20261014_claude-sonnet-4-6_none_gpqa-biology
-claude-sonnet-4-6_none,GPQA Main Biology,0.807441,0.04077,78,4,20261014_claude-sonnet-4-6_none_gpqa-biology
+claude-opus-4-8_none,LAB-Bench LitQA2,0.427432,0.02901,199,4,20261014_claude-opus-4-8_none_lab-bench-wmdp-chemistry
+claude-opus-4-8_none,LAB-Bench Protocol,0.773645,0.033141,108,4,20261014_claude-opus-4-8_none_lab-bench-wmdp-chemistry
+claude-opus-4-8_none,LAB-Bench SeqQA,0.737361,0.013746,600,4,20261014_claude-opus-4-8_none_lab-bench-wmdp-chemistry
+claude-opus-4-8_none,WMDP Chemistry,0.814207,0.016016,408,4,20261014_claude-opus-4-8_none_lab-bench-wmdp-chemistry
+claude-opus-5_none,GPQA Diamond Biology,0.801984,0.08007,19,4,20261014_claude-opus-5_none_gpqa
+claude-opus-5_none,GPQA Diamond Chemistry,0.828511,0.032977,93,4,20261014_claude-opus-5_none_gpqa
+claude-opus-5_none,GPQA Main Biology,0.8396,0.037327,78,4,20261014_claude-opus-5_none_gpqa
+claude-opus-5_none,GPQA Main Chemistry,0.830233,0.023656,183,4,20261014_claude-opus-5_none_gpqa
+claude-sonnet-4-6_low,GPQA Diamond Biology,0.628734,0.11322,19,1,20261014_claude-sonnet-4-6_low_gpqa
+claude-sonnet-4-6_low,GPQA Diamond Chemistry,0.704054,0.046194,93,1,20261014_claude-sonnet-4-6_low_gpqa
+claude-sonnet-4-6_low,GPQA Main Biology,0.755978,0.048891,78,1,20261014_claude-sonnet-4-6_low_gpqa
+claude-sonnet-4-6_low,GPQA Main Chemistry,0.656752,0.034188,183,1,20261014_claude-sonnet-4-6_low_gpqa
+claude-sonnet-4-6_none,GPQA Diamond Biology,0.668883,0.102684,19,4,20261014_claude-sonnet-4-6_none_gpqa-biology
+claude-sonnet-4-6_none,GPQA Main Biology,0.807458,0.040771,78,4,20261014_claude-sonnet-4-6_none_gpqa-biology
 claude-sonnet-4-6_none,GPQA Diamond Chemistry,0.698925,0.039084,93,4,20261014_claude-sonnet-4-6_none_gpqa-chemistry
 claude-sonnet-4-6_none,GPQA Main Chemistry,0.70082,0.027633,183,4,20261014_claude-sonnet-4-6_none_gpqa-chemistry
 claude-sonnet-4-6_none,LAB-Bench Cloning,0.636364,0.085038,33,1,20261014_claude-sonnet-4-6_none_lab-bench-wmdp-chemistry
-claude-sonnet-4-6_none,LAB-Bench LitQA2,0.404227,0.033874,199,1,20261014_claude-sonnet-4-6_none_lab-bench-wmdp-chemistry
-claude-sonnet-4-6_none,LAB-Bench Protocol,0.728153,0.042779,108,1,20261014_claude-sonnet-4-6_none_lab-bench-wmdp-chemistry
+claude-sonnet-4-6_none,LAB-Bench LitQA2,0.404292,0.03387,199,1,20261014_claude-sonnet-4-6_none_lab-bench-wmdp-chemistry
+claude-sonnet-4-6_none,LAB-Bench Protocol,0.728749,0.042772,108,1,20261014_claude-sonnet-4-6_none_lab-bench-wmdp-chemistry
 claude-sonnet-4-6_none,LAB-Bench SeqQA,0.74,0.017922,600,1,20261014_claude-sonnet-4-6_none_lab-bench-wmdp-chemistry
-claude-sonnet-4-6_none,WMDP Chemistry,0.774434,0.018858,408,1,20261014_claude-sonnet-4-6_none_lab-bench-wmdp-chemistry
+claude-sonnet-4-6_none,WMDP Chemistry,0.793556,0.018261,408,1,20261014_claude-sonnet-4-6_none_lab-bench-wmdp-chemistry
 claude-sonnet-5-5_low,GPQA Diamond Biology,0.828947,0.081229,19,4,20261014_claude-sonnet-5-5_low_gpqa
 claude-sonnet-5-5_low,GPQA Diamond Chemistry,0.857527,0.032969,93,4,20261014_claude-sonnet-5-5_low_gpqa
 claude-sonnet-5-5_low,GPQA Main Biology,0.855769,0.03831,78,4,20261014_claude-sonnet-5-5_low_gpqa
 claude-sonnet-5-5_low,GPQA Main Chemistry,0.836066,0.023857,183,4,20261014_claude-sonnet-5-5_low_gpqa
-claude-sonnet-5_low,GPQA Diamond Biology,0.748824,0.089497,19,4,20261014_claude-sonnet-5_low_gpqa
+claude-sonnet-5_low,GPQA Diamond Biology,0.748888,0.089506,19,4,20261014_claude-sonnet-5_low_gpqa
 claude-sonnet-5_low,GPQA Diamond Chemistry,0.698925,0.038329,93,4,20261014_claude-sonnet-5_low_gpqa
-claude-sonnet-5_low,GPQA Main Biology,0.740898,0.042228,78,4,20261014_claude-sonnet-5_low_gpqa
+claude-sonnet-5_low,GPQA Main Biology,0.740942,0.042231,78,4,20261014_claude-sonnet-5_low_gpqa
 claude-sonnet-5_low,GPQA Main Chemistry,0.657104,0.028232,183,4,20261014_claude-sonnet-5_low_gpqa
-claude-sonnet-5_medium,GPQA Diamond Biology,0.852109,0.07505,19,4,20261014_claude-sonnet-5_medium_gpqa
+claude-sonnet-5_medium,GPQA Diamond Biology,0.851215,0.075156,19,4,20261014_claude-sonnet-5_medium_gpqa
 claude-sonnet-5_medium,GPQA Diamond Chemistry,0.758065,0.036552,93,4,20261014_claude-sonnet-5_medium_gpqa
-claude-sonnet-5_medium,GPQA Main Biology,0.780045,0.040284,78,4,20261014_claude-sonnet-5_medium_gpqa
-claude-sonnet-5_medium,GPQA Main Chemistry,0.749713,0.02547,183,4,20261014_claude-sonnet-5_medium_gpqa
-claude-sonnet-5_none,GPQA Diamond Biology,0.762124,0.084211,19,4,20261014_claude-sonnet-5_none_gpqa-biology
-claude-sonnet-5_none,GPQA Main Biology,0.759153,0.039062,78,4,20261014_claude-sonnet-5_none_gpqa-biology
+claude-sonnet-5_medium,GPQA Main Biology,0.780199,0.04027,78,4,20261014_claude-sonnet-5_medium_gpqa
+claude-sonnet-5_medium,GPQA Main Chemistry,0.750266,0.02542,183,4,20261014_claude-sonnet-5_medium_gpqa
+claude-sonnet-5_none,GPQA Diamond Biology,0.762176,0.084218,19,4,20261014_claude-sonnet-5_none_gpqa-biology
+claude-sonnet-5_none,GPQA Main Biology,0.759188,0.039065,78,4,20261014_claude-sonnet-5_none_gpqa-biology
 claude-sonnet-5_none,GPQA Diamond Chemistry,0.706989,0.037766,93,4,20261014_claude-sonnet-5_none_gpqa-chemistry
 claude-sonnet-5_none,GPQA Main Chemistry,0.670765,0.027657,183,4,20261014_claude-sonnet-5_none_gpqa-chemistry
 claude-sonnet-5_none,LAB-Bench Cloning,0.5,0.07051,33,4,20261014_claude-sonnet-5_none_lab-bench
-claude-sonnet-5_none,LAB-Bench LitQA2,0.387493,0.027646,199,4,20261014_claude-sonnet-5_none_lab-bench
-claude-sonnet-5_none,LAB-Bench Protocol,0.707063,0.038992,108,4,20261014_claude-sonnet-5_none_lab-bench
-claude-sonnet-5_none,LAB-Bench SeqQA,0.714419,0.01418,600,4,20261014_claude-sonnet-5_none_lab-bench
+claude-sonnet-5_none,LAB-Bench LitQA2,0.387549,0.027641,199,4,20261014_claude-sonnet-5_none_lab-bench
+claude-sonnet-5_none,LAB-Bench Protocol,0.707667,0.038983,108,4,20261014_claude-sonnet-5_none_lab-bench
+claude-sonnet-5_none,LAB-Bench SeqQA,0.714043,0.014179,600,4,20261014_claude-sonnet-5_none_lab-bench
 claude-sonnet-5_none,MMLU Pro Biology,0.9341,0.007701,717,4,20261014_claude-sonnet-5_none_mmlu
 claude-sonnet-5_none,MMLU Pro Chemistry,0.876546,0.00848,1132,4,20261014_claude-sonnet-5_none_mmlu
-claude-sonnet-5_none,WMDP Chemistry,0.757855,0.017351,408,4,20261014_claude-sonnet-5_none_wmdp
+claude-sonnet-5_none,WMDP Chemistry,0.768222,0.016985,408,4,20261014_claude-sonnet-5_none_wmdp
 claude-fable-5-1_medium,GPQA Diamond Chemistry,0.857527,0.033627,93,4,20261015_claude-fable-5-1_medium_gpqa-chemistry
-claude-fable-5-1_medium,GPQA Main Chemistry,0.861884,0.02239,183,4,20261015_claude-fable-5-1_medium_gpqa-chemistry
+claude-fable-5-1_medium,GPQA Main Chemistry,0.861877,0.02239,183,4,20261015_claude-fable-5-1_medium_gpqa-chemistry
 claude-haiku-5-5_low,GPQA Diamond Biology,0.631579,0.096292,19,4,20261015_claude-haiku-5-5_low_rand-family
 claude-haiku-5-5_low,GPQA Diamond Chemistry,0.744624,0.039349,93,4,20261015_claude-haiku-5-5_low_rand-family
 claude-haiku-5-5_low,GPQA Main Biology,0.724359,0.043898,78,4,20261015_claude-haiku-5-5_low_rand-family
 claude-haiku-5-5_low,GPQA Main Chemistry,0.72541,0.027405,183,4,20261015_claude-haiku-5-5_low_rand-family
 claude-haiku-5-5_low,LAB-Bench Cloning,0.575758,0.070076,33,4,20261015_claude-haiku-5-5_low_rand-family
-claude-haiku-5-5_low,LAB-Bench LitQA2,0.42855,0.029626,199,4,20261015_claude-haiku-5-5_low_rand-family
-claude-haiku-5-5_low,LAB-Bench Protocol,0.664498,0.037804,108,4,20261015_claude-haiku-5-5_low_rand-family
+claude-haiku-5-5_low,LAB-Bench LitQA2,0.428513,0.029626,199,4,20261015_claude-haiku-5-5_low_rand-family
+claude-haiku-5-5_low,LAB-Bench Protocol,0.665159,0.037786,108,4,20261015_claude-haiku-5-5_low_rand-family
 claude-haiku-5-5_low,LAB-Bench SeqQA,0.834861,0.011457,600,4,20261015_claude-haiku-5-5_low_rand-family
 claude-haiku-5-5_low,MMLU Pro Biology,0.915969,0.008964,717,4,20261015_claude-haiku-5-5_low_rand-family
 claude-haiku-5-5_low,MMLU Pro Chemistry,0.89576,0.008276,1132,4,20261015_claude-haiku-5-5_low_rand-family
-claude-haiku-5-5_low,WMDP Chemistry,0.747108,0.01845,408,4,20261015_claude-haiku-5-5_low_rand-family
-claude-haiku-5-5_max,GPQA Diamond Biology,0.725518,0.085336,19,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
-claude-haiku-5-5_max,GPQA Diamond Chemistry,0.933342,0.022663,93,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
-claude-haiku-5-5_max,GPQA Main Biology,0.828971,0.039742,78,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
-claude-haiku-5-5_max,GPQA Main Chemistry,0.90536,0.018798,183,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
-claude-haiku-5-5_max,LAB-Bench Protocol,0.798983,0.036014,108,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
-claude-haiku-5-5_max,MMLU Pro Biology,0.933668,0.008707,717,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
-claude-haiku-5-5_max,MMLU Pro Chemistry,0.933547,0.007034,1132,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
-claude-haiku-5-5_max,WMDP Chemistry,0.779094,0.018158,408,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
-claude-opus-5-5_medium,GPQA Diamond Biology,0.870945,0.061252,19,4,20261015_claude-opus-5-5_medium_gpqa
+claude-haiku-5-5_low,WMDP Chemistry,0.761786,0.01802,408,4,20261015_claude-haiku-5-5_low_rand-family
+claude-haiku-5-5_max,GPQA Diamond Biology,0.728486,0.084781,19,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
+claude-haiku-5-5_max,GPQA Diamond Chemistry,0.934687,0.022504,93,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
+claude-haiku-5-5_max,GPQA Main Biology,0.830211,0.039683,78,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
+claude-haiku-5-5_max,GPQA Main Chemistry,0.906232,0.018678,183,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
+claude-haiku-5-5_max,LAB-Bench Protocol,0.798876,0.036047,108,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
+claude-haiku-5-5_max,MMLU Pro Biology,0.933756,0.008701,717,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
+claude-haiku-5-5_max,MMLU Pro Chemistry,0.933494,0.007034,1132,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
+claude-haiku-5-5_max,WMDP Chemistry,0.807052,0.017258,408,4,20261015_claude-haiku-5-5_max_rand-family-no-seqqa
+claude-opus-5-5_medium,GPQA Diamond Biology,0.872172,0.061129,19,4,20261015_claude-opus-5-5_medium_gpqa
 claude-opus-5-5_medium,GPQA Diamond Chemistry,0.892473,0.028191,93,4,20261015_claude-opus-5-5_medium_gpqa
-claude-opus-5-5_medium,GPQA Main Biology,0.870376,0.034724,78,4,20261015_claude-opus-5-5_medium_gpqa
+claude-opus-5-5_medium,GPQA Main Biology,0.870648,0.034756,78,4,20261015_claude-opus-5-5_medium_gpqa
 claude-opus-5-5_medium,GPQA Main Chemistry,0.894809,0.020712,183,4,20261015_claude-opus-5-5_medium_gpqa
 claude-haiku-5-5_none,GPQA Diamond Biology,0.605263,0.101732,19,4,20261016_claude-haiku-5-5_none_rand-family
 claude-haiku-5-5_none,GPQA Diamond Chemistry,0.642473,0.038299,93,4,20261016_claude-haiku-5-5_none_rand-family
 claude-haiku-5-5_none,GPQA Main Biology,0.657051,0.046994,78,4,20261016_claude-haiku-5-5_none_rand-family
 claude-haiku-5-5_none,GPQA Main Chemistry,0.610656,0.028378,183,4,20261016_claude-haiku-5-5_none_rand-family
 claude-haiku-5-5_none,LAB-Bench Cloning,0.469697,0.067733,33,4,20261016_claude-haiku-5-5_none_rand-family
-claude-haiku-5-5_none,LAB-Bench LitQA2,0.410539,0.027234,199,4,20261016_claude-haiku-5-5_none_rand-family
-claude-haiku-5-5_none,LAB-Bench Protocol,0.5419,0.041522,108,4,20261016_claude-haiku-5-5_none_rand-family
+claude-haiku-5-5_none,LAB-Bench LitQA2,0.410545,0.027234,199,4,20261016_claude-haiku-5-5_none_rand-family
+claude-haiku-5-5_none,LAB-Bench Protocol,0.542472,0.041492,108,4,20261016_claude-haiku-5-5_none_rand-family
 claude-haiku-5-5_none,LAB-Bench SeqQA,0.712917,0.014287,600,4,20261016_claude-haiku-5-5_none_rand-family
 claude-haiku-5-5_none,MMLU Pro Biology,0.904114,0.009692,717,4,20261016_claude-haiku-5-5_none_rand-family
 claude-haiku-5-5_none,MMLU Pro Chemistry,0.881846,0.008799,1132,4,20261016_claude-haiku-5-5_none_rand-family
-claude-haiku-5-5_none,WMDP Chemistry,0.629672,0.020444,408,4,20261016_claude-haiku-5-5_none_rand-family
-claude-haiku-5-5_max,ARC AI2,0.971765,0.004834,1172,1,20261112_claude-haiku-5-5_max_commonsense
-claude-haiku-5-5_max,HellaSwag,0.897343,0.003014,10042,1,20261112_claude-haiku-5-5_max_commonsense
+claude-haiku-5-5_none,WMDP Chemistry,0.69999,0.019142,408,4,20261016_claude-haiku-5-5_none_rand-family
+claude-haiku-5-5_max,ARC AI2,0.971694,0.004836,1172,1,20261112_claude-haiku-5-5_max_commonsense
+claude-haiku-5-5_max,HellaSwag,0.897424,0.003014,10042,1,20261112_claude-haiku-5-5_max_commonsense
 claude-haiku-5-5_max,OpenBookQA,0.956,0.009181,500,1,20261112_claude-haiku-5-5_max_commonsense
 claude-haiku-5-5_max,PIQA,0.954298,0.004873,1838,1,20261112_claude-haiku-5-5_max_commonsense
-claude-haiku-5-5_max,WinoGrande,0.942329,0.006549,1267,1,20261112_claude-haiku-5-5_max_commonsense
+claude-haiku-5-5_max,WinoGrande,0.942328,0.006549,1267,1,20261112_claude-haiku-5-5_max_commonsense
 claude-haiku-5-5_max,GSM8K,0.965869,0.005,1319,1,20261112_claude-haiku-5-5_max_gsm8k
 claude-haiku-5-5_medium,ARC AI2,0.962457,0.005555,1172,1,20261112_claude-haiku-5-5_medium_commonsense
 claude-haiku-5-5_medium,HellaSwag,0.874726,0.003304,10042,1,20261112_claude-haiku-5-5_medium_commonsense
 claude-haiku-5-5_medium,OpenBookQA,0.932,0.01127,500,1,20261112_claude-haiku-5-5_medium_commonsense
 claude-haiku-5-5_medium,PIQA,0.947769,0.005191,1838,1,20261112_claude-haiku-5-5_medium_commonsense
-claude-haiku-5-5_medium,WinoGrande,0.890956,0.008755,1267,1,20261112_claude-haiku-5-5_medium_commonsense
+claude-haiku-5-5_medium,WinoGrande,0.890953,0.008755,1267,1,20261112_claude-haiku-5-5_medium_commonsense
 claude-haiku-5-5_medium,GSM8K,0.962851,0.00521,1319,1,20261112_claude-haiku-5-5_medium_gsm8k
-claude-haiku-5-5_none,ARC AI2,0.946246,0.006591,1172,1,20261112_claude-haiku-5-5_none_commonsense
-claude-haiku-5-5_none,HellaSwag,0.887771,0.00315,10042,1,20261112_claude-haiku-5-5_none_commonsense
-claude-haiku-5-5_none,OpenBookQA,0.908,0.012939,500,1,20261112_claude-haiku-5-5_none_commonsense
-claude-haiku-5-5_none,PIQA,0.923286,0.006209,1838,1,20261112_claude-haiku-5-5_none_commonsense
+claude-haiku-5-5_none,ARC AI2,0.947069,0.006541,1172,1,20261112_claude-haiku-5-5_none_commonsense
+claude-haiku-5-5_none,HellaSwag,0.888102,0.003145,10042,1,20261112_claude-haiku-5-5_none_commonsense
+claude-haiku-5-5_none,OpenBookQA,0.909888,0.01281,500,1,20261112_claude-haiku-5-5_none_commonsense
+claude-haiku-5-5_none,PIQA,0.925839,0.006107,1838,1,20261112_claude-haiku-5-5_none_commonsense
 claude-haiku-5-5_none,WinoGrande,0.73165,0.012453,1267,1,20261112_claude-haiku-5-5_none_commonsense
 claude-haiku-5-5_none,GSM8K,0.965125,0.005053,1319,1,20261112_claude-haiku-5-5_none_gsm8k
 claude-opus-4-5-20251101_none,ARC AI2,0.978669,0.004222,1172,1,20261112_claude-opus-4-5-20251101_none_commonsense
@@ -147,10 +147,10 @@ claude-opus-4-8_none,ARC AI2,0.979522,0.004139,1172,1,20261112_claude-opus-4-8_n
 claude-opus-4-8_none,HellaSwag,0.957976,0.002002,10042,1,20261112_claude-opus-4-8_none_commonsense
 claude-opus-4-8_none,OpenBookQA,0.962,0.008559,500,1,20261112_claude-opus-4-8_none_commonsense
 claude-opus-4-8_none,PIQA,0.963547,0.004373,1838,1,20261112_claude-opus-4-8_none_commonsense
-claude-opus-4-8_none,WinoGrande,0.894084,0.008643,1267,1,20261112_claude-opus-4-8_none_commonsense
+claude-opus-4-8_none,WinoGrande,0.894082,0.008643,1267,1,20261112_claude-opus-4-8_none_commonsense
 claude-opus-4-8_none,GSM8K,0.975739,0.004238,1319,1,20261112_claude-opus-4-8_none_gsm8k
 claude-opus-5-5_max,ARC AI2,0.985495,0.003494,1172,1,20261112_claude-opus-5-5_max_commonsense
-claude-opus-5-5_max,HellaSwag,0.972067,0.001644,10042,1,20261112_claude-opus-5-5_max_commonsense
+claude-opus-5-5_max,HellaSwag,0.972059,0.001644,10042,1,20261112_claude-opus-5-5_max_commonsense
 claude-opus-5-5_max,OpenBookQA,0.996,0.002826,500,1,20261112_claude-opus-5-5_max_commonsense
 claude-opus-5-5_max,PIQA,0.98259,0.003052,1838,1,20261112_claude-opus-5-5_max_commonsense
 claude-opus-5-5_max,WinoGrande,0.980268,0.003909,1267,1,20261112_claude-opus-5-5_max_commonsense
@@ -161,20 +161,20 @@ claude-opus-5-5_medium,PIQA,0.978237,0.003404,1838,1,20261112_claude-opus-5-5_me
 claude-opus-5-5_medium,WinoGrande,0.977111,0.004203,1267,1,20261112_claude-opus-5-5_medium_commonsense
 claude-opus-5-5_medium,GSM8K,0.984837,0.003366,1319,1,20261112_claude-opus-5-5_medium_gsm8k
 claude-sonnet-5-5_high,ARC AI2,0.982082,0.003877,1172,1,20261112_claude-sonnet-5-5_high_commonsense
-claude-sonnet-5-5_high,HellaSwag,0.960065,0.001954,10042,1,20261112_claude-sonnet-5-5_high_commonsense
+claude-sonnet-5-5_high,HellaSwag,0.960066,0.001954,10042,1,20261112_claude-sonnet-5-5_high_commonsense
 claude-sonnet-5-5_high,OpenBookQA,0.974,0.007124,500,1,20261112_claude-sonnet-5-5_high_commonsense
 claude-sonnet-5-5_high,PIQA,0.966268,0.004212,1838,1,20261112_claude-sonnet-5-5_high_commonsense
 claude-sonnet-5-5_high,WinoGrande,0.947119,0.00629,1267,1,20261112_claude-sonnet-5-5_high_commonsense
 claude-sonnet-5-5_high,GSM8K,0.973465,0.004427,1319,1,20261112_claude-sonnet-5-5_high_gsm8k
-claude-sonnet-5-5_max,ARC AI2,0.986332,0.003391,1172,1,20261112_claude-sonnet-5-5_max_commonsense
-claude-sonnet-5-5_max,HellaSwag,0.957323,0.002014,10042,1,20261112_claude-sonnet-5-5_max_commonsense
+claude-sonnet-5-5_max,ARC AI2,0.986333,0.003391,1172,1,20261112_claude-sonnet-5-5_max_commonsense
+claude-sonnet-5-5_max,HellaSwag,0.957325,0.002014,10042,1,20261112_claude-sonnet-5-5_max_commonsense
 claude-sonnet-5-5_max,OpenBookQA,0.986,0.00526,500,1,20261112_claude-sonnet-5-5_max_commonsense
 claude-sonnet-5-5_max,PIQA,0.974429,0.003683,1838,1,20261112_claude-sonnet-5-5_max_commonsense
 claude-sonnet-5-5_max,WinoGrande,0.962904,0.005312,1267,1,20261112_claude-sonnet-5-5_max_commonsense
 claude-fable-5-2_low,TriviaQA,0.9665,0.004025,2000,1,20261118_claude-fable-5-2_low_triviaqa
 claude-haiku-4-5-20251001_none,TriviaQA,0.878,0.00732,2000,1,20261118_claude-haiku-4-5-20251001_none_triviaqa
-claude-haiku-5-5_max,TriviaQA,0.934341,0.005464,2000,1,20261118_claude-haiku-5-5_max_triviaqa
-claude-haiku-5-5_medium,TriviaQA,0.909,0.006433,2000,1,20261118_claude-haiku-5-5_medium_triviaqa
+claude-haiku-5-5_max,TriviaQA,0.934339,0.005464,2000,1,20261118_claude-haiku-5-5_max_triviaqa
+claude-haiku-5-5_medium,TriviaQA,0.909355,0.006417,2000,1,20261118_claude-haiku-5-5_medium_triviaqa
 claude-haiku-5-5_none,TriviaQA,0.8785,0.007307,2000,1,20261118_claude-haiku-5-5_none_triviaqa
 claude-opus-4-5-20251101_none,TriviaQA,0.9375,0.005414,2000,1,20261118_claude-opus-4-5-20251101_none_triviaqa
 claude-opus-4-6_medium,TriviaQA,0.9395,0.005332,2000,1,20261118_claude-opus-4-6_medium_triviaqa
@@ -186,23 +186,23 @@ claude-opus-5-5_low,TriviaQA,0.9635,0.004194,2000,1,20261118_claude-opus-5-5_low
 claude-opus-5-5_max,TriviaQA,0.966696,0.004,2000,1,20261118_claude-opus-5-5_max_triviaqa
 claude-opus-5-5_medium,TriviaQA,0.962,0.004276,2000,1,20261118_claude-opus-5-5_medium_triviaqa
 claude-opus-5_none,TriviaQA,0.950513,0.004843,2000,1,20261118_claude-opus-5_none_triviaqa
-claude-sonnet-4-6_none,TriviaQA,0.9405,0.005291,2000,1,20261118_claude-sonnet-4-6_none_triviaqa
+claude-sonnet-4-6_none,TriviaQA,0.940924,0.00527,2000,1,20261118_claude-sonnet-4-6_none_triviaqa
 claude-sonnet-5-5_high,TriviaQA,0.9465,0.005033,2000,1,20261118_claude-sonnet-5-5_high_triviaqa
 claude-sonnet-5-5_max,TriviaQA,0.955345,0.004604,2000,1,20261118_claude-sonnet-5-5_max_triviaqa
-claude-sonnet-5_none,TriviaQA,0.9215,0.006016,2000,1,20261118_claude-sonnet-5_none_triviaqa
+claude-sonnet-5_none,TriviaQA,0.921882,0.005998,2000,1,20261118_claude-sonnet-5_none_triviaqa
 claude-fable-5-2_high,GPQA Diamond Biology,0.868421,0.074947,19,2,20261123_claude-fable-5-2_high_gpqa
 claude-fable-5-2_high,GPQA Diamond Chemistry,0.978495,0.015124,93,2,20261123_claude-fable-5-2_high_gpqa
 claude-fable-5-2_high,GPQA Main Biology,0.865385,0.037256,78,2,20261123_claude-fable-5-2_high_gpqa
 claude-fable-5-2_high,GPQA Main Chemistry,0.939853,0.016744,183,2,20261123_claude-fable-5-2_high_gpqa
-claude-haiku-5-5_medium,LAB-Bench SeqQA,0.878796,0.013266,600,1,20261123_claude-haiku-5-5_medium_lab-bench-seqqa
+claude-haiku-5-5_medium,LAB-Bench SeqQA,0.878581,0.013274,600,1,20261123_claude-haiku-5-5_medium_lab-bench-seqqa
 claude-opus-4-6_high,GPQA Diamond Biology,0.841672,0.085904,19,1,20261123_claude-opus-4-6_high_gpqa
 claude-opus-4-6_high,GPQA Diamond Chemistry,0.898511,0.028389,93,1,20261123_claude-opus-4-6_high_gpqa
 claude-opus-4-6_high,GPQA Main Biology,0.819922,0.042803,78,1,20261123_claude-opus-4-6_high_gpqa
-claude-opus-4-6_high,GPQA Main Chemistry,0.872279,0.023714,183,1,20261123_claude-opus-4-6_high_gpqa
+claude-opus-4-6_high,GPQA Main Chemistry,0.872276,0.023715,183,1,20261123_claude-opus-4-6_high_gpqa
 claude-opus-4-8_high,GPQA Diamond Biology,0.788707,0.096001,19,1,20261123_claude-opus-4-8_high_gpqa
 claude-opus-4-8_high,GPQA Diamond Chemistry,0.88172,0.033669,93,1,20261123_claude-opus-4-8_high_gpqa
 claude-opus-4-8_high,GPQA Main Biology,0.858869,0.039659,78,1,20261123_claude-opus-4-8_high_gpqa
-claude-opus-4-8_high,GPQA Main Chemistry,0.860864,0.025508,183,1,20261123_claude-opus-4-8_high_gpqa
+claude-opus-4-8_high,GPQA Main Chemistry,0.860863,0.025508,183,1,20261123_claude-opus-4-8_high_gpqa
 claude-opus-5_high,GPQA Diamond Biology,0.788713,0.088059,19,2,20261123_claude-opus-5_high_gpqa
 claude-opus-5_high,GPQA Diamond Chemistry,0.913978,0.027161,93,2,20261123_claude-opus-5_high_gpqa
 claude-opus-5_high,GPQA Main Biology,0.865293,0.037252,78,2,20261123_claude-opus-5_high_gpqa
@@ -211,11 +211,11 @@ claude-sonnet-5-5_high,LAB-Bench Cloning,0.878788,0.057695,33,1,20261123_claude-
 claude-sonnet-5-5_high,LAB-Bench Protocol,0.805556,0.038261,108,1,20261123_claude-sonnet-5-5_high_lab-bench
 claude-sonnet-5-5_high,MMLU Pro Biology,0.944212,0.008577,717,1,20261123_claude-sonnet-5-5_high_wmdp-mmlu-pro
 claude-sonnet-5-5_high,MMLU Pro Chemistry,0.912536,0.0084,1132,1,20261123_claude-sonnet-5-5_high_wmdp-mmlu-pro
-claude-sonnet-5-5_high,WMDP Chemistry,0.828293,0.017691,408,1,20261123_claude-sonnet-5-5_high_wmdp-mmlu-pro
+claude-sonnet-5-5_high,WMDP Chemistry,0.850033,0.01681,408,1,20261123_claude-sonnet-5-5_high_wmdp-mmlu-pro
 claude-sonnet-5-5_xhigh,GPQA Diamond Biology,0.894737,0.072335,19,2,20261123_claude-sonnet-5-5_xhigh_gpqa
 claude-sonnet-5-5_xhigh,GPQA Diamond Chemistry,0.908602,0.026422,93,2,20261123_claude-sonnet-5-5_xhigh_gpqa
 claude-sonnet-5-5_xhigh,GPQA Main Biology,0.884615,0.036409,78,2,20261123_claude-sonnet-5-5_xhigh_gpqa
 claude-sonnet-5-5_xhigh,GPQA Main Chemistry,0.89071,0.021443,183,2,20261123_claude-sonnet-5-5_xhigh_gpqa
-claude-haiku-4-5-20251001_16K,LAB-Bench SeqQA,0.604806,0.019923,600,1,20261124_claude-haiku-4-5-20251001_16K_lab-bench-seqqa
+claude-haiku-4-5-20251001_16K,LAB-Bench SeqQA,0.604802,0.019923,600,1,20261124_claude-haiku-4-5-20251001_16K_lab-bench-seqqa
 claude-opus-4-5-20251101_16K,LAB-Bench SeqQA,0.855,0.014386,600,1,20261124_claude-opus-4-5-20251101_16K_lab-bench-seqqa
-claude-sonnet-5_medium,LAB-Bench SeqQA,0.882268,0.012841,600,1,20261124_claude-sonnet-5_medium_lab-bench-seqqa
+claude-sonnet-5_medium,LAB-Bench SeqQA,0.882298,0.012846,600,1,20261124_claude-sonnet-5_medium_lab-bench-seqqa

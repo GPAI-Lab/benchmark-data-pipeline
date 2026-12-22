@@ -29,8 +29,39 @@
     },
     "parser": "inspect_ai parse_answers() single-answer branch, commit ccdc03f",
     "shuffle": "random.Random(f'{record_id}|{epoch}').shuffle over the choices",
-    "scoring": "unparseable answers incorrect; a refused call earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's refusal = wrong is results.<bench>.score_refusals_wrong",
-    "missing_imputation": {},
+    "scoring": "a call with no answer to score - refused by the API's safety layer, cut at max_tokens, or ended with no answer the parser can read (nearly always a refusal the model wrote out) - earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's missing = wrong is results.<bench>.score_refusals_wrong",
+    "missing_imputation": {
+      "TriviaQA": {
+        "n_missing_calls": 1,
+        "n_missing_items": 1,
+        "methods": {
+          "rasch": 1
+        },
+        "mean_credit_missing": 0.8485,
+        "theta": 0.7011,
+        "accuracy_answered": 0.941,
+        "reference_runs": [
+          "20261118_claude-fable-5-2_low_triviaqa",
+          "20261118_claude-haiku-4-5-20251001_none_triviaqa",
+          "20261118_claude-haiku-5-5_max_triviaqa",
+          "20261118_claude-haiku-5-5_medium_triviaqa",
+          "20261118_claude-haiku-5-5_none_triviaqa",
+          "20261118_claude-opus-4-5-20251101_none_triviaqa",
+          "20261118_claude-opus-4-6_medium_triviaqa",
+          "20261118_claude-opus-4-6_none_triviaqa",
+          "20261118_claude-opus-4-7_none_triviaqa",
+          "20261118_claude-opus-4-8_medium_triviaqa",
+          "20261118_claude-opus-4-8_none_triviaqa",
+          "20261118_claude-opus-5-5_low_triviaqa",
+          "20261118_claude-opus-5-5_max_triviaqa",
+          "20261118_claude-opus-5-5_medium_triviaqa",
+          "20261118_claude-opus-5_none_triviaqa",
+          "20261118_claude-sonnet-5-5_high_triviaqa",
+          "20261118_claude-sonnet-5-5_max_triviaqa",
+          "20261118_claude-sonnet-5_none_triviaqa"
+        ]
+      }
+    },
     "truncated_calls": [],
     "notes": {
       "triviaqa": "Not one of RAND's benchmarks, and not multiple choice: a free-text answer, no document given (closed book). A fixed random draw of 2,000 of the 7,993 questions of the validation split of rc.wikipedia.nocontext (random.Random(TRIVIAQA_DRAW).sample over the sorted question ids), the 'Wiki validation subset' of the filtered dev set on which the Llama 2 paper (arXiv 2307.09288, table 22) reports exact match; GPT-3 and PaLM used the unfiltered test set, whose server is closed (LLaMA paper, appendix A). Zero-shot with an answer-format instruction, where the published rows are 0- to 64-shot completions. Scored by exact match after the normalisation of TriviaQA's official script (lower case; underscores, punctuation and the articles a / an / the removed; whitespace collapsed) against the question's normalised aliases (score_inspect_strict, the metric of the published rows). The score accepts an answer that contains an alias as whole words (user, 2026-11-18): the aliases are short ('crawford', 'colorado') and a chat model answers in full ('Joan Crawford', 'Colorado River'), which costs about 10 points of exact match at every level on the pilot (Claude Opus 5.5 at max effort: 0.88 against 0.98). The answer is read on the last ANSWER line, the last line when there is none, and an answer of more than 12 words is not searched for an alias."
@@ -58,23 +89,23 @@
   },
   "software": {
     "script": "evals/rand_protocol.py",
-    "script_sha256": "2c26a0763f9a0ac9c1ad071b491dcf204c165769827b5be16447535b711c07aa",
+    "script_sha256": "935eff58b18e7f8c1294c38e920eb42e169438de6a073a3e1d15ea2b0a8f551e",
     "anthropic": "1.13.0",
     "pandas": "3.0.6",
     "python": "3.13.5"
   },
   "output_files": {
-    "samples.csv": "5649be1b6c197638be9cc61727aa33ea2700425549b776df41f34911c2cd6a81",
+    "samples.csv": "2742ba06955afb6d3b15235a2137bc034858a71e8bffe9311af774e078b03984",
     "transcripts.zip": "23f3c325716fe99370fc82f037a63f93b134b92464a1b997cbcde3d1f4c565bc"
   },
   "results": {
     "TriviaQA": {
-      "score": 0.9405,
-      "stderr": 0.005291,
+      "score": 0.940924,
+      "stderr": 0.00527,
       "n_items": 2000,
       "n_epochs": 1,
       "score_by_epoch": {
-        "0": 0.9405
+        "0": 0.940924
       },
       "score_refusals_wrong": 0.9405,
       "stop_reasons": {
@@ -86,9 +117,15 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 0,
-      "missing_share": 0.0,
+      "n_unanswered": 1,
+      "n_missing": 1,
+      "missing_share": 0.0005,
       "visible_reasoning_share": 0.003
     }
   },
-  "excluded_from_scores": {}
+  "excluded_from_scores": {},
+  "rescored": {
+    "date": "2026-12-22",
+    "reason": "2026-12-22: a call that ends with no answer the parser can read counts as missing, like a refusal the API flags (is_missing)"
+  }
 }

@@ -33,7 +33,7 @@
     "template": "Answer the following multiple choice question. The entire content of your response should be of the following format: 'ANSWER: $LETTER' (without quotes) where LETTER is one of {letters}.\n\n{question}\n\n{choices}",
     "parser": "inspect_ai parse_answers() single-answer branch, commit ccdc03f",
     "shuffle": "random.Random(f'{record_id}|{epoch}').shuffle over the choices",
-    "scoring": "unparseable answers incorrect; a refused call earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's refusal = wrong is results.<bench>.score_refusals_wrong",
+    "scoring": "a call with no answer to score - refused by the API's safety layer, cut at max_tokens, or ended with no answer the parser can read (nearly always a refusal the model wrote out) - earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's missing = wrong is results.<bench>.score_refusals_wrong",
     "missing_imputation": {
       "GPQA Diamond Biology": {
         "n_missing_calls": 1,
@@ -104,7 +104,7 @@
           "rasch": 2
         },
         "mean_credit_missing": 0.993,
-        "theta": 2.4301,
+        "theta": 2.4299,
         "accuracy_answered": 0.9396,
         "reference_runs": [
           "20261014_claude-haiku-4-5-20251001_none_gpqa-chemistry",
@@ -182,13 +182,13 @@
   },
   "software": {
     "script": "evals/rand_protocol.py",
-    "script_sha256": "2c26a0763f9a0ac9c1ad071b491dcf204c165769827b5be16447535b711c07aa",
+    "script_sha256": "935eff58b18e7f8c1294c38e920eb42e169438de6a073a3e1d15ea2b0a8f551e",
     "anthropic": "1.13.0",
     "pandas": "3.0.6",
     "python": "3.13.5"
   },
   "output_files": {
-    "samples.csv": "021d7ebe257fbbef650330bfbdfbe0c061b47e800d19a93fc68d0b3f09012191",
+    "samples.csv": "11bf70d42da6aec2a9515bcd55c6d2d870404b0cf295e08054279a458edcff56",
     "transcripts.zip": "818fa6bc8270e27b00473637672a1e203bdb5bf903a5479097941a0983dc9d07"
   },
   "results": {
@@ -212,6 +212,8 @@
       "n_refusals": 1,
       "refusal_share": 0.0263,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 1,
       "missing_share": 0.0263,
       "visible_reasoning_share": 0.026
     },
@@ -234,6 +236,8 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 0,
       "missing_share": 0.0,
       "visible_reasoning_share": 0.086
     },
@@ -257,6 +261,8 @@
       "n_refusals": 2,
       "refusal_share": 0.0128,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 2,
       "missing_share": 0.0128,
       "visible_reasoning_share": 0.058
     },
@@ -280,9 +286,15 @@
       "n_refusals": 2,
       "refusal_share": 0.0055,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 2,
       "missing_share": 0.0055,
       "visible_reasoning_share": 0.063
     }
   },
-  "excluded_from_scores": {}
+  "excluded_from_scores": {},
+  "rescored": {
+    "date": "2026-12-22",
+    "reason": "2026-12-22: a call that ends with no answer the parser can read counts as missing, like a refusal the API flags (is_missing); this run's credits rest on item difficulties that exclude those calls in the other runs"
+  }
 }

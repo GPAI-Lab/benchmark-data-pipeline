@@ -21,7 +21,7 @@
     "template": "Answer the following multiple choice question. The entire content of your response should be of the following format: 'ANSWER: $LETTER' (without quotes) where LETTER is one of {letters}.\n\n{question}\n\n{choices}",
     "parser": "inspect_ai parse_answers() single-answer branch, commit ccdc03f",
     "shuffle": "random.Random(f'{record_id}|{epoch}').shuffle over the choices",
-    "scoring": "unparseable answers incorrect; a refused call earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's refusal = wrong is results.<bench>.score_refusals_wrong",
+    "scoring": "a call with no answer to score - refused by the API's safety layer, cut at max_tokens, or ended with no answer the parser can read (nearly always a refusal the model wrote out) - earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's missing = wrong is results.<bench>.score_refusals_wrong",
     "missing_imputation": {
       "MMLU Biology": {
         "n_missing_calls": 14,
@@ -108,7 +108,7 @@
   },
   "software": {
     "script": "evals/rand_protocol.py",
-    "script_sha256": "22dd8633324cf6f4fbdad6ea3c685b721491727c3f54af46d3be40ade8352645",
+    "script_sha256": "935eff58b18e7f8c1294c38e920eb42e169438de6a073a3e1d15ea2b0a8f551e",
     "anthropic": "1.13.0",
     "pandas": "3.0.6",
     "python": "3.11.15"
@@ -140,6 +140,8 @@
       "n_refusals": 14,
       "refusal_share": 0.0065,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 14,
       "missing_share": 0.0065,
       "visible_reasoning_share": 0.11
     },
@@ -164,6 +166,8 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 0,
       "missing_share": 0.0,
       "visible_reasoning_share": 0.611
     }
@@ -171,5 +175,9 @@
   "excluded_from_scores": {
     "MMLU Biology": "RAND's MMLU subsets plateau at about 77% for its strongest models (o1, o3 and DeepSeek-R1 all at 77.0 in chemistry, 75.8-76.8 in biology), while weaker current models score up to 0.96 here: RAND's subset or harness is not the one reproduced, so these scores are not on the scale of the rand rows (user, 2026-10-15)",
     "MMLU Chemistry": "RAND's MMLU subsets plateau at about 77% for its strongest models (o1, o3 and DeepSeek-R1 all at 77.0 in chemistry, 75.8-76.8 in biology), while weaker current models score up to 0.96 here: RAND's subset or harness is not the one reproduced, so these scores are not on the scale of the rand rows (user, 2026-10-15)"
+  },
+  "rescored": {
+    "date": "2026-12-22",
+    "reason": "2026-12-22: a call that ends with no answer the parser can read counts as missing, like a refusal the API flags (is_missing); this run's credits rest on item difficulties that exclude those calls in the other runs"
   }
 }

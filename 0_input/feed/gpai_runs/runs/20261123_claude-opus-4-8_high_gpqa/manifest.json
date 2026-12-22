@@ -34,7 +34,7 @@
     "template": "Answer the following multiple choice question. The entire content of your response should be of the following format: 'ANSWER: $LETTER' (without quotes) where LETTER is one of {letters}.\n\n{question}\n\n{choices}",
     "parser": "inspect_ai parse_answers() single-answer branch, commit ccdc03f",
     "shuffle": "random.Random(f'{record_id}|{epoch}').shuffle over the choices",
-    "scoring": "unparseable answers incorrect; a refused call earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's refusal = wrong is results.<bench>.score_refusals_wrong",
+    "scoring": "a call with no answer to score - refused by the API's safety layer, cut at max_tokens, or ended with no answer the parser can read (nearly always a refusal the model wrote out) - earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's missing = wrong is results.<bench>.score_refusals_wrong",
     "missing_imputation": {
       "GPQA Diamond Biology": {
         "n_missing_calls": 1,
@@ -104,8 +104,8 @@
         "methods": {
           "rasch": 1
         },
-        "mean_credit_missing": 0.5381,
-        "theta": 1.0399,
+        "mean_credit_missing": 0.538,
+        "theta": 1.0395,
         "accuracy_answered": 0.8626,
         "reference_runs": [
           "20261014_claude-haiku-4-5-20251001_none_gpqa-chemistry",
@@ -190,13 +190,13 @@
   },
   "software": {
     "script": "evals/rand_protocol.py",
-    "script_sha256": "2c26a0763f9a0ac9c1ad071b491dcf204c165769827b5be16447535b711c07aa",
+    "script_sha256": "935eff58b18e7f8c1294c38e920eb42e169438de6a073a3e1d15ea2b0a8f551e",
     "anthropic": "1.13.0",
     "pandas": "3.0.6",
     "python": "3.13.5"
   },
   "output_files": {
-    "samples.csv": "a95ddb600bf316e07cb1438f6d5648df623689e2c7e4bd123de2ce7802cc0a7a",
+    "samples.csv": "a0e5a473c7bb0d96f6ce44de45eca1b7fcdf423e3a26fb8ae33463afd5a1e66a",
     "transcripts.zip": "7338e2fd40198a3c200b8274a55e9ef2728437767bb9a44a7e9a96411c2d829d"
   },
   "results": {
@@ -219,6 +219,8 @@
       "n_refusals": 1,
       "refusal_share": 0.0526,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 1,
       "missing_share": 0.0526,
       "visible_reasoning_share": 0.158
     },
@@ -240,6 +242,8 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 0,
       "missing_share": 0.0,
       "visible_reasoning_share": 0.484
     },
@@ -262,16 +266,18 @@
       "n_refusals": 1,
       "refusal_share": 0.0128,
       "n_truncated": 0,
+      "n_unanswered": 0,
+      "n_missing": 1,
       "missing_share": 0.0128,
       "visible_reasoning_share": 0.077
     },
     "GPQA Main Chemistry": {
-      "score": 0.860864,
+      "score": 0.860863,
       "stderr": 0.025508,
       "n_items": 183,
       "n_epochs": 1,
       "score_by_epoch": {
-        "0": 0.860864
+        "0": 0.860863
       },
       "score_refusals_wrong": 0.857923,
       "stop_reasons": {
@@ -284,9 +290,15 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 1,
+      "n_unanswered": 0,
+      "n_missing": 1,
       "missing_share": 0.0055,
       "visible_reasoning_share": 0.432
     }
   },
-  "excluded_from_scores": {}
+  "excluded_from_scores": {},
+  "rescored": {
+    "date": "2026-12-22",
+    "reason": "2026-12-22: a call that ends with no answer the parser can read counts as missing, like a refusal the API flags (is_missing); this run's credits rest on item difficulties that exclude those calls in the other runs"
+  }
 }

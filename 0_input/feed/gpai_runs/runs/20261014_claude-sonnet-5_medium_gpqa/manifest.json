@@ -30,7 +30,7 @@
     "template": "Answer the following multiple choice question. The entire content of your response should be of the following format: 'ANSWER: $LETTER' (without quotes) where LETTER is one of {letters}.\n\n{question}\n\n{choices}",
     "parser": "inspect_ai parse_answers() single-answer branch, commit ccdc03f",
     "shuffle": "random.Random(f'{record_id}|{epoch}').shuffle over the choices",
-    "scoring": "unparseable answers incorrect; a refused call earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's refusal = wrong is results.<bench>.score_refusals_wrong",
+    "scoring": "a call with no answer to score - refused by the API's safety layer, cut at max_tokens, or ended with no answer the parser can read (nearly always a refusal the model wrote out) - earns the credit the model is expected to earn on that question (impute_missing: its own score on the question in other epochs, else a Rasch model, item difficulties from the other published runs); score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n_items), imputation uncertainty not included. RAND's missing = wrong is results.<bench>.score_refusals_wrong",
     "missing_imputation": {
       "GPQA Diamond Biology": {
         "n_missing_calls": 9,
@@ -39,8 +39,8 @@
           "rasch": 8,
           "own": 1
         },
-        "mean_credit_missing": 0.8623,
-        "theta": 1.3649,
+        "mean_credit_missing": 0.8547,
+        "theta": 1.1384,
         "accuracy_answered": 0.8507,
         "reference_runs": [
           "20261014_claude-haiku-4-5-20251001_none_gpqa-biology",
@@ -56,7 +56,12 @@
           "20261015_claude-haiku-5-5_low_rand-family",
           "20261015_claude-haiku-5-5_max_rand-family-no-seqqa",
           "20261015_claude-opus-5-5_medium_gpqa",
-          "20261016_claude-haiku-5-5_none_rand-family"
+          "20261016_claude-haiku-5-5_none_rand-family",
+          "20261123_claude-fable-5-2_high_gpqa",
+          "20261123_claude-opus-4-6_high_gpqa",
+          "20261123_claude-opus-4-8_high_gpqa",
+          "20261123_claude-opus-5_high_gpqa",
+          "20261123_claude-sonnet-5-5_xhigh_gpqa"
         ]
       },
       "GPQA Diamond Chemistry": {
@@ -83,7 +88,12 @@
           "20261015_claude-haiku-5-5_low_rand-family",
           "20261015_claude-haiku-5-5_max_rand-family-no-seqqa",
           "20261015_claude-opus-5-5_medium_gpqa",
-          "20261016_claude-haiku-5-5_none_rand-family"
+          "20261016_claude-haiku-5-5_none_rand-family",
+          "20261123_claude-fable-5-2_high_gpqa",
+          "20261123_claude-opus-4-6_high_gpqa",
+          "20261123_claude-opus-4-8_high_gpqa",
+          "20261123_claude-opus-5_high_gpqa",
+          "20261123_claude-sonnet-5-5_xhigh_gpqa"
         ]
       },
       "GPQA Main Biology": {
@@ -93,8 +103,8 @@
           "rasch": 8,
           "own": 2
         },
-        "mean_credit_missing": 0.7374,
-        "theta": 0.0391,
+        "mean_credit_missing": 0.7422,
+        "theta": -0.0982,
         "accuracy_answered": 0.7815,
         "reference_runs": [
           "20261014_claude-haiku-4-5-20251001_none_gpqa-biology",
@@ -110,7 +120,12 @@
           "20261015_claude-haiku-5-5_low_rand-family",
           "20261015_claude-haiku-5-5_max_rand-family-no-seqqa",
           "20261015_claude-opus-5-5_medium_gpqa",
-          "20261016_claude-haiku-5-5_none_rand-family"
+          "20261016_claude-haiku-5-5_none_rand-family",
+          "20261123_claude-fable-5-2_high_gpqa",
+          "20261123_claude-opus-4-6_high_gpqa",
+          "20261123_claude-opus-4-8_high_gpqa",
+          "20261123_claude-opus-5_high_gpqa",
+          "20261123_claude-sonnet-5-5_xhigh_gpqa"
         ]
       },
       "GPQA Main Chemistry": {
@@ -120,8 +135,8 @@
           "own": 4,
           "rasch": 12
         },
-        "mean_credit_missing": 0.3619,
-        "theta": 0.1172,
+        "mean_credit_missing": 0.3872,
+        "theta": -0.0306,
         "accuracy_answered": 0.7584,
         "reference_runs": [
           "20261014_claude-haiku-4-5-20251001_none_gpqa-chemistry",
@@ -138,7 +153,12 @@
           "20261015_claude-haiku-5-5_low_rand-family",
           "20261015_claude-haiku-5-5_max_rand-family-no-seqqa",
           "20261015_claude-opus-5-5_medium_gpqa",
-          "20261016_claude-haiku-5-5_none_rand-family"
+          "20261016_claude-haiku-5-5_none_rand-family",
+          "20261123_claude-fable-5-2_high_gpqa",
+          "20261123_claude-opus-4-6_high_gpqa",
+          "20261123_claude-opus-4-8_high_gpqa",
+          "20261123_claude-opus-5_high_gpqa",
+          "20261123_claude-sonnet-5-5_xhigh_gpqa"
         ]
       }
     },
@@ -345,26 +365,26 @@
   },
   "software": {
     "script": "evals/rand_protocol.py",
-    "script_sha256": "22dd8633324cf6f4fbdad6ea3c685b721491727c3f54af46d3be40ade8352645",
+    "script_sha256": "935eff58b18e7f8c1294c38e920eb42e169438de6a073a3e1d15ea2b0a8f551e",
     "anthropic": "1.13.0",
     "pandas": "3.0.6",
     "python": "3.11.15"
   },
   "output_files": {
-    "samples.csv": "ac6ec4547ac30ed57464290ebe62e2205978991ae325eb5a51b39775ed9f6b66",
+    "samples.csv": "4d33ca160b3ca658d57a81e98bc95cd93da8b7f4fa7c135cf6961a5fb347b22b",
     "transcripts.zip": "04f3ed569a57b14a1c7ffe868dfbaf48f20308adef2052c8999eeb2d57f02e97"
   },
   "results": {
     "GPQA Diamond Biology": {
-      "score": 0.852109,
-      "stderr": 0.07505,
+      "score": 0.851215,
+      "stderr": 0.075156,
       "n_items": 19,
       "n_epochs": 4,
       "score_by_epoch": {
-        "0": 0.825793,
-        "1": 0.878425,
-        "2": 0.878425,
-        "3": 0.825793
+        "0": 0.824899,
+        "1": 0.877531,
+        "2": 0.877531,
+        "3": 0.824899
       },
       "score_refusals_wrong": 0.75,
       "stop_reasons": {
@@ -378,6 +398,8 @@
       "n_refusals": 5,
       "refusal_share": 0.0658,
       "n_truncated": 4,
+      "n_unanswered": 0,
+      "n_missing": 9,
       "missing_share": 0.1184,
       "visible_reasoning_share": 0.145
     },
@@ -403,19 +425,21 @@
       "n_refusals": 0,
       "refusal_share": 0.0,
       "n_truncated": 2,
+      "n_unanswered": 0,
+      "n_missing": 2,
       "missing_share": 0.0054,
       "visible_reasoning_share": 0.051
     },
     "GPQA Main Biology": {
-      "score": 0.780045,
-      "stderr": 0.040284,
+      "score": 0.780199,
+      "stderr": 0.04027,
       "n_items": 78,
       "n_epochs": 4,
       "score_by_epoch": {
-        "0": 0.799276,
-        "1": 0.747994,
-        "2": 0.786455,
-        "3": 0.786455
+        "0": 0.79943,
+        "1": 0.748148,
+        "2": 0.78661,
+        "3": 0.78661
       },
       "score_refusals_wrong": 0.75641,
       "stop_reasons": {
@@ -429,19 +453,21 @@
       "n_refusals": 6,
       "refusal_share": 0.0192,
       "n_truncated": 4,
+      "n_unanswered": 0,
+      "n_missing": 10,
       "missing_share": 0.0321,
       "visible_reasoning_share": 0.038
     },
     "GPQA Main Chemistry": {
-      "score": 0.749713,
-      "stderr": 0.02547,
+      "score": 0.750266,
+      "stderr": 0.02542,
       "n_items": 183,
       "n_epochs": 4,
       "score_by_epoch": {
-        "0": 0.744248,
-        "1": 0.760642,
-        "2": 0.766106,
-        "3": 0.727855
+        "0": 0.744802,
+        "1": 0.761195,
+        "2": 0.76666,
+        "3": 0.728408
       },
       "score_refusals_wrong": 0.741803,
       "stop_reasons": {
@@ -455,9 +481,15 @@
       "n_refusals": 1,
       "refusal_share": 0.0014,
       "n_truncated": 15,
+      "n_unanswered": 0,
+      "n_missing": 16,
       "missing_share": 0.0219,
       "visible_reasoning_share": 0.085
     }
   },
-  "excluded_from_scores": {}
+  "excluded_from_scores": {},
+  "rescored": {
+    "date": "2026-12-22",
+    "reason": "2026-12-22: a call that ends with no answer the parser can read counts as missing, like a refusal the API flags (is_missing); this run's credits rest on item difficulties that exclude those calls in the other runs"
+  }
 }

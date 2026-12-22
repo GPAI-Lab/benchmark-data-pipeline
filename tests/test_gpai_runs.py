@@ -13,20 +13,27 @@ SCORES = pandas.read_csv(FEED / "scores.csv", dtype={"run_id": str})
 RUN_IDS = sorted(SCORES["run_id"].unique())
 
 
+def missing_calls(samples):
+    """Calls with no answer to score, as evals/rand_protocol.py counts them: the API's safety
+    layer flagged the call, its answer was cut at max_tokens, or it ended with no answer the
+    parser could read (user, 2026-12-22; nearly always a refusal the model wrote out)."""
+    return samples["stop_reason"].isin(["refusal", "max_tokens"]) | samples["answer"].isna()
+
+
 @pytest.mark.parametrize("run_id", RUN_IDS)
 def test_scores_are_the_samples_summary(run_id):
     """score = mean credit over questions and epochs; stderr = sd of per-question means / sqrt(n).
 
-    The credit of an answer is its correctness; a call without an answer (refused, or cut at
-    max_tokens) is not scored and carries the expected credit the run's imputation gave it."""
+    The credit of an answer is its correctness; a call without an answer is not scored and
+    carries the expected credit the run's imputation gave it (missing_calls)."""
     samples = pandas.read_csv(FEED / "runs" / run_id / "samples.csv")
-    missing = samples["stop_reason"].isin(["refusal", "max_tokens"])  # no answer to score
+    missing = missing_calls(samples)
     assert (samples.loc[~missing, "credit"] == samples.loc[~missing, "correct"]).all()
     assert (~samples.loc[missing, "correct"]).all()
     assert samples.loc[missing, "credit"].between(0, 1).all()
     for row in SCORES[SCORES["run_id"] == run_id].itertuples():
         s = samples[samples["subset"] == row.benchmark]
-        assert s["stop_reason"].isin(["refusal", "max_tokens"]).mean() <= 0.30
+        assert missing_calls(s).mean() <= 0.30
         per_item = s.groupby("record_id")["credit"].mean()
         assert len(per_item) == row.n_items
         assert s["epoch"].nunique() == row.n_epochs
@@ -64,7 +71,7 @@ def test_missing_calls_say_how_they_were_imputed(run_id):
     """A missing call is imputed from the run's own finished epochs of the question when there
     are some (`own`, their mean score), else by the Rasch model (`rasch`)."""
     samples = pandas.read_csv(FEED / "runs" / run_id / "samples.csv")
-    missing = samples["stop_reason"].isin(["refusal", "max_tokens"])
+    missing = missing_calls(samples)
     assert samples.loc[~missing, "imputation"].isna().all()
     assert samples.loc[missing, "imputation"].isin(["own", "rasch"]).all()
     answered = samples[~missing]

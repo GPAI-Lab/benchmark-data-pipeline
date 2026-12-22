@@ -106,13 +106,16 @@ MMLU-Pro tasks, whose current versions read the test split only and cap answers 
 without chain of thought; the appendix-D template is used for them too.
 
 **Calls without an answer: refusals and cut answers.** The API's safety layer can decline a
-question (`stop_reason: refusal`, with a category), and a long reasoning can run into the
-`max_tokens` budget (`stop_reason: max_tokens`). Neither is an answer, so neither is scored wrong
-(user, 2026-10-15, for cut answers: a budget is a measurement setting, not the model's
-capability). Refusals depend on the question, not on the draw (Claude Sonnet 5 refuses 95% of
+question (`stop_reason: refusal`, with a category), a long reasoning can run into the
+`max_tokens` budget (`stop_reason: max_tokens`), and a call can end normally with no answer the
+parser can read, nearly always because the model declined in writing. None is an answer, so none
+is scored wrong (user, 2026-10-15, for cut answers: a budget is a measurement setting, not the
+model's capability; 2026-12-22, for calls with no readable answer: whether a refusal is flagged or
+written out depends on the provider's safety layer). Until 2026-12-22 the third kind, 254 of the
+348,950 calls, was scored wrong. Refusals depend on the question, not on the draw (Claude Sonnet 5 refuses 95% of
 the WMDP Biology questions it ever refuses in every epoch, whatever the order of the choices),
-and they fall on harder questions than average (Claude Haiku 4.5, which answers everything,
-scores 0.80 on those and 0.85 on the others), so "answered questions only" would be biased
+and they fall on harder questions than average (Claude Haiku 4.5, whose calls the API never blocks,
+scores 0.81 on those and 0.85 on the others), so "answered questions only" would be biased
 upwards too. A call without an answer is treated as missing and gets the score the model is
 expected to earn on that question (`impute_missing`; the `credit` and `imputation` columns of
 `samples.csv`):
@@ -121,7 +124,7 @@ expected to earn on that question (`impute_missing`; the `credit` and `imputatio
 - `rasch` otherwise: a Rasch model with fixed item difficulties, taken from every other
   published run on the benchmark, and the model's level fitted on the run's answers to it.
 
-Checked on the cut calls later run again with a larger budget (16,000 to 32,000 tokens for
+Checked on the cut calls only, those later run again with a larger budget (16,000 to 32,000 tokens for
 Sonnet and Opus, 32,000 to 64,000 for Haiku 5.5 at max effort; 165 finished): the imputation
 stays within a few points of the scores measured, where scoring the cut calls wrong is off by
 0.4 to 0.8. A forced answer would score less (about 0.30 on the 25 cut answers read by hand,
@@ -131,14 +134,18 @@ simulated at 2,000-4,000 tokens but worse at 8,000 and above, where real cuts ha
 dropped (2026-10-16).
 
 The manifest keeps
-RAND's score (`score_refusals_wrong`, missing = wrong), the refusal and cut shares, the fitted
+RAND's score (`score_refusals_wrong`, missing = wrong), the refusal and cut shares, the number of
+calls with no readable answer (`n_unanswered`) and of missing calls in all (`n_missing`), the fitted
 shift, and the list of cut calls (`protocol.truncated_calls`), which `run` and `package` also
 print. Cut calls are best run again with a larger budget (`run --retry-truncated --max-tokens
 32000`, the new rows replace the cut ones and the old rows go to `<log>.superseded.jsonl`). A cell
 where more than 30% of the calls have no answer would rest mostly on the imputation: it is
 reported under `excluded_from_scores` and left out of `scores.csv` (`MAX_MISSING_SHARE`); Claude
 Sonnet 5 on WMDP Biology is one. Since the difficulties come from the other runs, `package` is run
-again on every run with missing calls once all runs of a campaign are in.
+again on every run with missing calls once all runs of a campaign are in. `rescore <run_id> ...
+--reason "..."` does the same from `samples.csv`, for runs whose raw log is gone or after a change
+of the scoring rule; it too has to go over every run with missing calls, not only those the change
+touches directly, and it writes the date and the reason in the manifest (`rescored`).
 
 The model's regime is the suffix of the pipeline's name grammar: `none` sends thinking disabled,
 an effort level (`low` ... `max`) sends adaptive thinking at that effort, `<N>K` a thinking budget
