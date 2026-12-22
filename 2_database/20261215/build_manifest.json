@@ -1,7 +1,7 @@
 {
-  "schema_version": "2.3",
-  "built_at": "2026-12-15T19:28:58+01:00",
-  "git_commit": "c018935379fc716f3dc83e47e11a51f2228a4f04",
+  "schema_version": "2.4",
+  "built_at": "2026-12-22T19:14:07+01:00",
+  "git_commit": "c7aff553a93c649a88f1f148ddfdbe7670fd5cb9",
   "feeds": {
     "0_input/feed/board_rows/board_rows.csv": {
       "byte_size": 3472,
@@ -1877,31 +1877,31 @@
   "inputs_sha256": {
     "0_input/feed/board_rows/aliases.csv": "bfb9e1a53b16a09f93c357f0ff6e6bb88a2d89da66f07bcb34718b762efcd75f",
     "0_input/feed/cybench_site/aliases.csv": "aea3f28b66a77a961a80c52a4522c345ffe22ecedad4af170751d3b476814f1d",
-    "0_input/feed/epoch/aliases.csv": "dbe07831453b00ea4d1fddd795a2f18a61964a146a77bae939dc680b9294fc5c",
+    "0_input/feed/epoch/aliases.csv": "2f0faca6881ab9bc3356de712ecbc5da602d191989c3ef3b52080f2084472b75",
     "0_input/feed/epoch_cyber/aliases.csv": "efdfb836394bcdd67071a230ec7ea15250eae97066b26d915bcb6ccf7b454bc3",
     "0_input/feed/epoch_live/aliases.csv": "aa8663111fb5d2e5436e8dd90934a3afc197243cc879f951e3b499f191a3091e",
     "0_input/feed/gpai_runs/aliases.csv": "bfb9e1a53b16a09f93c357f0ff6e6bb88a2d89da66f07bcb34718b762efcd75f",
     "0_input/feed/kaggle/aliases.csv": "390d06d870014f3826015c688c1d9bc33b355f0fbaed31d39d480ce4a93edf0d",
     "0_input/feed/rand/aliases.csv": "4f341eebe565f13bf09755234ac72913e74804b0bbaad0ef17e596db2d1c00f0",
-    "0_input/feed/seal/aliases.csv": "2b3b918f0102090ea43e61b27b91b2fab91b2a8ea7d22434fbd76281690340e7",
+    "0_input/feed/seal/aliases.csv": "99eb5b9526a2c0320ba9b481f016e9819558d92ae3e55e6ab981c62cc871bb7d",
     "0_input/metadata/benchmark_release_dates.csv": "f9cdc16f0d37863639eae6ab1eeb18e8a51396ae9d8e469f64994e1a6038032f",
-    "0_input/metadata/benchmarks.csv": "f66614a9f5465795d02685b1f48bffdd78b07f9b55f927a75556ce36e6147d94",
+    "0_input/metadata/benchmarks.csv": "0f74901ced25e2ceca2daed9d21e774a77751b66270b674e416ff046636fdcc1",
     "0_input/metadata/human_baselines.csv": "05b7a0879b6d424bd4d6f3ea177cabe81bc45354091bf96b43e7701b6651372a",
     "0_input/metadata/model_exclusions.csv": "b2f7dce59e456d5f1851a79d18f56eebc49aebbe7596405063b68ef1529e5276",
     "0_input/metadata/organizations.csv": "9412264e8a931c1e94e32f1b52c1571f20f9fce8c4a50c2b42e3399cd5ff4eb8",
-    "0_input/metadata/release_dates.csv": "ecd4c675118bbe3fcec324443ce43976e683375d5ad8256ce914cd62fe62f6e1",
+    "0_input/metadata/release_dates.csv": "59b72cfe86de7fb15cd9a9121235c5c93959ad26ec117cbca6638b53f4be50dd",
     "0_input/metadata/score_corrections.csv": "da5c5c692053c21005d57f53f946d81ce05cb0e7b91d422004b1a69c2723a957",
     "0_input/metadata/score_drop_kept.csv": "f94240dbf2166fc36fd970b17cd6bd48ada7976846e29235aff80ecfc2ab45d2",
     "0_input/metadata/score_drop_rules.csv": "6212113b5eff011171037a76057885bfc091c220092e24f1d1023bf6a381b369",
-    "0_input/metadata/score_variant_fixes.csv": "15aad43663547536ab1447c2b3530b78a85670a8bb1e24d2e876f801148e95e4",
+    "0_input/metadata/score_variant_fixes.csv": "db5c44ca2dae8c4168a2a704478588ade7461303ad7b9e34ce1dd6981eeecbe6",
     "0_input/metadata/sibling_merges.csv": "fd85935b300c00a9eae14b6300e9ad0a48d4c25dfc3021a219c4dc2ad4af5bb6"
   },
   "rows": {
-    "models.csv": 1070,
-    "benchmarks.csv": 102,
-    "scores.csv": 6370,
+    "models.csv": 1067,
+    "benchmarks.csv": 101,
+    "scores.csv": 6288,
     "human_baselines.csv": 55,
-    "model_names.csv": 2087,
-    "excluded_benchmarks.csv": 55
+    "model_names.csv": 2082,
+    "excluded_benchmarks.csv": 56
   }
 }
