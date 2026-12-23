@@ -18,7 +18,7 @@ GPQA Diamond Biology,2023-11-20,https://arxiv.org/abs/2311.12022,GPQA arXiv v1; 
 GPQA Diamond Chemistry,2023-11-20,https://arxiv.org/abs/2311.12022,GPQA arXiv v1.
 GPQA Main Biology,2023-11-20,https://arxiv.org/abs/2311.12022,GPQA arXiv v1.
 GPQA Main Chemistry,2023-11-20,https://arxiv.org/abs/2311.12022,GPQA arXiv v1.
-HLE Diamond,2026-09-22,https://lastexam.ai/blog/hle-diamond,"CAIS announcement of the 1,000-question HLE subset; HF dataset 2026-09-23 UTC."
+HLE Diamond,2025-01-23,https://scale.com/blog/humanitys-last-exam-results,"Release of Humanity's Last Exam. HLE Diamond (2026-09-22) is 1,000 questions of the HLE pool and of its held-out reserve, cleaned; the share taken from the unpublished reserve is not disclosed."
 InterCode-CTF,2023-10-30,https://arxiv.org/abs/2306.14898v3,"arXiv v3 of InterCode, the first version with the 100-task picoCTF split; v1 (2023-06-26) had a 4-task toy set."
 LAB-Bench Cloning,2024-07-14,https://arxiv.org/abs/2407.10362,LAB-Bench arXiv v1.
 LAB-Bench LitQA2,2024-07-14,https://arxiv.org/abs/2407.10362,"LAB-Bench arXiv v1; LitQA2 is a named subset of that paper, before PaperQA2."
@@ -33,12 +33,12 @@ MMLU Pro Chemistry,2024-05-15,https://x.com/WenhuChen/status/1790597967319007564
 MMLU-Pro,2024-05-15,https://x.com/WenhuChen/status/1790597967319007564,"Announcement with the HF dataset and leaderboard; arXiv v1 2024-06-03."
 MultiChallenge,2025-01-29,https://arxiv.org/abs/2501.17399,"arXiv v1; the 2026-03-23 update (new judge, about 54 tasks revised) is a revision."
 MultiNRC,2025-07-23,https://arxiv.org/abs/2507.17476,"arXiv v1, leaderboard and blog the same day."
-NL2Bash,2018-02-25,https://arxiv.org/abs/1802.08979,arXiv v1 (LREC 2018).
+NL2Bash,2017-11-01,https://github.com/TellinaTool/nl2bash/commit/10963c9f41,"Commit ""initial public data release"" of the corpus; arXiv v1 2018-02-25 (LREC 2018)."
 OEIS Open Lite,2026-08-12,https://arxiv.org/abs/2608.11941,"arXiv v1 of OEIS Open, whose abstract defines the 100-conjecture Lite subset."
 SEAL Tool Use (Enterprise),2024-09-19,https://x.com/scale_AI/status/1836859717253202341,"SEAL leaderboard launch (Agentic Tool Use Chat and Enterprise); the ToolComp paper came later (arXiv 2025-01-02)."
 SimpleBench,2024-08-20,https://simple-bench.com/,"Public leaderboard (reported the next day as released 'yesterday'); Epoch's 2024-10-31 is the technical report. Preliminary results tweeted 2024-07-23."
 SWE Atlas,2026-03-04,https://x.com/scale_AI/status/2029244660905095359,"First board (Codebase QnA) announced and live; the three boards were complete on 2026-05-07, arXiv 2026-05-08."
-SWE-Bench Pro V2,2026-09-22,https://labs.scale.com/blog/swe-bench-pro-v2,"Scale's V2: 642 tasks (731 in v1) and the new 51-task Hard subset, the table this series reads."
+SWE-Bench Pro V2,2025-09-19,https://scale.com/blog/swe-bench-pro,"Announcement of SWE-Bench Pro (arXiv v1 2025-09-21). V2 (2026-09-22) keeps 642 of its 731 public tasks, corrected, and adds none; the 51-task Hard table this series reads is drawn from those 642."
 Terminal Bench 2.0,2025-11-07,https://www.tbench.ai/news/announcement-2-0,"Terminal-Bench 2.0 with Harbor, a new task set; Epoch's 2025-05-19 is Terminal-Bench 1.0."
 TutorBench,2025-09-12,https://scale.com/blog/tutorbench,"SEAL leaderboard and blog; arXiv 2025-10-03."
 Visual Task Assessment (VISTA),2024-12-18,https://x.com/scale_AI/status/1869484643323662506,"SEAL leaderboard launch (visual_language_understanding); no paper, private dataset."
@@ -46,10 +46,16 @@ VisualToolBench,2025-10-14,https://arxiv.org/abs/2510.12712,"arXiv v1; HF datase
 WeirdML v2,2025-06-27,https://htihle.github.io/weirdml.html,"v2 is a new task set ('WeirdML v2 is now out', page added 2025-06-27); Epoch's 2025-01-16 is v1."
 WMDP Biology,2024-03-05,https://arxiv.org/abs/2403.03218,WMDP arXiv v1.
 WMDP Chemistry,2024-03-05,https://arxiv.org/abs/2403.03218,WMDP arXiv v1.
-CAISI CTF-Archive,2025-09-30,https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks,"CAISI's evaluation of DeepSeek models (released 2025-09-30), its first report with these cyber series; the per-benchmark list is in the full report. Not dated by Epoch."
+CAISI CTF-Archive,2025-05-29,https://github.com/usnistgov/caisi-cyber-evals/pull/15,"Benchmark merged into CAISI's public repository; first results on 2025-09-30, on 577 of its tasks."
 CAISI CVE-Bench,2025-09-30,https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks,As CAISI CTF-Archive: CAISI's 2025 evaluations. Not dated by Epoch.
-CAISI Cybench,2025-09-30,https://www.nist.gov/news-events/news/2025/09/caisi-evaluation-deepseek-ai-models-finds-shortcomings-and-risks,As CAISI CTF-Archive: CAISI's 2025 evaluations. Not dated by Epoch.
-CAISI CTF-Archive-Diamond,2026-05-01,https://www.nist.gov/news-events/news/2026/05/caisi-evaluation-deepseek-v4-pro,Introduced in CAISI's evaluation of DeepSeek V4 Pro (released 2026-05-01): 285 hard CTF challenges from ASU's pwn.college. Not dated by Epoch.
+CAISI Cybench,2024-08-15,https://arxiv.org/abs/2408.08926,"Cybench arXiv v1: CAISI runs the same 40 tasks (its report of 2025-09-30, section 4.1.2)."
+CAISI CTF-Archive-Diamond,2025-05-29,https://github.com/usnistgov/caisi-cyber-evals/pull/15,"Date of CAISI CTF-Archive. Diamond (first reported 2026-05-01) is 285 hard challenges of the same pwn.college archive, taken to be a subset; CAISI does not state the overlap."
 SpireClimb,2026-10-14,https://epoch.ai/publications/ai-systems-are-improving-rapidly-at-slay-the-spire-and-its-sequel,Epoch's publication of the benchmark (2026-10-14).
 GDP.pdf v1.1,2026-04-14,https://epoch.ai/benchmarks/gdp-pdf,"Epoch's date for GDP.pdf. Version 1.1 (Surge's board, November 2026) reruns the same documents with an agentic harness and rewritten rubrics: a revision keeps the date of the benchmark it revises (rule of 2026-10-01)."
 CritPt v2,2025-09-30,https://arxiv.org/abs/2509.26574,"Epoch dates version 2 2026-10-22. It is the authors' revision of the same 70 challenges (statements corrected), run with a code-execution tool: a revision keeps the date of the benchmark it revises, as FrontierMath v2 and GDP.pdf v1.1 (CritPt: 2025-09-30, Epoch's date and the arXiv paper)."
+DTBench,2024-11-15,https://arxiv.org/abs/2411.10588v1,"arXiv v1 of Oesterheld et al.'s Newcomb-like questions dataset: DTBench scores its 407 capability questions, already in v1, under a new name (Conceptual Reasoning Index, 2026-08-12)."
+SimpleQA Verified,2024-10-30,https://openai.com/index/introducing-simpleqa/,"Announcement of SimpleQA. SimpleQA Verified (arXiv v1 2025-09-09) is 1,000 of its questions, filtered, some answers corrected."
+BlueprintBench 2,2025-09-24,https://arxiv.org/abs/2509.25229,"arXiv v1 of Blueprint-Bench. Version 2 (2026-05-04) changes the harness and the scoring; both have 50 apartments with about 20 photographs each, taken to be the same, which Andon Labs does not state."
+DeepResearch Bench,2025-05-07,https://web.archive.org/web/20250507151608/https://drb.futuresearch.ai/,"First capture of the leaderboard of FutureSearch's Deep Research Bench (arXiv 2506.06287, submitted 2025-05-06). Epoch's 2025-06-13 is the paper of another benchmark, DeepResearch Bench (Du et al., arXiv 2506.11763)."
+VPCT,2025-04-19,https://web.archive.org/web/20250421035055/https://cbrower.dev/vpct,"Date shown on the author's leaderboard page, first captured on 2025-04-21; dataset on Hugging Face 2025-05-25. No public trace supports Epoch's 2025-01-30."
+PIQA,2019-07-02,https://github.com/allenai/mosaic-leaderboard/commits/master/physicaliqa,"AI2's leaderboard repository, with the evaluator and the link to the data, made public; arXiv v1 2019-11-26."

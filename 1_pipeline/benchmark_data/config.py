@@ -65,7 +65,8 @@ BUDGET_EFFORT_DEFAULT = {"claude-opus-4-5": "high", "claude-opus-4-6": "high",
 ALL_SCORES_COLS = ["model_version", "score", "release_date", "organization", "benchmark", "stderr",
                    "source", "source_url", "feed", "category", "lower_bound", "ceiling",
                    "reasoning_level", "benchmark_version"]
-DATED_SCORES_COLS = ALL_SCORES_COLS
+# benchmark-forecasting centres its prior on the inflection dates on the benchmarks' release dates.
+DATED_SCORES_COLS = [*ALL_SCORES_COLS, "benchmark_release_date"]
 VIEW_HUMAN_COLS = ["benchmark", "group", "score", "note", "source"]
 # feed -> coarse label, used when a row has no `source_label` of its own (a defensive fallback:
 # every translator labels its rows today, so the views never show these).

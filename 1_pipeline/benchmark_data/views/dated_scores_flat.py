@@ -1,8 +1,9 @@
 """`3_views/dated_scores_flat.csv`: the scores of dated models, benchmark-forecasting's schema.
 
 Same columns as `all_scores_flat.csv` (floor as `lower_bound`, known `ceiling`, the run's
-`reasoning_level`, the `benchmark_version`); rows whose model has no `publication_date` are left out
-and reported.
+`reasoning_level`, the `benchmark_version`), plus `benchmark_release_date`, the first public release
+of the benchmark (`benchmarks.release_date`; `release_date` is the model's). Rows whose model has no
+`publication_date` are left out and reported.
 """
 
 import logging

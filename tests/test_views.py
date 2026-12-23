@@ -16,7 +16,7 @@ MODELS = pandas.DataFrame({
 })
 BENCHMARKS = pandas.DataFrame({
     "benchmark_id": ["b1"], "name": ["Bench"], "category": ["Mathematics"], "floor": [0.25],
-    "ceiling": [0.85], "access": ["public"],
+    "ceiling": [0.85], "access": ["public"], "release_date": ["2024-06-01"],
 })
 SCORES = pandas.DataFrame({
     "model_id": ["m1", "m2"], "benchmark_id": ["b1", "b1"], "score": [0.5, 0.4],
@@ -58,6 +58,15 @@ def test_views_carry_the_version_of_the_benchmark():
     assert flat["benchmark_version"].to_dict() == {"ghost-1": "1.0", "gpt-x_high": "1.1"}
     assert set(flat["benchmark"]) == {"Bench"}, "one benchmark, split by whoever wants it split"
     assert views["dated_scores_flat.csv"]["benchmark_version"].tolist() == ["1.1"]
+
+
+def test_the_forecasting_view_carries_the_release_date_of_the_benchmark():
+    """Beside the model's own `release_date`; `all_scores_flat.csv` goes without it."""
+    views = build_views(MODELS, BENCHMARKS, SCORES, HUMAN)
+    dated = views["dated_scores_flat.csv"]
+    assert dated["benchmark_release_date"].tolist() == ["2024-06-01"]
+    assert dated["release_date"].tolist() == ["2025-01-01"]
+    assert "benchmark_release_date" not in views["all_scores_flat.csv"]
 
 
 def test_a_thinking_budget_shows_as_the_level_it_stands_for():

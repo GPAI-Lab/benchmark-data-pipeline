@@ -58,7 +58,7 @@ Adding a metadata column changes no ID. Correcting an identity column changes on
 | `benchmark_id` | uuid5 of `name`. Primary key. |
 | `name` | identity (the only column in the ID) |
 | `category`, `floor`, `ceiling`, `access` | metadata, from `0_input/metadata/benchmarks.csv` (`ceiling` empty unless the full range is demonstrably attainable) |
-| `release_date` | first public release of the benchmark (arXiv v1, announcement, leaderboard or dataset, whichever came first), not its first score: Epoch's `benchmark_metadata.csv`, overridden by `0_input/metadata/benchmark_release_dates.csv` (one source URL per row). A revision keeps the date of the benchmark it revises; a new task set under a new version takes its own. |
+| `release_date` | first public release of the benchmark (arXiv v1, announcement, leaderboard or dataset, whichever came first), not its first score: Epoch's `benchmark_metadata.csv`, overridden by `0_input/metadata/benchmark_release_dates.csv` (one source URL per row). A revision, a renaming or a subset of the same questions keeps the date of the original benchmark; a new task set under a new version takes its own. |
 
 Only benchmarks whose `status` is `included` in `0_input/metadata/benchmarks.csv` reach the database (see "Benchmark scope"). The justification columns (`floor_reason`, `floor_source`, `access_evidence_url`, `note`) stay in the metadata file.
 
@@ -83,12 +83,14 @@ Derived from the four tables at every build, never edited by hand:
 | file | schema | rows |
 |---|---|---|
 | `all_scores_flat.csv` | `model_version, score, release_date, organization, benchmark, stderr, source, source_url, feed, category, lower_bound, ceiling, reasoning_level, benchmark_version` (Multiaxis_ECI's `benchmarks_merged.csv` columns, plus the source link, the feed, the benchmark's floor and known ceiling, the run's effort, and the version of the benchmark) | every score of the models the views carry (`view_exclusion` empty) |
-| `dated_scores_flat.csv` | the same columns (benchmark-forecasting's input) | scores of dated models only |
+| `dated_scores_flat.csv` | the same columns, plus `benchmark_release_date` (benchmark-forecasting's input) | scores of dated models only |
 | `human_baselines.csv` | `benchmark, group, score, note, source` | every baseline |
 
 `reasoning_level` is the run's effort; a run with a thinking budget instead (`_16K`) shows at its model's default effort when the model also takes one (Claude Opus 4.5, Opus 4.6, Sonnet 4.6: high), else at the level its budget reaches (low from 1,000 tokens, medium from 4,000, high from 16,000, xhigh from 32,000; `config.BUDGET_LEVELS`); empty when the name gives neither. The model's identity keeps the budget (`reasoning_tokens`).
 
 `benchmark_version` is the column of `scores.csv`, text to be read as such (`1.10` is not `1.1`). The benchmark keeps one name in the views and each consumer chooses: benchmark-forecasting reads METR Time Horizons and ProofBench as one series each; Multiaxis_ECI makes one benchmark per version of ProofBench, with its own difficulty (its `config.SPLIT_BY_VERSION`), and keeps METR Time Horizons whole.
+
+`benchmark_release_date` is the `release_date` of `benchmarks.csv`, the first public release of the benchmark; `release_date` in the views is the model's. benchmark-forecasting centres its prior on the inflection dates on it.
 
 `lower_bound` is the benchmark floor (chance level or documented minimum, `0_input/metadata/benchmarks.csv`); `ceiling` is a known upper limit on achievable scores, empty when none is established. Today it is `1.0` for the 20 benchmarks whose full range is demonstrably attainable (a human baseline reaches the top, every problem has a verified solution, every task is a capture-the-flag with a known flag, or a model solves every item under a grading without label noise: ARC-AGI, ARC-AGI-2, EBR-bench, VPCT, SpireClimb, Cybench, CAISI Cybench, CAISI CTF-Archive and its Diamond set, InterCode-CTF, NL2Bash, FrontierMath Tier 4 v2, OTIS Mock AIME 2024-2025, ProofBench, the six AISI CTF and Cyber Range sets), the asymptotes benchmark-forecasting pins. Benchmarks whose answer keys carry known errors (GPQA Diamond, MMLU) get none, even when a model nears 1. Epoch's `score_ceiling` estimates are not recorded (too approximate); `ceiling_reason` in `benchmarks.csv` documents each value. `model_version` is the machine name consumers key on: the most frequent spelling Epoch or Kaggle used for the model, else `identity.machine_name` of the identity tuple (snapshot written the developer's way, effort or budget as `_high` / `_16K`, `_thinking` for the run variant, `_prounknown` for a pro variant whose effort is unknown). `reasoning_level` is the effort of the run, from the model's identity (`none`, `minimal`, `low`, `medium`, `high`, `xhigh`, `max`), empty when the name gives none (a bare name, a model without a reasoning setting, or a thinking budget written as `_16K`): every effort stays in the views as its own `model_version`, and the column lets a consumer set aside the runs at effort `none` or `low`, for instance the lab's own runs (`gpai_runs`), which are the only recent source of several biology and chemistry benchmarks and about half of which run at those efforts, without parsing model names. `source` is the fine label the feed publishes for the row (a leaderboard, a technical report, Epoch's evaluation log), the feed's name when it publishes none (`config.FEED_LABEL`, a defensive fallback: every feed labels its rows today); `source_url` and `feed` travel with it. Sibling boards are already merged, so the views carry no merge option.
 
@@ -105,6 +107,7 @@ Derived from the four tables at every build, never edited by hand:
 | 2.2 | `benchmarks.release_date` (2026-10-01) |
 | 2.3 | `models.view_exclusion`; the views leave out the models it names (2026-11-17) |
 | 2.4 | `scores.benchmark_version`, also in the two score views (2026-12-22) |
+| 2.5 | `benchmark_release_date` in `dated_scores_flat.csv` (2026-12-23) |
 
 ## Conventions (non-negotiable)
 

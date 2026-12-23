@@ -60,7 +60,7 @@ def test_export_writes_every_table_and_view_with_the_declared_columns(tmp_path):
                     ("scores.csv", config.SCORE_COLS), ("human_baselines.csv", config.HUMAN_COLS)):
         assert list(pandas.read_csv(tmp_path / "db" / f).columns) == cols
     for f, cols in (("all_scores_flat.csv", config.ALL_SCORES_COLS),
-                    ("dated_scores_flat.csv", config.ALL_SCORES_COLS),
+                    ("dated_scores_flat.csv", config.DATED_SCORES_COLS),
                     ("human_baselines.csv", config.VIEW_HUMAN_COLS)):
         assert list(pandas.read_csv(tmp_path / "views" / f).columns) == cols
     flat = pandas.read_csv(tmp_path / "views" / "all_scores_flat.csv")
