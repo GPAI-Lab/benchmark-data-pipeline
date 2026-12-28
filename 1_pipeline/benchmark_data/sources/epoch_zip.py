@@ -10,7 +10,7 @@ from pathlib import Path
 
 import pandas
 
-from benchmark_data.config import CLAUDE_HYBRID_BASES
+from benchmark_data.config import CLAUDE_HYBRID_BASES, MMLU_FULL
 from benchmark_data.identity import hybrid_mode, split_name, strip_name
 from benchmark_data.sources.record import Record
 
@@ -194,10 +194,31 @@ def _proofbench_version(df: pandas.DataFrame) -> pandas.Series:
     return earlier.map({True: "1.0", False: "1.1"})
 
 
-# Files that mix two versions of a benchmark -> the version of each row, passed on with the score
-# (`benchmark_version`): benchmark-forecasting reads the series as one, Multiaxis_ECI splits
-# ProofBench (user, 2026-12-22).
+# Where a row of MMLU comes from HELM Lite, whose "MMLU" is the mean of 5 of the 57 subjects.
+HELM_LITE_URL = "crfm.stanford.edu/helm/lite"
+
+
+def _mmlu_version(df: pandas.DataFrame) -> pandas.Series:
+    """`HELM Lite` for the rows of Stanford's HELM Lite board, `full` for every other. HELM Lite
+    averages 5 of the 57 subjects (abstract algebra, college chemistry, computer security,
+    econometrics, US foreign policy: 514 questions out of 14,042; read on 2026-12-27 in the board's
+    own data, crfm-helm-public/lite/benchmark_output/releases/v1.13.0/groups/mmlu.json).
+
+    Raises:
+        ValueError: no row links to HELM Lite: its scores would pass for full runs without a word.
+    """
+    lite = df["Source link"].fillna("").str.contains(HELM_LITE_URL, regex=False)
+    if not lite.any():
+        raise ValueError(f"MMLU: no row links to {HELM_LITE_URL}; read the links again, or retire "
+                         "the file from FILE_ROW_VERSION if HELM Lite is gone")
+    return lite.map({True: "HELM Lite", False: MMLU_FULL})
+
+
+# Files that mix two versions of a benchmark, or a benchmark and a subset of it -> the version of
+# each row, passed on with the score (`benchmark_version`): benchmark-forecasting reads the series
+# as one, Multiaxis_ECI splits ProofBench (user, 2026-12-22) and MMLU (user, 2026-12-27).
 FILE_ROW_VERSION = {'metr_time_horizons_external.csv': _metr_version,
+                    'mmlu_external.csv': _mmlu_version,
                     'proofbench_external.csv': _proofbench_version}
 
 # Those of them where a release may be scored on both, and the current version. A release scored on
