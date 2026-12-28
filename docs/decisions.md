@@ -719,3 +719,9 @@ Asked by the user after four passes that kept finding errors: are the correction
 - **Kept: Mistral 7B Instruct v0.1, five RAND scores.** 5% on GPQA, far below the 25% of random answers, so its answers were probably not read; Multiaxis reads such scores as "at or below chance".
 - **Kept: PaLM 540B on ARC AI2 (0.852).** The audit took it for a score with voting (self-consistency). Read at the source (arXiv 2203.11171), it is one chain-of-thought answer per question, 8-shot; voting gives 88.7. The best score across settings is kept, as for every model (2026-09-04, A3); the 0.601 of the same feed is 1-shot without reasoning.
 - **Result.** Run 20261215 rebuilt, no feed refreshed: 6,277 scores (from 6,280), the same models and benchmarks. Expected copies blessed again.
+
+## 2026-12-28, three GPQA Diamond logs read by the user
+
+- **Claude Fable 5 at low effort: 0.817 stays.** The empty answers stopped on `content_filter`: refusals, not truncations, so the condition left open on 2026-12-27 is settled.
+- **Gemini 2.5 Pro preview 05-06: 0.667 stays.** Its wrong answers are really wrong.
+- **DeepSeek-R1-0528-Qwen3-8B: stays dropped, cause found.** The text comes out with raw tokenizer symbols (`ANSWER:ĠA` for `ANSWER: A`): a right answer, probably not parsed. The run of the same model on OTIS Mock AIME (0.439) started 15 seconds later; its log is not read, and the score is kept until it is. Epoch's other GPQA and OTIS runs of 27 and 28 August, the DeepSeek-R1 distillations included, show no such collapse.
