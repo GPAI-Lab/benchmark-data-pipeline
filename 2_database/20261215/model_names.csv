@@ -358,7 +358,7 @@ model_id,feed,raw_name,n_records
 318e1057-09ba-5729-9d62-91d8ff8dc165,epoch_live,gemini-3.5-flash-lite_minimal,4
 31a200c8-d0e6-5040-b603-5d2ea8d58414,epoch,mistral-large-2407,4
 31a200c8-d0e6-5040-b603-5d2ea8d58414,epoch_live,mistral-large-2407,3
-31a200c8-d0e6-5040-b603-5d2ea8d58414,rand,Mistral Large 2407,15
+31a200c8-d0e6-5040-b603-5d2ea8d58414,rand,Mistral Large 2407,14
 31a200c8-d0e6-5040-b603-5d2ea8d58414,seal,Mistral Large 2,1
 32661c1e-9055-5695-ad95-2a062f4e4547,epoch,step-5-preview_unknown,2
 3301782a-e4e3-5c93-b2d5-2c5b18e4b23e,epoch,claude-3-7-sonnet-20250219_32K,1
@@ -753,7 +753,7 @@ model_id,feed,raw_name,n_records
 647c328c-d10e-5a29-a8cc-81a0c57d99dc,epoch,glm-5.2_high,3
 648b9ec1-f0e4-58ee-ab8a-a72f1b866619,epoch,claude-3-sonnet-20240229,4
 648b9ec1-f0e4-58ee-ab8a-a72f1b866619,epoch_live,claude-3-sonnet-20240229,3
-648b9ec1-f0e4-58ee-ab8a-a72f1b866619,rand,Claude 3.0 Sonnet,15
+648b9ec1-f0e4-58ee-ab8a-a72f1b866619,rand,Claude 3.0 Sonnet,13
 648b9ec1-f0e4-58ee-ab8a-a72f1b866619,seal,Claude 3 Sonnet,1
 64a44914-f4b4-57c4-aaae-2714611e5e93,epoch,claude-sonnet-5_low,3
 64a44914-f4b4-57c4-aaae-2714611e5e93,gpai_runs,claude-sonnet-5_low,4
