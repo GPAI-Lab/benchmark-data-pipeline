@@ -711,3 +711,10 @@ Asked by the user after four passes that kept finding errors: are the correction
 - **Dropped: Qwen3-235B-A22B-Instruct-2507 on MMLU-Pro.** Its MMLU run on the same board (0.889) stays: the card publishes MMLU-Redux (93.1), not MMLU.
 - **GBAEval: three zeros or near-zeros checked and kept (user: remove only if sure).** Gemini 3.1 Pro (0.008) records 0 tokens and 0.0 hours, but its public attempt repository holds a full 24-hour run (`mechanize-work/gba-eval-attempt-gemini-pro`): the two fields were not filled in. MiniMax M2.7 and GLM-5.1 (0.0) ran 24 hours and never produced an emulator that builds, which the benchmark counts as 0. GLM-5.1's 5.7M tokens are far fewer than the other goose runs' 60M to 2.4B, so an outage is possible, but neither run's code nor transcript is published.
 - **Result.** Run 20261215 rebuilt (`build --date 20261215`, no feed refreshed): 6,280 scores (from 6,281), the same 1,067 models and 101 benchmarks. That one score is the only difference in the tables and views. Expected copies blessed again.
+
+## 2026-12-28, last open point of the score audit (user)
+
+- **RAND, Claude 3 Sonnet on GPQA Main and Diamond Chemistry: both dropped.** The 93 Diamond questions are among the 183 Main ones. 41 right in Diamond and 45 in Main leave 4 right out of the 90 others, where guessing gives 22. One of the two is wrong and nothing says which.
+- **RAND, Mistral Large 2407 on MMLU Pro Chemistry: dropped.** 83.4, next to its 83.3 in biology; TIGER-Lab has 63.1 and 82.7. Probably the biology result in the chemistry column, as for the six scores of 2026-12-27; an inference.
+- **Kept: Mistral 7B Instruct v0.1, five RAND scores.** 5% on GPQA, far below the 25% of random answers, so its answers were probably not read; Multiaxis reads such scores as "at or below chance".
+- **Kept: PaLM 540B on ARC AI2 (0.852).** The audit took it for a score with voting (self-consistency). Read at the source (arXiv 2203.11171), it is one chain-of-thought answer per question, 8-shot; voting gives 88.7. The best score across settings is kept, as for every model (2026-09-04, A3); the 0.601 of the same feed is 1-shot without reasoning.
