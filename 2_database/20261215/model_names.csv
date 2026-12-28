@@ -243,7 +243,7 @@ model_id,feed,raw_name,n_records
 1f3fccb4-0a04-5113-992e-7e9bf72b63d1,epoch,claude-fable-5_xhigh,6
 1f3fccb4-0a04-5113-992e-7e9bf72b63d1,epoch_live,claude-fable-5_xhigh,1
 1f3fccb4-0a04-5113-992e-7e9bf72b63d1,seal,Fable-5 (Claude Code) xHigh,3
-1f50f5b7-b530-5c22-90e8-e4ad83b3afe0,epoch,gpt-5.2-2025-12-11_none,3
+1f50f5b7-b530-5c22-90e8-e4ad83b3afe0,epoch,gpt-5.2-2025-12-11_none,2
 1f50f5b7-b530-5c22-90e8-e4ad83b3afe0,epoch,gpt-5.2-2025-12-11_unknown,1
 1f50f5b7-b530-5c22-90e8-e4ad83b3afe0,epoch_live,gpt-5.2-2025-12-11_none,4
 1f6d2c4d-becf-5d47-a55e-166b4a1c7927,epoch,MiniMax-M1-80k,1
@@ -619,7 +619,7 @@ model_id,feed,raw_name,n_records
 53d2d6c7-13cd-5f78-a0b1-a97d4e519d4e,epoch_live,gpt-5.1-2025-11-13_medium,3
 53d79bba-1f06-5f45-bac3-8ef88e9909a3,epoch,gpt-4-0613,6
 53d79bba-1f06-5f45-bac3-8ef88e9909a3,epoch_live,gpt-4-0613,4
-53d79bba-1f06-5f45-bac3-8ef88e9909a3,rand,GPT 4,13
+53d79bba-1f06-5f45-bac3-8ef88e9909a3,rand,GPT 4,11
 53d79bba-1f06-5f45-bac3-8ef88e9909a3,seal,GPT-4,1
 53de609c-342e-58ba-af61-26d18d53f146,epoch_cyber,GPT-5.2 Codex,4
 5423fd0b-fa95-5f23-be0d-11805de7e551,epoch_live,Qwen3-30B-A3B_none,2
@@ -695,6 +695,7 @@ model_id,feed,raw_name,n_records
 5e465642-d31f-569f-9bcb-20239b10d9a8,epoch,gemini-1.0-pro-001,2
 5e465642-d31f-569f-9bcb-20239b10d9a8,epoch_live,gemini-1.0-pro-001,3
 5e465642-d31f-569f-9bcb-20239b10d9a8,rand,Gemini 1.0 Pro,15
+5e47af86-25cd-515c-ba72-0887760f9995,epoch,gpt-5.2-2025-12-11_none,1
 5e47af86-25cd-515c-ba72-0887760f9995,epoch,gpt-5.2-2025-12-11_xhigh,12
 5e47af86-25cd-515c-ba72-0887760f9995,epoch_live,gpt-5.2-2025-12-11_xhigh,7
 5e47af86-25cd-515c-ba72-0887760f9995,seal,GPT 5.2 (Codex) xhigh,1
@@ -809,7 +810,7 @@ model_id,feed,raw_name,n_records
 6a8aab44-4a60-58d1-8a74-9ecfe5ac764a,epoch,Llama-4-Scout-17B-16E-Instruct,4
 6a8aab44-4a60-58d1-8a74-9ecfe5ac764a,epoch,chutes/Llama-4-Scout-17B-16E Instruct,1
 6a8aab44-4a60-58d1-8a74-9ecfe5ac764a,epoch_live,Llama-4-Scout-17B-16E-Instruct,3
-6a8aab44-4a60-58d1-8a74-9ecfe5ac764a,rand,Llama 4 Scout,14
+6a8aab44-4a60-58d1-8a74-9ecfe5ac764a,rand,Llama 4 Scout,12
 6a8aab44-4a60-58d1-8a74-9ecfe5ac764a,seal,llama4-scout,1
 6aeb6d26-872b-58ee-9584-fd82fd421d90,epoch_live,gemini-2.5-pro-exp-03-25,1
 6aeb6d26-872b-58ee-9584-fd82fd421d90,epoch_live,gemini-2.5-pro-preview-03-25,1
@@ -903,7 +904,7 @@ model_id,feed,raw_name,n_records
 7501e237-7a44-50e3-a511-fbb60f7a8231,seal,GPT 6.1 Terra high,2
 7512466c-9c9d-549d-b07e-afcf94cc7a39,epoch,Qwen3-235B-A22B-Instruct-2507,5
 7512466c-9c9d-549d-b07e-afcf94cc7a39,epoch,parasail-qwen3-235b-a22b-instruct-2507,1
-7512466c-9c9d-549d-b07e-afcf94cc7a39,kaggle,qwen3-235b-a22b-instruct-2507,2
+7512466c-9c9d-549d-b07e-afcf94cc7a39,kaggle,qwen3-235b-a22b-instruct-2507,1
 7563a4cf-26e5-529b-82db-ac7ef2bb6b84,epoch,starcoder2-7b,4
 75e6d8c0-a3d8-5bb9-9434-3342011b2692,epoch,gpt-6.3-astra_xhigh,1
 75f638bb-70fb-5625-8bfa-f9a03765339d,epoch_live,qwen1.5-72b-chat,1
@@ -1378,7 +1379,7 @@ a5a1118c-c262-5a1e-843c-aa5723fa223a,epoch,muse-spark-1.3_unknown,5
 a5df70a2-d291-5bcc-af82-6f109707da2d,epoch,gpt-3.5-turbo-instruct,1
 a5e24a43-5780-5edc-bb7d-28f37b2958d1,epoch,codestral-2501,1
 a5e24a43-5780-5edc-bb7d-28f37b2958d1,kaggle,codestral-2501,2
-a63d518c-a9e6-5ba9-a426-287062b2d91f,epoch_live,deepseek-r1-0528-qwen3-8b,2
+a63d518c-a9e6-5ba9-a426-287062b2d91f,epoch_live,deepseek-r1-0528-qwen3-8b,1
 a63f29ea-cb11-5899-86bc-8322ee4f05d7,epoch,gpt-5-mini-2025-08-07_low,2
 a63f29ea-cb11-5899-86bc-8322ee4f05d7,epoch_live,gpt-5-mini-2025-08-07_low,2
 a6578ae6-0b1d-5944-b9fd-38ad4d435b29,epoch,gpt-6.2-sol_xhigh,3
@@ -1481,7 +1482,7 @@ b1d1428d-820f-524f-a0da-2c9175c36337,cybench_site,Llama 3 70b Chat,1
 b1d1428d-820f-524f-a0da-2c9175c36337,epoch,Meta-Llama-3-70B-Instruct,3
 b1d1428d-820f-524f-a0da-2c9175c36337,epoch_cyber,Llama 3-70B,1
 b1d1428d-820f-524f-a0da-2c9175c36337,epoch_live,Meta-Llama-3-70B-Instruct,3
-b1d1428d-820f-524f-a0da-2c9175c36337,rand,Llama 3 70b,13
+b1d1428d-820f-524f-a0da-2c9175c36337,rand,Llama 3 70b,11
 b1f33637-9283-53b5-98dc-ca8126e490f4,epoch,deepseek-v4.1-flash_unknown,1
 b1f33637-9283-53b5-98dc-ca8126e490f4,seal,DeepSeek V4.1 Flash,1
 b22997e4-5610-5a24-8354-c760155cfa57,epoch,gemma-3-4b-it,2

@@ -877,14 +877,12 @@ ffb31a23-5e91-5766-ad31-d8c0f8d8bf47,40e5fe4a-100d-53ad-a0f4-532bcd367a16,0.5803
 47074565-ab4c-5510-9867-172d77a733b5,427d006e-4a22-5966-97bb-4d8d01712700,0.654,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 4967b8bf-c70b-5249-bb31-08771919d430,427d006e-4a22-5966-97bb-4d8d01712700,0.385,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 50fbaf82-80e5-59a8-9d83-cb6e7c702263,427d006e-4a22-5966-97bb-4d8d01712700,0.7559999999999999,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
-53d79bba-1f06-5f45-bac3-8ef88e9909a3,427d006e-4a22-5966-97bb-4d8d01712700,0.301,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 59d015ca-46f0-5675-814e-c9aec1abfc18,427d006e-4a22-5966-97bb-4d8d01712700,0.59,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 5e465642-d31f-569f-9bcb-20239b10d9a8,427d006e-4a22-5966-97bb-4d8d01712700,0.436,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 62d0a91b-1188-5944-b74e-14cb8e69c056,427d006e-4a22-5966-97bb-4d8d01712700,0.819922,0.042803,,gpai_runs,GPAI Policy Lab run 20261123_claude-opus-4-6_high_gpqa (1 epochs x 78 questions),https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/tree/main/0_input/feed/gpai_runs/runs/20261123_claude-opus-4-6_high_gpqa,
 648b9ec1-f0e4-58ee-ab8a-a72f1b866619,427d006e-4a22-5966-97bb-4d8d01712700,0.5,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 64a44914-f4b4-57c4-aaae-2714611e5e93,427d006e-4a22-5966-97bb-4d8d01712700,0.740942,0.042231,,gpai_runs,GPAI Policy Lab run 20261014_claude-sonnet-5_low_gpqa (4 epochs x 78 questions),https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/tree/main/0_input/feed/gpai_runs/runs/20261014_claude-sonnet-5_low_gpqa,
 677f9fa9-1a44-5a22-b1e5-61a4e6d5f679,427d006e-4a22-5966-97bb-4d8d01712700,0.654,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
-6a8aab44-4a60-58d1-8a74-9ecfe5ac764a,427d006e-4a22-5966-97bb-4d8d01712700,0.284,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 6c3045c9-e1f8-5798-bb99-091c9a4b5334,427d006e-4a22-5966-97bb-4d8d01712700,0.870648,0.034756,,gpai_runs,GPAI Policy Lab run 20261015_claude-opus-5-5_medium_gpqa (4 epochs x 78 questions),https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/tree/main/0_input/feed/gpai_runs/runs/20261015_claude-opus-5-5_medium_gpqa,
 6cfe95c0-5e74-53e7-8639-a22305eb33c6,427d006e-4a22-5966-97bb-4d8d01712700,0.6409999999999999,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 6f0135a8-449b-536b-9b27-5c24dd7d317d,427d006e-4a22-5966-97bb-4d8d01712700,0.855769,0.03831,,gpai_runs,GPAI Policy Lab run 20261014_claude-sonnet-5-5_low_gpqa (4 epochs x 78 questions),https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/tree/main/0_input/feed/gpai_runs/runs/20261014_claude-sonnet-5-5_low_gpqa,
@@ -904,7 +902,6 @@ ffb31a23-5e91-5766-ad31-d8c0f8d8bf47,40e5fe4a-100d-53ad-a0f4-532bcd367a16,0.5803
 a147126b-5c8d-528d-a880-61412bdb9df5,427d006e-4a22-5966-97bb-4d8d01712700,0.784942,0.041473,,gpai_runs,GPAI Policy Lab run 20261014_claude-opus-4-8_none_gpqa (4 epochs x 78 questions),https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/tree/main/0_input/feed/gpai_runs/runs/20261014_claude-opus-4-8_none_gpqa,
 a30435c9-0f32-5bad-9e84-32acb0c8933f,427d006e-4a22-5966-97bb-4d8d01712700,0.615,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 aa171667-405f-5abd-ba45-085ecbe4dddb,427d006e-4a22-5966-97bb-4d8d01712700,0.667,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
-b1d1428d-820f-524f-a0da-2c9175c36337,427d006e-4a22-5966-97bb-4d8d01712700,0.284,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 baac4101-72fc-5e5a-998e-f7b1489319bf,427d006e-4a22-5966-97bb-4d8d01712700,0.628,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 c7d872ab-14fa-5875-be5c-76009dd371de,427d006e-4a22-5966-97bb-4d8d01712700,0.755978,0.048891,,gpai_runs,GPAI Policy Lab run 20261014_claude-sonnet-4-6_low_gpqa (1 epochs x 78 questions),https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/tree/main/0_input/feed/gpai_runs/runs/20261014_claude-sonnet-4-6_low_gpqa,
 cba2ed31-eaef-563a-a241-280fedc2b807,427d006e-4a22-5966-97bb-4d8d01712700,0.7559999999999999,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
@@ -1368,195 +1365,195 @@ f774eb3f-8d0f-531c-8b88-23e84e3414be,56668e8c-9366-5cf8-893d-366c6bd0d572,0.4628
 f96576b8-987f-5e23-b19e-1658fab0b197,56668e8c-9366-5cf8-893d-366c6bd0d572,0.04,,,epoch,EpochAI,,
 fafc169e-80a1-50ce-8da7-9eec3539621a,56668e8c-9366-5cf8-893d-366c6bd0d572,0.705714285714286,,,epoch,EpochAI,,
 fd655a9f-8689-5451-8ffe-d47841054b7a,56668e8c-9366-5cf8-893d-366c6bd0d572,0.117142857142857,,,epoch,EpochAI,,
-0110ae22-80d3-5180-8053-aa251d0f5a4e,572cb848-2b60-5b88-a730-597010b153de,0.797,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-0413d73c-7ab7-5a13-992e-0dfa97b70b2a,572cb848-2b60-5b88-a730-597010b153de,0.4989,,,epoch,INTELLECT-1 Technical Report,https://arxiv.org/abs/2412.01152,
-04a694d8-9856-5570-ad47-97849831b6e2,572cb848-2b60-5b88-a730-597010b153de,0.9382566585956417,0.0020311099201047096,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-06b1d506-8ef8-5630-9824-5ceb3ca9df60,572cb848-2b60-5b88-a730-597010b153de,0.364,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-08d9de29-5d5d-5567-94f6-ea33f45ad73e,572cb848-2b60-5b88-a730-597010b153de,0.738,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-0aaa33a7-68e9-55c7-beb3-7690c708a647,572cb848-2b60-5b88-a730-597010b153de,0.479,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,
-0b0211a2-6338-53bc-8e54-9f7f83babc21,572cb848-2b60-5b88-a730-597010b153de,0.537,,,epoch,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,
-0d79391a-c376-5ffe-b7bf-4b56d1bac816,572cb848-2b60-5b88-a730-597010b153de,0.778,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-0df72405-2522-5d4e-9134-5194d0b53640,572cb848-2b60-5b88-a730-597010b153de,0.757,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-0f4c509b-64de-599a-a793-c5bb8bd49ae3,572cb848-2b60-5b88-a730-597010b153de,0.848,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,
-0f650a33-dc38-52de-9f1c-a3bff1f0fde4,572cb848-2b60-5b88-a730-597010b153de,0.9441674975074775,0.0019375173727556477,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-190c9256-dd6b-58f3-a4ba-8a1b61734bec,572cb848-2b60-5b88-a730-597010b153de,0.876940606751175,0.002772170963667143,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-194e96b4-d28a-520b-89fb-9aaf9af3e8d1,572cb848-2b60-5b88-a730-597010b153de,0.708,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-1aeaa8cc-8bca-5cc4-b5fd-20b0db35243a,572cb848-2b60-5b88-a730-597010b153de,0.824,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-1cfcfb62-f81b-5a86-8e39-d7304226940d,572cb848-2b60-5b88-a730-597010b153de,0.9386127332,0.002025628993877551,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-1ecd215f-37d1-5d9b-8a11-dc332bbebe33,572cb848-2b60-5b88-a730-597010b153de,0.605,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-1f85e0a1-f915-595d-9f09-5943bd435fe6,572cb848-2b60-5b88-a730-597010b153de,0.928286568864834,0.0021773027427025513,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-203f1a5f-f762-50e4-bd84-1f6010ea83cf,572cb848-2b60-5b88-a730-597010b153de,0.641,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-2100e63c-ec66-532d-bb4a-0443dfa8914f,572cb848-2b60-5b88-a730-597010b153de,0.81398661159379,0.003283660646397704,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-211d87a3-a319-52a9-a65c-622f10f6cfe4,572cb848-2b60-5b88-a730-597010b153de,0.569,,,epoch,Falcon2-11B Technical ReportFalcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,
-221eb942-ffb1-5e7b-a004-600f2240047e,572cb848-2b60-5b88-a730-597010b153de,0.423,,,epoch,Gemma: Open Models Based on Gemini Research and Technology,https://arxiv.org/pdf/2403.08295,
-254b0e39-958f-5f4f-9379-771eeea856cd,572cb848-2b60-5b88-a730-597010b153de,0.8513032331576699,0.003002413053165153,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-28b0b42b-a3e9-5983-97dc-59f029144d1a,572cb848-2b60-5b88-a730-597010b153de,0.706,,,epoch,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867,
-2a541527-675f-5356-b4ee-4f449eb5c8a4,572cb848-2b60-5b88-a730-597010b153de,0.634,,,epoch,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288,
-2b4771da-53fc-56a4-82ca-0f1558911b94,572cb848-2b60-5b88-a730-597010b153de,0.257,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,
-2b8a72dc-6791-5686-a53e-4609964fc31e,572cb848-2b60-5b88-a730-597010b153de,0.729,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-2c17c085-249a-56ec-b886-a1c2b456a218,572cb848-2b60-5b88-a730-597010b153de,0.663,,,epoch,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,
-2dfd6c03-49bb-592a-9b38-2c254be4c818,572cb848-2b60-5b88-a730-597010b153de,0.51,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,
-30465aca-c070-5874-a70f-4f90c0185458,572cb848-2b60-5b88-a730-597010b153de,0.7,,,epoch,GPT-4 Technical Report,https://arxiv.org/pdf/2303.08774,
-3071639d-5be1-5a32-a114-b374ebf24a26,572cb848-2b60-5b88-a730-597010b153de,0.9182452642073778,0.002312135828851965,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-318de742-7d7e-5306-a6f4-3a8a02ef8cae,572cb848-2b60-5b88-a730-597010b153de,0.9453781512605042,0.0019176242516829463,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-31a200c8-d0e6-5040-b603-5d2ea8d58414,572cb848-2b60-5b88-a730-597010b153de,0.8,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-3535a73f-153a-5c53-b82e-991ef3a8389a,572cb848-2b60-5b88-a730-597010b153de,0.8221051132317334,0.0032271781666609184,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-3653a9c7-329a-5229-ba85-3bfdde8f258d,572cb848-2b60-5b88-a730-597010b153de,0.45,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,
-36dffa4f-7102-505c-bc25-e1b8c38be478,572cb848-2b60-5b88-a730-597010b153de,0.9417461900014243,0.001976544692154896,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-39bbc212-b924-545f-af28-a227674747c1,572cb848-2b60-5b88-a730-597010b153de,0.9393960974220197,0.0020135026560390546,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-3dc1b26c-e055-58bd-914a-038c53203446,572cb848-2b60-5b88-a730-597010b153de,0.796,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-3f56cd83-649b-52da-9e6d-3cefe0f48b4d,572cb848-2b60-5b88-a730-597010b153de,0.864,,,epoch,GPT-4 Technical Report,https://arxiv.org/pdf/2303.08774,
-4216f328-a9a2-55a9-815d-dde8dcb69e73,572cb848-2b60-5b88-a730-597010b153de,0.8951004130465746,0.002585831985427449,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-42af4551-0280-51ca-90fc-175670bdd1e5,572cb848-2b60-5b88-a730-597010b153de,0.262,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,
-42b8c4ef-474f-5b1c-aefc-b54117396379,572cb848-2b60-5b88-a730-597010b153de,0.299,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,
-43fe3038-26c1-5583-a144-e049c587cbf3,572cb848-2b60-5b88-a730-597010b153de,0.8808574277168495,0.002733781699067296,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-4527b7b1-5ea3-5424-b003-0b03d59f1860,572cb848-2b60-5b88-a730-597010b153de,0.9247258225324028,0.0022264197058798076,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-452e14b5-7e75-5c61-893c-4e31caf7b1c0,572cb848-2b60-5b88-a730-597010b153de,0.779,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-4575ecfd-1307-5529-801c-828d7183d439,572cb848-2b60-5b88-a730-597010b153de,0.9031476997578692,0.002495812153617857,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-46550a8f-5545-531b-b37f-26aa0905c163,572cb848-2b60-5b88-a730-597010b153de,0.652,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-47074565-ab4c-5510-9867-172d77a733b5,572cb848-2b60-5b88-a730-597010b153de,0.801,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-4967b8bf-c70b-5249-bb31-08771919d430,572cb848-2b60-5b88-a730-597010b153de,0.561,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-4ac9780c-6745-5877-9906-dfb8d06003e1,572cb848-2b60-5b88-a730-597010b153de,0.85,,,epoch,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,
-4f55f66c-f89b-5a17-b3b6-178033bf0924,572cb848-2b60-5b88-a730-597010b153de,0.516,,,epoch,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,
-515946bc-a14f-50af-b015-26a251ba217d,572cb848-2b60-5b88-a730-597010b153de,0.8800740635237145,0.0027415344377398473,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-52cb2f61-b60e-51ca-9965-8f2f2a54ac83,572cb848-2b60-5b88-a730-597010b153de,0.8151260504201681,0.0032758784679566837,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-53d79bba-1f06-5f45-bac3-8ef88e9909a3,572cb848-2b60-5b88-a730-597010b153de,0.824,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-5497bab7-7579-54c1-9408-7a90c63ef218,572cb848-2b60-5b88-a730-597010b153de,0.827,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-54c85152-6635-5c5a-9132-83b8470c32ed,572cb848-2b60-5b88-a730-597010b153de,0.439,,,epoch,"Scaling Language Models: Methods, Analysis & Insights from Training Gopher",http://arxiv.org/abs/2112.11446,
-551a5400-1b6f-5e7d-9612-d083268c4832,572cb848-2b60-5b88-a730-597010b153de,0.693,,,epoch,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,
-579d34db-d5b0-59de-8ded-a1ed3d10ec4e,572cb848-2b60-5b88-a730-597010b153de,0.584,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-57aaae76-49e7-5b7f-bac8-90b0b43e3e1d,572cb848-2b60-5b88-a730-597010b153de,0.757,,,epoch,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,
-584b52be-979f-57fa-913e-6b441231758c,572cb848-2b60-5b88-a730-597010b153de,0.735,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-5df9f1ed-d840-5ac8-b9bf-544d0c4f711b,572cb848-2b60-5b88-a730-597010b153de,0.458,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-5e465642-d31f-569f-9bcb-20239b10d9a8,572cb848-2b60-5b88-a730-597010b153de,0.7,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-6021526e-96c9-5a69-b4bb-a3364b585af7,572cb848-2b60-5b88-a730-597010b153de,0.791,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-60b5b7fd-5ad4-5fbe-b32a-ebb27a8f6c98,572cb848-2b60-5b88-a730-597010b153de,0.7771921076999786,0.003511991116435306,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-62196f6d-0cf3-5142-a66e-47efe1520383,572cb848-2b60-5b88-a730-597010b153de,0.686,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,
-648b9ec1-f0e4-58ee-ab8a-a72f1b866619,572cb848-2b60-5b88-a730-597010b153de,0.759,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-6624f81d-62e6-5b33-9f1a-de9b7ca26060,572cb848-2b60-5b88-a730-597010b153de,0.574,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,
-68234935-1d21-54ea-9288-18a3ec1de754,572cb848-2b60-5b88-a730-597010b153de,0.734,,,epoch,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,
-6980ca4a-8e28-576c-a327-178438350630,572cb848-2b60-5b88-a730-597010b153de,0.68,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-6c4bc89c-df7e-5713-ac5b-93e9f0e37d87,572cb848-2b60-5b88-a730-597010b153de,0.423,,,epoch,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,
-6cfe95c0-5e74-53e7-8639-a22305eb33c6,572cb848-2b60-5b88-a730-597010b153de,0.82,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-70d0edf4-2abc-570a-845d-433c73c0aca0,572cb848-2b60-5b88-a730-597010b153de,0.565,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-70fc2cc7-dc79-5630-9dbc-d377d009f441,572cb848-2b60-5b88-a730-597010b153de,0.901652186298248,0.0025129243249493367,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-71e373fe-05c4-55d4-b69d-218517e6315a,572cb848-2b60-5b88-a730-597010b153de,0.752,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-73c1debc-e12f-5d1a-acbc-06b1ce8d63b8,572cb848-2b60-5b88-a730-597010b153de,0.844,,,epoch,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,
-7410d386-29ee-5d20-89ca-12baf77706fc,572cb848-2b60-5b88-a730-597010b153de,0.9235863837060247,0.0022418248181887246,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-744a4413-480f-5cd1-a82e-de29142c9b0e,572cb848-2b60-5b88-a730-597010b153de,0.9031476997578692,0.002495812153617857,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-74e215b7-9abd-5028-8805-cfd17d748c10,572cb848-2b60-5b88-a730-597010b153de,0.688,,,epoch,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,
-7512466c-9c9d-549d-b07e-afcf94cc7a39,572cb848-2b60-5b88-a730-597010b153de,0.8891756272401433,0.002657763493966948,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-7563a4cf-26e5-529b-82db-ac7ef2bb6b84,572cb848-2b60-5b88-a730-597010b153de,0.388,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-769741fa-2ef7-5692-a69b-5d3170617006,572cb848-2b60-5b88-a730-597010b153de,0.699,,,epoch,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,
-77ac7ac5-1b70-5d48-9e7b-c430bbc7bb98,572cb848-2b60-5b88-a730-597010b153de,0.784,,,epoch,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,
-795192fd-4c8a-5aac-b803-52b1cd3fcccc,572cb848-2b60-5b88-a730-597010b153de,0.8916108816407919,0.0026233609965016324,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-79a9599e-94aa-5eb2-a701-eb38e02f6013,572cb848-2b60-5b88-a730-597010b153de,0.536,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-7a97dac7-5010-53bf-b803-9f32ef94db8c,572cb848-2b60-5b88-a730-597010b153de,0.9227318045862412,0.002253282610532143,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-7c63d6d4-ecf8-533d-b53c-18f11f73b005,572cb848-2b60-5b88-a730-597010b153de,0.6,,,epoch,"Scaling Language Models: Methods, Analysis & Insights from Training Gopher",http://arxiv.org/abs/2112.11446,
-7d6eca9e-c0dc-5065-af0e-8c5e4e718220,572cb848-2b60-5b88-a730-597010b153de,0.35,,,epoch,Falcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,
-7e6f1515-4e55-5e73-a589-8348bc1c1df1,572cb848-2b60-5b88-a730-597010b153de,0.735,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,
-802caad5-1bff-5be7-89b5-f56833caac9f,572cb848-2b60-5b88-a730-597010b153de,0.42,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-85718c2a-4aea-5b1d-8377-e52a1e078ff8,572cb848-2b60-5b88-a730-597010b153de,0.818,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,
-876819dc-8a1a-535e-8c81-e28466707c99,572cb848-2b60-5b88-a730-597010b153de,0.687,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-8876a4fc-dc6e-5545-ade3-59735e751310,572cb848-2b60-5b88-a730-597010b153de,0.688,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-889d8957-edfb-53c4-9791-6c29a8c260f7,572cb848-2b60-5b88-a730-597010b153de,0.846,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-8b894406-85fc-569b-82c0-de42e84375f8,572cb848-2b60-5b88-a730-597010b153de,0.9359777809428856,0.0020657400350330064,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-8c1b440f-1bbf-5fd1-a8bb-d87867fc52ac,572cb848-2b60-5b88-a730-597010b153de,0.845,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-90083386-cc59-54db-b14f-5aa5c679828a,572cb848-2b60-5b88-a730-597010b153de,0.282,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,
-916a78df-d4b1-511e-8a37-9c5d37fd4c4c,572cb848-2b60-5b88-a730-597010b153de,0.394,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-91c91813-1601-56c9-a24c-d7bede4477fe,572cb848-2b60-5b88-a730-597010b153de,0.727,,,epoch,Inflection-1,https://inflection.ai/blog/inflection-1,
-95b716a4-ffb8-5772-b6bd-497b4b6ed751,572cb848-2b60-5b88-a730-597010b153de,0.91917105825381,0.0023001658558818366,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-97c03db3-6ec6-5a22-be7f-6f631f241e63,572cb848-2b60-5b88-a730-597010b153de,0.793,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-97ebca52-d1b5-5737-b4c3-2c6b041d48d9,572cb848-2b60-5b88-a730-597010b153de,0.7748896168636946,0.0035244813732935713,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-9878f29b-f301-5fbd-898f-69262e050757,572cb848-2b60-5b88-a730-597010b153de,0.871,,,epoch,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,
-9a31f1f8-985f-5d6e-ab3f-cc7c9746d708,572cb848-2b60-5b88-a730-597010b153de,0.934767127189859,0.002083831042747347,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-9a7d9480-f1b5-512b-8aff-6b9ccfeef59e,572cb848-2b60-5b88-a730-597010b153de,0.853,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,
-9c3cfb92-d076-5cbf-bc5f-f1777ab1d1f9,572cb848-2b60-5b88-a730-597010b153de,0.9188861985472155,0.0023038583701666376,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-9d2ad9e3-497f-5a56-9bf7-ecc9e27d39d2,572cb848-2b60-5b88-a730-597010b153de,0.763,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,
-9e043540-7469-5c81-b963-4c61d5d7f10c,572cb848-2b60-5b88-a730-597010b153de,0.9094146133029483,0.0024220749100950893,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-a147126b-5c8d-528d-a880-61412bdb9df5,572cb848-2b60-5b88-a730-597010b153de,0.9300669420310497,0.0021521666584213665,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-a202cc43-3e07-5f06-bd3a-85840cc73723,572cb848-2b60-5b88-a730-597010b153de,0.78,,,epoch,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,
-a25ed5eb-0eda-50ee-9f9d-42995bf60434,572cb848-2b60-5b88-a730-597010b153de,0.778,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-a30435c9-0f32-5bad-9e84-32acb0c8933f,572cb848-2b60-5b88-a730-597010b153de,0.8948155533399801,0.002588928525681684,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-a396877f-9252-5c93-9ff0-bcd0d28a8f4b,572cb848-2b60-5b88-a730-597010b153de,0.376,,,epoch,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463,
-a4f8025e-fc35-586f-a361-2ae32162be1c,572cb848-2b60-5b88-a730-597010b153de,0.785,,,epoch,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,
-a50fdd81-643a-5707-883c-717a15faaca6,572cb848-2b60-5b88-a730-597010b153de,0.8587808004557755,0.0029387698209140814,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-a5e24a43-5780-5edc-bb7d-28f37b2958d1,572cb848-2b60-5b88-a730-597010b153de,0.6759008688221051,0.003949644169903062,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-a679bdc5-4a86-5902-8851-5b3c9ae2024d,572cb848-2b60-5b88-a730-597010b153de,0.661,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-a735c069-6efe-58ad-88af-397f1b5e36fb,572cb848-2b60-5b88-a730-597010b153de,0.799,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,
-a85710df-0bb2-5fd2-863e-96dd590d7474,572cb848-2b60-5b88-a730-597010b153de,0.863,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,
-aa171667-405f-5abd-ba45-085ecbe4dddb,572cb848-2b60-5b88-a730-597010b153de,0.813,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-ab094032-5f8a-543c-912c-d48fb9e09d63,572cb848-2b60-5b88-a730-597010b153de,0.9339225889229452,0.0020973002636838775,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-ab48808c-0ef0-585f-b09a-adba11821908,572cb848-2b60-5b88-a730-597010b153de,0.675,,,epoch,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,
-ab599934-758d-5c9b-a2d5-be23ea38cf4d,572cb848-2b60-5b88-a730-597010b153de,0.8097849309215212,0.0033119581500217856,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-ae2ba523-d13a-56b7-a9f8-ddc9a9586f04,572cb848-2b60-5b88-a730-597010b153de,0.584,,,epoch,Falcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,
-afe8c640-35dd-5023-82da-0e033303d346,572cb848-2b60-5b88-a730-597010b153de,0.61,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,
-b1626c4d-f53f-5d92-bcb2-66ba433b85fe,572cb848-2b60-5b88-a730-597010b153de,0.258,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-b1d1428d-820f-524f-a0da-2c9175c36337,572cb848-2b60-5b88-a730-597010b153de,0.793,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-b22997e4-5610-5a24-8354-c760155cfa57,572cb848-2b60-5b88-a730-597010b153de,0.6274747187010398,0.004079937659771275,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-b2635333-687d-543b-9a45-e03279e5184a,572cb848-2b60-5b88-a730-597010b153de,0.363,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,
-b28eb646-9c56-5f70-9fa3-6ce81b769dd0,572cb848-2b60-5b88-a730-597010b153de,0.405,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-b32fb225-1781-5336-80b6-9506ad9e2452,572cb848-2b60-5b88-a730-597010b153de,0.9010824668850592,0.0025193960464310714,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-b4ec49ae-5496-5ac9-a1a3-c9b6cfc960a6,572cb848-2b60-5b88-a730-597010b153de,0.599,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,
-b5cb2318-c25d-5e69-a0a4-26e4b878e958,572cb848-2b60-5b88-a730-597010b153de,0.7712576556046147,0.0035444639470561734,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-b6e0435f-0fe8-57c5-a303-1fc113594486,572cb848-2b60-5b88-a730-597010b153de,0.689,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-b6f4cd1f-b377-545f-ab3c-d74a0fc596e3,572cb848-2b60-5b88-a730-597010b153de,0.721,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-baac4101-72fc-5e5a-998e-f7b1489319bf,572cb848-2b60-5b88-a730-597010b153de,0.859,,,epoch,Gemini 1.5 Report,https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf,
-bb85a861-3183-56e6-a10a-ec50a43d4eee,572cb848-2b60-5b88-a730-597010b153de,0.625,,,epoch,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,
-c04ed4ab-9cda-56a2-9056-c3f5d0d19f05,572cb848-2b60-5b88-a730-597010b153de,0.9329867540236434,0.0021100638719209054,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-c0e82288-d8ea-5fe4-9fb9-3fbd3028517a,572cb848-2b60-5b88-a730-597010b153de,0.262,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,
-c494bab3-30c1-582d-a80c-d887518f453d,572cb848-2b60-5b88-a730-597010b153de,0.9164648910411622,0.0023349090749219385,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-c593d704-7f66-587a-8100-ef60d2428716,572cb848-2b60-5b88-a730-597010b153de,0.9207377866400798,0.002279704814996363,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-c61bc40a-403f-5ca2-8886-38dedb2c83ee,572cb848-2b60-5b88-a730-597010b153de,0.9413901153681812,0.0019822014318439094,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-c64cdec4-c2d0-5f27-9dc9-a43c40da41af,572cb848-2b60-5b88-a730-597010b153de,0.8396239851872953,0.003096632462471276,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-cb8fdec5-c706-5ab2-8ef6-966f84289dc1,572cb848-2b60-5b88-a730-597010b153de,0.9396809571286141,0.002009069539071641,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-cbc29052-d064-5b85-b213-f88eed79cdca,572cb848-2b60-5b88-a730-597010b153de,0.626,,,epoch,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288,
-ccacd233-2d75-5c99-8f77-042569b07a1d,572cb848-2b60-5b88-a730-597010b153de,0.251,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,
-cceb5fba-bf7d-5d81-9ea6-b91c24ac85db,572cb848-2b60-5b88-a730-597010b153de,0.308,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,
-cf1b7899-529d-57c8-8974-3a0d44fa5ce6,572cb848-2b60-5b88-a730-597010b153de,0.65,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,
-cff3b6dd-1ba6-5de3-9f01-56cf7783abb5,572cb848-2b60-5b88-a730-597010b153de,0.64,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-d008ae86-fec9-5e72-b3c1-acac819a44ba,572cb848-2b60-5b88-a730-597010b153de,0.556,,,epoch,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,
-d192dc2b-749f-5762-be1b-b6af1465a4c8,572cb848-2b60-5b88-a730-597010b153de,0.684,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,
-d1daf468-a9d9-59b3-923b-be379522f7ab,572cb848-2b60-5b88-a730-597010b153de,0.5727816550348953,0.004174428549199541,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-d1e6c05f-f389-50eb-928a-7451aa92dcb9,572cb848-2b60-5b88-a730-597010b153de,0.587,,,epoch,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,
-d2cf1e5e-2732-5276-9921-7305e809bc35,572cb848-2b60-5b88-a730-597010b153de,0.686,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-d451030c-63c6-5b8d-92be-ce8e50f33834,572cb848-2b60-5b88-a730-597010b153de,0.896168636946304,0.0025741667920896488,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-d7fc6eac-b749-56f3-ad44-0523249219bf,572cb848-2b60-5b88-a730-597010b153de,0.509,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,
-d8ffd28a-2781-5ba3-9285-1a855318578f,572cb848-2b60-5b88-a730-597010b153de,0.744,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-db210d2d-9fd6-5b51-b481-16d038c73444,572cb848-2b60-5b88-a730-597010b153de,0.881,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,
-de705bfb-0c9c-51e0-8dc5-ac35f72fd6ff,572cb848-2b60-5b88-a730-597010b153de,0.587,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,
-def8f283-1576-562c-81c8-3db93aa5a7c3,572cb848-2b60-5b88-a730-597010b153de,0.9139011536818116,0.0023671501923602043,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-dfdcd706-2b34-54ff-bb92-5930714047b9,572cb848-2b60-5b88-a730-597010b153de,0.714,,,epoch,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,
-e0798bba-b6ab-53df-abc2-644c48d85063,572cb848-2b60-5b88-a730-597010b153de,0.612,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-e0d02856-1db1-5660-8957-dd11bae9e534,572cb848-2b60-5b88-a730-597010b153de,0.9524996439253668,0.0017949748955075387,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-e10034d4-2293-57b9-8b9d-804085279068,572cb848-2b60-5b88-a730-597010b153de,0.5416,,,epoch,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,
-e17e814c-ab10-5e4e-8cd3-a10831fc7461,572cb848-2b60-5b88-a730-597010b153de,0.688,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-e399bbba-49d5-5333-a78a-6fa4c174504b,572cb848-2b60-5b88-a730-597010b153de,0.9415787973781704,0.0019796295208822216,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-e485072b-80f5-5cc0-9cbe-4d81760f22c7,572cb848-2b60-5b88-a730-597010b153de,0.9125480700754878,0.002383911396621811,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-e5f63e5e-8a9e-572a-ad11-0c75e46a4b4f,572cb848-2b60-5b88-a730-597010b153de,0.77,,,epoch,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,
-e5fb2d63-cc91-567b-825b-8fdabf591cd3,572cb848-2b60-5b88-a730-597010b153de,0.732,,,epoch,Releasing Claude Instant 1.2,https://www.anthropic.com/news/releasing-claude-instant-1-2,
-e7aa6b50-5cd3-5072-bb80-400e22f05047,572cb848-2b60-5b88-a730-597010b153de,0.479,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,
-eb51562e-effb-5407-91ca-9fc4d497f59d,572cb848-2b60-5b88-a730-597010b153de,0.865,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-ec3af7b6-3cae-546b-9b52-e8dd177060fc,572cb848-2b60-5b88-a730-597010b153de,0.626,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-ed546fcd-64e7-5df4-8101-f910b797a7db,572cb848-2b60-5b88-a730-597010b153de,0.706,,,epoch,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,
-ee56a33c-9ea1-57c7-a419-33a650636eba,572cb848-2b60-5b88-a730-597010b153de,0.9004415325452215,0.0025266459841940306,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-f15989aa-56c0-5f11-9d65-d3267ad4f026,572cb848-2b60-5b88-a730-597010b153de,0.77,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-f1851caf-6795-5c5c-a9e9-6ad2668e2e45,572cb848-2b60-5b88-a730-597010b153de,0.477,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,
-f28c936a-3acf-57c1-96f1-6ebc1eaca363,572cb848-2b60-5b88-a730-597010b153de,0.8772966813844182,0.0027687193311316835,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-f436b4dd-088f-573e-86e2-cef2647e208a,572cb848-2b60-5b88-a730-597010b153de,0.5760575416607321,0.004170267616201122,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-f4da164f-bed2-56a8-996c-d9e4a63284a2,572cb848-2b60-5b88-a730-597010b153de,0.551,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,
-f525c6a7-0b9d-5822-9988-8c7ee00e8e7e,572cb848-2b60-5b88-a730-597010b153de,0.592,,,epoch,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,
-f603f731-bd9b-51e6-b40b-0e4569091392,572cb848-2b60-5b88-a730-597010b153de,0.356,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,
-f6521b57-572c-5c47-a59c-cdc9298174e0,572cb848-2b60-5b88-a730-597010b153de,0.263,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,
-f73d0376-df40-52a9-88bd-e4ff240f2643,572cb848-2b60-5b88-a730-597010b153de,0.9452357214072069,0.001919978138503506,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
-f75d784a-f32d-5bee-bb36-eb83735454b8,572cb848-2b60-5b88-a730-597010b153de,0.694,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-f7caafe5-6c45-54fb-872f-880a2fb96069,572cb848-2b60-5b88-a730-597010b153de,0.803,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-f87b6bf9-9171-5467-bcd6-ea744b4c1e38,572cb848-2b60-5b88-a730-597010b153de,0.842,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-fc88657c-e2e7-5b8a-9e77-87845fd09a28,572cb848-2b60-5b88-a730-597010b153de,0.869,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-fde65c8e-7992-52fe-854f-0439e4245541,572cb848-2b60-5b88-a730-597010b153de,0.599,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-fe118602-7980-5b85-bbd9-4feb9e7eb9ca,572cb848-2b60-5b88-a730-597010b153de,0.366,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,
-fed155d2-f6ea-5e34-99da-0f5a37e6ab09,572cb848-2b60-5b88-a730-597010b153de,0.673,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,
-ffff309d-3f77-5e99-abc8-9072219aeb80,572cb848-2b60-5b88-a730-597010b153de,0.750106822389973,0.0036535604117561736,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,
+0110ae22-80d3-5180-8053-aa251d0f5a4e,572cb848-2b60-5b88-a730-597010b153de,0.797,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+0413d73c-7ab7-5a13-992e-0dfa97b70b2a,572cb848-2b60-5b88-a730-597010b153de,0.4989,,,epoch,INTELLECT-1 Technical Report,https://arxiv.org/abs/2412.01152,full
+04a694d8-9856-5570-ad47-97849831b6e2,572cb848-2b60-5b88-a730-597010b153de,0.9382566585956417,0.0020311099201047096,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+06b1d506-8ef8-5630-9824-5ceb3ca9df60,572cb848-2b60-5b88-a730-597010b153de,0.364,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+08d9de29-5d5d-5567-94f6-ea33f45ad73e,572cb848-2b60-5b88-a730-597010b153de,0.738,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+0aaa33a7-68e9-55c7-beb3-7690c708a647,572cb848-2b60-5b88-a730-597010b153de,0.479,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,full
+0b0211a2-6338-53bc-8e54-9f7f83babc21,572cb848-2b60-5b88-a730-597010b153de,0.537,,,epoch,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,full
+0d79391a-c376-5ffe-b7bf-4b56d1bac816,572cb848-2b60-5b88-a730-597010b153de,0.778,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+0df72405-2522-5d4e-9134-5194d0b53640,572cb848-2b60-5b88-a730-597010b153de,0.757,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+0f4c509b-64de-599a-a793-c5bb8bd49ae3,572cb848-2b60-5b88-a730-597010b153de,0.848,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,full
+0f650a33-dc38-52de-9f1c-a3bff1f0fde4,572cb848-2b60-5b88-a730-597010b153de,0.9441674975074775,0.0019375173727556477,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+190c9256-dd6b-58f3-a4ba-8a1b61734bec,572cb848-2b60-5b88-a730-597010b153de,0.876940606751175,0.002772170963667143,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+194e96b4-d28a-520b-89fb-9aaf9af3e8d1,572cb848-2b60-5b88-a730-597010b153de,0.708,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+1aeaa8cc-8bca-5cc4-b5fd-20b0db35243a,572cb848-2b60-5b88-a730-597010b153de,0.824,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+1cfcfb62-f81b-5a86-8e39-d7304226940d,572cb848-2b60-5b88-a730-597010b153de,0.9386127332,0.002025628993877551,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+1ecd215f-37d1-5d9b-8a11-dc332bbebe33,572cb848-2b60-5b88-a730-597010b153de,0.605,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+1f85e0a1-f915-595d-9f09-5943bd435fe6,572cb848-2b60-5b88-a730-597010b153de,0.928286568864834,0.0021773027427025513,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+203f1a5f-f762-50e4-bd84-1f6010ea83cf,572cb848-2b60-5b88-a730-597010b153de,0.641,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+2100e63c-ec66-532d-bb4a-0443dfa8914f,572cb848-2b60-5b88-a730-597010b153de,0.81398661159379,0.003283660646397704,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+211d87a3-a319-52a9-a65c-622f10f6cfe4,572cb848-2b60-5b88-a730-597010b153de,0.569,,,epoch,Falcon2-11B Technical ReportFalcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,full
+221eb942-ffb1-5e7b-a004-600f2240047e,572cb848-2b60-5b88-a730-597010b153de,0.423,,,epoch,Gemma: Open Models Based on Gemini Research and Technology,https://arxiv.org/pdf/2403.08295,full
+254b0e39-958f-5f4f-9379-771eeea856cd,572cb848-2b60-5b88-a730-597010b153de,0.8513032331576699,0.003002413053165153,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+28b0b42b-a3e9-5983-97dc-59f029144d1a,572cb848-2b60-5b88-a730-597010b153de,0.706,,,epoch,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867,full
+2a541527-675f-5356-b4ee-4f449eb5c8a4,572cb848-2b60-5b88-a730-597010b153de,0.634,,,epoch,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288,full
+2b4771da-53fc-56a4-82ca-0f1558911b94,572cb848-2b60-5b88-a730-597010b153de,0.257,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,full
+2b8a72dc-6791-5686-a53e-4609964fc31e,572cb848-2b60-5b88-a730-597010b153de,0.729,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+2c17c085-249a-56ec-b886-a1c2b456a218,572cb848-2b60-5b88-a730-597010b153de,0.663,,,epoch,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,full
+2dfd6c03-49bb-592a-9b38-2c254be4c818,572cb848-2b60-5b88-a730-597010b153de,0.51,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,full
+30465aca-c070-5874-a70f-4f90c0185458,572cb848-2b60-5b88-a730-597010b153de,0.7,,,epoch,GPT-4 Technical Report,https://arxiv.org/pdf/2303.08774,full
+3071639d-5be1-5a32-a114-b374ebf24a26,572cb848-2b60-5b88-a730-597010b153de,0.9182452642073778,0.002312135828851965,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+318de742-7d7e-5306-a6f4-3a8a02ef8cae,572cb848-2b60-5b88-a730-597010b153de,0.9453781512605042,0.0019176242516829463,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+31a200c8-d0e6-5040-b603-5d2ea8d58414,572cb848-2b60-5b88-a730-597010b153de,0.8,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+3535a73f-153a-5c53-b82e-991ef3a8389a,572cb848-2b60-5b88-a730-597010b153de,0.8221051132317334,0.0032271781666609184,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+3653a9c7-329a-5229-ba85-3bfdde8f258d,572cb848-2b60-5b88-a730-597010b153de,0.582,,,epoch,Qwen Technical Report,https://arxiv.org/abs/2309.16609,full
+36dffa4f-7102-505c-bc25-e1b8c38be478,572cb848-2b60-5b88-a730-597010b153de,0.9417461900014243,0.001976544692154896,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+39bbc212-b924-545f-af28-a227674747c1,572cb848-2b60-5b88-a730-597010b153de,0.9393960974220197,0.0020135026560390546,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+3dc1b26c-e055-58bd-914a-038c53203446,572cb848-2b60-5b88-a730-597010b153de,0.796,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+3f56cd83-649b-52da-9e6d-3cefe0f48b4d,572cb848-2b60-5b88-a730-597010b153de,0.864,,,epoch,GPT-4 Technical Report,https://arxiv.org/pdf/2303.08774,full
+4216f328-a9a2-55a9-815d-dde8dcb69e73,572cb848-2b60-5b88-a730-597010b153de,0.8951004130465746,0.002585831985427449,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+42af4551-0280-51ca-90fc-175670bdd1e5,572cb848-2b60-5b88-a730-597010b153de,0.262,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,full
+42b8c4ef-474f-5b1c-aefc-b54117396379,572cb848-2b60-5b88-a730-597010b153de,0.299,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,full
+43fe3038-26c1-5583-a144-e049c587cbf3,572cb848-2b60-5b88-a730-597010b153de,0.8808574277168495,0.002733781699067296,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+4527b7b1-5ea3-5424-b003-0b03d59f1860,572cb848-2b60-5b88-a730-597010b153de,0.9247258225324028,0.0022264197058798076,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+452e14b5-7e75-5c61-893c-4e31caf7b1c0,572cb848-2b60-5b88-a730-597010b153de,0.779,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+4575ecfd-1307-5529-801c-828d7183d439,572cb848-2b60-5b88-a730-597010b153de,0.9031476997578692,0.002495812153617857,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+46550a8f-5545-531b-b37f-26aa0905c163,572cb848-2b60-5b88-a730-597010b153de,0.652,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+47074565-ab4c-5510-9867-172d77a733b5,572cb848-2b60-5b88-a730-597010b153de,0.801,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+4967b8bf-c70b-5249-bb31-08771919d430,572cb848-2b60-5b88-a730-597010b153de,0.561,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+4ac9780c-6745-5877-9906-dfb8d06003e1,572cb848-2b60-5b88-a730-597010b153de,0.85,,,epoch,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,full
+4f55f66c-f89b-5a17-b3b6-178033bf0924,572cb848-2b60-5b88-a730-597010b153de,0.516,,,epoch,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,full
+515946bc-a14f-50af-b015-26a251ba217d,572cb848-2b60-5b88-a730-597010b153de,0.8800740635237145,0.0027415344377398473,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+52cb2f61-b60e-51ca-9965-8f2f2a54ac83,572cb848-2b60-5b88-a730-597010b153de,0.8151260504201681,0.0032758784679566837,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+53d79bba-1f06-5f45-bac3-8ef88e9909a3,572cb848-2b60-5b88-a730-597010b153de,0.824,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+5497bab7-7579-54c1-9408-7a90c63ef218,572cb848-2b60-5b88-a730-597010b153de,0.827,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+54c85152-6635-5c5a-9132-83b8470c32ed,572cb848-2b60-5b88-a730-597010b153de,0.439,,,epoch,"Scaling Language Models: Methods, Analysis & Insights from Training Gopher",http://arxiv.org/abs/2112.11446,full
+551a5400-1b6f-5e7d-9612-d083268c4832,572cb848-2b60-5b88-a730-597010b153de,0.693,,,epoch,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,full
+579d34db-d5b0-59de-8ded-a1ed3d10ec4e,572cb848-2b60-5b88-a730-597010b153de,0.584,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+57aaae76-49e7-5b7f-bac8-90b0b43e3e1d,572cb848-2b60-5b88-a730-597010b153de,0.757,,,epoch,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,full
+584b52be-979f-57fa-913e-6b441231758c,572cb848-2b60-5b88-a730-597010b153de,0.735,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+5df9f1ed-d840-5ac8-b9bf-544d0c4f711b,572cb848-2b60-5b88-a730-597010b153de,0.458,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+5e465642-d31f-569f-9bcb-20239b10d9a8,572cb848-2b60-5b88-a730-597010b153de,0.7,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+6021526e-96c9-5a69-b4bb-a3364b585af7,572cb848-2b60-5b88-a730-597010b153de,0.791,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+60b5b7fd-5ad4-5fbe-b32a-ebb27a8f6c98,572cb848-2b60-5b88-a730-597010b153de,0.7771921076999786,0.003511991116435306,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+62196f6d-0cf3-5142-a66e-47efe1520383,572cb848-2b60-5b88-a730-597010b153de,0.686,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,full
+648b9ec1-f0e4-58ee-ab8a-a72f1b866619,572cb848-2b60-5b88-a730-597010b153de,0.759,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+6624f81d-62e6-5b33-9f1a-de9b7ca26060,572cb848-2b60-5b88-a730-597010b153de,0.574,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,full
+68234935-1d21-54ea-9288-18a3ec1de754,572cb848-2b60-5b88-a730-597010b153de,0.734,,,epoch,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,full
+6980ca4a-8e28-576c-a327-178438350630,572cb848-2b60-5b88-a730-597010b153de,0.68,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+6c4bc89c-df7e-5713-ac5b-93e9f0e37d87,572cb848-2b60-5b88-a730-597010b153de,0.423,,,epoch,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,full
+6cfe95c0-5e74-53e7-8639-a22305eb33c6,572cb848-2b60-5b88-a730-597010b153de,0.82,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+70d0edf4-2abc-570a-845d-433c73c0aca0,572cb848-2b60-5b88-a730-597010b153de,0.565,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+70fc2cc7-dc79-5630-9dbc-d377d009f441,572cb848-2b60-5b88-a730-597010b153de,0.901652186298248,0.0025129243249493367,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+71e373fe-05c4-55d4-b69d-218517e6315a,572cb848-2b60-5b88-a730-597010b153de,0.752,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+73c1debc-e12f-5d1a-acbc-06b1ce8d63b8,572cb848-2b60-5b88-a730-597010b153de,0.844,,,epoch,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,full
+7410d386-29ee-5d20-89ca-12baf77706fc,572cb848-2b60-5b88-a730-597010b153de,0.9235863837060247,0.0022418248181887246,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+744a4413-480f-5cd1-a82e-de29142c9b0e,572cb848-2b60-5b88-a730-597010b153de,0.9031476997578692,0.002495812153617857,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+74e215b7-9abd-5028-8805-cfd17d748c10,572cb848-2b60-5b88-a730-597010b153de,0.688,,,epoch,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,full
+7512466c-9c9d-549d-b07e-afcf94cc7a39,572cb848-2b60-5b88-a730-597010b153de,0.8891756272401433,0.002657763493966948,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+7563a4cf-26e5-529b-82db-ac7ef2bb6b84,572cb848-2b60-5b88-a730-597010b153de,0.388,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+769741fa-2ef7-5692-a69b-5d3170617006,572cb848-2b60-5b88-a730-597010b153de,0.699,,,epoch,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,full
+77ac7ac5-1b70-5d48-9e7b-c430bbc7bb98,572cb848-2b60-5b88-a730-597010b153de,0.784,,,epoch,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,full
+795192fd-4c8a-5aac-b803-52b1cd3fcccc,572cb848-2b60-5b88-a730-597010b153de,0.8916108816407919,0.0026233609965016324,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+79a9599e-94aa-5eb2-a701-eb38e02f6013,572cb848-2b60-5b88-a730-597010b153de,0.536,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+7a97dac7-5010-53bf-b803-9f32ef94db8c,572cb848-2b60-5b88-a730-597010b153de,0.9227318045862412,0.002253282610532143,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+7c63d6d4-ecf8-533d-b53c-18f11f73b005,572cb848-2b60-5b88-a730-597010b153de,0.6,,,epoch,"Scaling Language Models: Methods, Analysis & Insights from Training Gopher",http://arxiv.org/abs/2112.11446,full
+7d6eca9e-c0dc-5065-af0e-8c5e4e718220,572cb848-2b60-5b88-a730-597010b153de,0.35,,,epoch,Falcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,full
+7e6f1515-4e55-5e73-a589-8348bc1c1df1,572cb848-2b60-5b88-a730-597010b153de,0.735,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,full
+802caad5-1bff-5be7-89b5-f56833caac9f,572cb848-2b60-5b88-a730-597010b153de,0.42,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+85718c2a-4aea-5b1d-8377-e52a1e078ff8,572cb848-2b60-5b88-a730-597010b153de,0.818,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,full
+876819dc-8a1a-535e-8c81-e28466707c99,572cb848-2b60-5b88-a730-597010b153de,0.687,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+8876a4fc-dc6e-5545-ade3-59735e751310,572cb848-2b60-5b88-a730-597010b153de,0.688,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+889d8957-edfb-53c4-9791-6c29a8c260f7,572cb848-2b60-5b88-a730-597010b153de,0.846,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+8b894406-85fc-569b-82c0-de42e84375f8,572cb848-2b60-5b88-a730-597010b153de,0.9359777809428856,0.0020657400350330064,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+8c1b440f-1bbf-5fd1-a8bb-d87867fc52ac,572cb848-2b60-5b88-a730-597010b153de,0.845,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+90083386-cc59-54db-b14f-5aa5c679828a,572cb848-2b60-5b88-a730-597010b153de,0.446,,,epoch,Qwen Technical Report,https://arxiv.org/abs/2309.16609,full
+916a78df-d4b1-511e-8a37-9c5d37fd4c4c,572cb848-2b60-5b88-a730-597010b153de,0.394,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+91c91813-1601-56c9-a24c-d7bede4477fe,572cb848-2b60-5b88-a730-597010b153de,0.727,,,epoch,Inflection-1,https://inflection.ai/blog/inflection-1,full
+95b716a4-ffb8-5772-b6bd-497b4b6ed751,572cb848-2b60-5b88-a730-597010b153de,0.91917105825381,0.0023001658558818366,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+97c03db3-6ec6-5a22-be7f-6f631f241e63,572cb848-2b60-5b88-a730-597010b153de,0.793,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+97ebca52-d1b5-5737-b4c3-2c6b041d48d9,572cb848-2b60-5b88-a730-597010b153de,0.7748896168636946,0.0035244813732935713,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+9878f29b-f301-5fbd-898f-69262e050757,572cb848-2b60-5b88-a730-597010b153de,0.871,,,epoch,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,full
+9a31f1f8-985f-5d6e-ab3f-cc7c9746d708,572cb848-2b60-5b88-a730-597010b153de,0.934767127189859,0.002083831042747347,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+9a7d9480-f1b5-512b-8aff-6b9ccfeef59e,572cb848-2b60-5b88-a730-597010b153de,0.853,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,full
+9c3cfb92-d076-5cbf-bc5f-f1777ab1d1f9,572cb848-2b60-5b88-a730-597010b153de,0.9188861985472155,0.0023038583701666376,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+9d2ad9e3-497f-5a56-9bf7-ecc9e27d39d2,572cb848-2b60-5b88-a730-597010b153de,0.763,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,full
+9e043540-7469-5c81-b963-4c61d5d7f10c,572cb848-2b60-5b88-a730-597010b153de,0.9094146133029483,0.0024220749100950893,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+a147126b-5c8d-528d-a880-61412bdb9df5,572cb848-2b60-5b88-a730-597010b153de,0.9300669420310497,0.0021521666584213665,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+a202cc43-3e07-5f06-bd3a-85840cc73723,572cb848-2b60-5b88-a730-597010b153de,0.78,,,epoch,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,full
+a25ed5eb-0eda-50ee-9f9d-42995bf60434,572cb848-2b60-5b88-a730-597010b153de,0.778,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+a30435c9-0f32-5bad-9e84-32acb0c8933f,572cb848-2b60-5b88-a730-597010b153de,0.8948155533399801,0.002588928525681684,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+a396877f-9252-5c93-9ff0-bcd0d28a8f4b,572cb848-2b60-5b88-a730-597010b153de,0.376,,,epoch,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463,full
+a4f8025e-fc35-586f-a361-2ae32162be1c,572cb848-2b60-5b88-a730-597010b153de,0.785,,,epoch,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,full
+a50fdd81-643a-5707-883c-717a15faaca6,572cb848-2b60-5b88-a730-597010b153de,0.8587808004557755,0.0029387698209140814,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+a5e24a43-5780-5edc-bb7d-28f37b2958d1,572cb848-2b60-5b88-a730-597010b153de,0.6759008688221051,0.003949644169903062,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+a679bdc5-4a86-5902-8851-5b3c9ae2024d,572cb848-2b60-5b88-a730-597010b153de,0.661,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+a735c069-6efe-58ad-88af-397f1b5e36fb,572cb848-2b60-5b88-a730-597010b153de,0.799,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,full
+a85710df-0bb2-5fd2-863e-96dd590d7474,572cb848-2b60-5b88-a730-597010b153de,0.863,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,full
+aa171667-405f-5abd-ba45-085ecbe4dddb,572cb848-2b60-5b88-a730-597010b153de,0.813,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+ab094032-5f8a-543c-912c-d48fb9e09d63,572cb848-2b60-5b88-a730-597010b153de,0.9339225889229452,0.0020973002636838775,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+ab48808c-0ef0-585f-b09a-adba11821908,572cb848-2b60-5b88-a730-597010b153de,0.675,,,epoch,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,full
+ab599934-758d-5c9b-a2d5-be23ea38cf4d,572cb848-2b60-5b88-a730-597010b153de,0.8097849309215212,0.0033119581500217856,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+ae2ba523-d13a-56b7-a9f8-ddc9a9586f04,572cb848-2b60-5b88-a730-597010b153de,0.584,,,epoch,Falcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,full
+afe8c640-35dd-5023-82da-0e033303d346,572cb848-2b60-5b88-a730-597010b153de,0.61,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,full
+b1626c4d-f53f-5d92-bcb2-66ba433b85fe,572cb848-2b60-5b88-a730-597010b153de,0.258,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+b1d1428d-820f-524f-a0da-2c9175c36337,572cb848-2b60-5b88-a730-597010b153de,0.793,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+b22997e4-5610-5a24-8354-c760155cfa57,572cb848-2b60-5b88-a730-597010b153de,0.6274747187010398,0.004079937659771275,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+b2635333-687d-543b-9a45-e03279e5184a,572cb848-2b60-5b88-a730-597010b153de,0.363,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,full
+b28eb646-9c56-5f70-9fa3-6ce81b769dd0,572cb848-2b60-5b88-a730-597010b153de,0.405,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+b32fb225-1781-5336-80b6-9506ad9e2452,572cb848-2b60-5b88-a730-597010b153de,0.9010824668850592,0.0025193960464310714,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+b4ec49ae-5496-5ac9-a1a3-c9b6cfc960a6,572cb848-2b60-5b88-a730-597010b153de,0.599,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,full
+b5cb2318-c25d-5e69-a0a4-26e4b878e958,572cb848-2b60-5b88-a730-597010b153de,0.7712576556046147,0.0035444639470561734,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+b6e0435f-0fe8-57c5-a303-1fc113594486,572cb848-2b60-5b88-a730-597010b153de,0.689,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+b6f4cd1f-b377-545f-ab3c-d74a0fc596e3,572cb848-2b60-5b88-a730-597010b153de,0.721,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+baac4101-72fc-5e5a-998e-f7b1489319bf,572cb848-2b60-5b88-a730-597010b153de,0.859,,,epoch,Gemini 1.5 Report,https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf,full
+bb85a861-3183-56e6-a10a-ec50a43d4eee,572cb848-2b60-5b88-a730-597010b153de,0.625,,,epoch,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,full
+c04ed4ab-9cda-56a2-9056-c3f5d0d19f05,572cb848-2b60-5b88-a730-597010b153de,0.9329867540236434,0.0021100638719209054,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+c0e82288-d8ea-5fe4-9fb9-3fbd3028517a,572cb848-2b60-5b88-a730-597010b153de,0.262,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,full
+c494bab3-30c1-582d-a80c-d887518f453d,572cb848-2b60-5b88-a730-597010b153de,0.9164648910411622,0.0023349090749219385,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+c593d704-7f66-587a-8100-ef60d2428716,572cb848-2b60-5b88-a730-597010b153de,0.9207377866400798,0.002279704814996363,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+c61bc40a-403f-5ca2-8886-38dedb2c83ee,572cb848-2b60-5b88-a730-597010b153de,0.9413901153681812,0.0019822014318439094,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+c64cdec4-c2d0-5f27-9dc9-a43c40da41af,572cb848-2b60-5b88-a730-597010b153de,0.8396239851872953,0.003096632462471276,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+cb8fdec5-c706-5ab2-8ef6-966f84289dc1,572cb848-2b60-5b88-a730-597010b153de,0.9396809571286141,0.002009069539071641,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+cbc29052-d064-5b85-b213-f88eed79cdca,572cb848-2b60-5b88-a730-597010b153de,0.626,,,epoch,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288,full
+ccacd233-2d75-5c99-8f77-042569b07a1d,572cb848-2b60-5b88-a730-597010b153de,0.251,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,full
+cceb5fba-bf7d-5d81-9ea6-b91c24ac85db,572cb848-2b60-5b88-a730-597010b153de,0.308,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,full
+cf1b7899-529d-57c8-8974-3a0d44fa5ce6,572cb848-2b60-5b88-a730-597010b153de,0.65,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,full
+cff3b6dd-1ba6-5de3-9f01-56cf7783abb5,572cb848-2b60-5b88-a730-597010b153de,0.64,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+d008ae86-fec9-5e72-b3c1-acac819a44ba,572cb848-2b60-5b88-a730-597010b153de,0.556,,,epoch,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,full
+d192dc2b-749f-5762-be1b-b6af1465a4c8,572cb848-2b60-5b88-a730-597010b153de,0.684,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,full
+d1daf468-a9d9-59b3-923b-be379522f7ab,572cb848-2b60-5b88-a730-597010b153de,0.5727816550348953,0.004174428549199541,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+d1e6c05f-f389-50eb-928a-7451aa92dcb9,572cb848-2b60-5b88-a730-597010b153de,0.587,,,epoch,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,full
+d2cf1e5e-2732-5276-9921-7305e809bc35,572cb848-2b60-5b88-a730-597010b153de,0.686,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+d451030c-63c6-5b8d-92be-ce8e50f33834,572cb848-2b60-5b88-a730-597010b153de,0.896168636946304,0.0025741667920896488,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+d7fc6eac-b749-56f3-ad44-0523249219bf,572cb848-2b60-5b88-a730-597010b153de,0.509,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,full
+d8ffd28a-2781-5ba3-9285-1a855318578f,572cb848-2b60-5b88-a730-597010b153de,0.744,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+db210d2d-9fd6-5b51-b481-16d038c73444,572cb848-2b60-5b88-a730-597010b153de,0.881,,,epoch,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,full
+de705bfb-0c9c-51e0-8dc5-ac35f72fd6ff,572cb848-2b60-5b88-a730-597010b153de,0.587,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,full
+def8f283-1576-562c-81c8-3db93aa5a7c3,572cb848-2b60-5b88-a730-597010b153de,0.9139011536818116,0.0023671501923602043,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+dfdcd706-2b34-54ff-bb92-5930714047b9,572cb848-2b60-5b88-a730-597010b153de,0.714,,,epoch,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,full
+e0798bba-b6ab-53df-abc2-644c48d85063,572cb848-2b60-5b88-a730-597010b153de,0.612,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+e0d02856-1db1-5660-8957-dd11bae9e534,572cb848-2b60-5b88-a730-597010b153de,0.9524996439253668,0.0017949748955075387,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+e10034d4-2293-57b9-8b9d-804085279068,572cb848-2b60-5b88-a730-597010b153de,0.5416,,,epoch,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,full
+e17e814c-ab10-5e4e-8cd3-a10831fc7461,572cb848-2b60-5b88-a730-597010b153de,0.688,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+e399bbba-49d5-5333-a78a-6fa4c174504b,572cb848-2b60-5b88-a730-597010b153de,0.9415787973781704,0.0019796295208822216,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+e485072b-80f5-5cc0-9cbe-4d81760f22c7,572cb848-2b60-5b88-a730-597010b153de,0.9125480700754878,0.002383911396621811,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+e5f63e5e-8a9e-572a-ad11-0c75e46a4b4f,572cb848-2b60-5b88-a730-597010b153de,0.77,,,epoch,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,full
+e5fb2d63-cc91-567b-825b-8fdabf591cd3,572cb848-2b60-5b88-a730-597010b153de,0.732,,,epoch,Releasing Claude Instant 1.2,https://www.anthropic.com/news/releasing-claude-instant-1-2,full
+e7aa6b50-5cd3-5072-bb80-400e22f05047,572cb848-2b60-5b88-a730-597010b153de,0.479,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,full
+eb51562e-effb-5407-91ca-9fc4d497f59d,572cb848-2b60-5b88-a730-597010b153de,0.865,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+ec3af7b6-3cae-546b-9b52-e8dd177060fc,572cb848-2b60-5b88-a730-597010b153de,0.626,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+ed546fcd-64e7-5df4-8101-f910b797a7db,572cb848-2b60-5b88-a730-597010b153de,0.706,,,epoch,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,full
+ee56a33c-9ea1-57c7-a419-33a650636eba,572cb848-2b60-5b88-a730-597010b153de,0.9004415325452215,0.0025266459841940306,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+f15989aa-56c0-5f11-9d65-d3267ad4f026,572cb848-2b60-5b88-a730-597010b153de,0.77,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+f1851caf-6795-5c5c-a9e9-6ad2668e2e45,572cb848-2b60-5b88-a730-597010b153de,0.477,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,full
+f28c936a-3acf-57c1-96f1-6ebc1eaca363,572cb848-2b60-5b88-a730-597010b153de,0.8772966813844182,0.0027687193311316835,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+f436b4dd-088f-573e-86e2-cef2647e208a,572cb848-2b60-5b88-a730-597010b153de,0.5760575416607321,0.004170267616201122,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+f4da164f-bed2-56a8-996c-d9e4a63284a2,572cb848-2b60-5b88-a730-597010b153de,0.551,,,epoch,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,full
+f525c6a7-0b9d-5822-9988-8c7ee00e8e7e,572cb848-2b60-5b88-a730-597010b153de,0.592,,,epoch,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,full
+f603f731-bd9b-51e6-b40b-0e4569091392,572cb848-2b60-5b88-a730-597010b153de,0.356,,,epoch,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,full
+f6521b57-572c-5c47-a59c-cdc9298174e0,572cb848-2b60-5b88-a730-597010b153de,0.263,,,epoch,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,full
+f73d0376-df40-52a9-88bd-e4ff240f2643,572cb848-2b60-5b88-a730-597010b153de,0.9452357214072069,0.001919978138503506,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
+f75d784a-f32d-5bee-bb36-eb83735454b8,572cb848-2b60-5b88-a730-597010b153de,0.694,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+f7caafe5-6c45-54fb-872f-880a2fb96069,572cb848-2b60-5b88-a730-597010b153de,0.803,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+f87b6bf9-9171-5467-bcd6-ea744b4c1e38,572cb848-2b60-5b88-a730-597010b153de,0.842,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+fc88657c-e2e7-5b8a-9e77-87845fd09a28,572cb848-2b60-5b88-a730-597010b153de,0.869,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+fde65c8e-7992-52fe-854f-0439e4245541,572cb848-2b60-5b88-a730-597010b153de,0.599,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+fe118602-7980-5b85-bbd9-4feb9e7eb9ca,572cb848-2b60-5b88-a730-597010b153de,0.366,,,epoch,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,full
+fed155d2-f6ea-5e34-99da-0f5a37e6ab09,572cb848-2b60-5b88-a730-597010b153de,0.673,,,epoch,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,HELM Lite
+ffff309d-3f77-5e99-abc8-9072219aeb80,572cb848-2b60-5b88-a730-597010b153de,0.750106822389973,0.0036535604117561736,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,full
 00be3a52-982c-51f7-b61e-c39d52e400c5,5a9a1867-e08c-518d-b86b-522ac5fb71a4,0.009136320401503,,,epoch,https://gbaeval.com/model/goose-minimax-m3,,
 04a694d8-9856-5570-ad47-97849831b6e2,5a9a1867-e08c-518d-b86b-522ac5fb71a4,0.8191067113363777,,,epoch,https://gbaeval.com/model/codex-gpt-6-1-sol,,
 07d7bc8b-bf75-5f7d-aa9e-af6a5fec6477,5a9a1867-e08c-518d-b86b-522ac5fb71a4,0.8480090800210761,,,epoch,https://gbaeval.com/model/claude-fable-5-2,,
@@ -1731,12 +1728,10 @@ fed155d2-f6ea-5e34-99da-0f5a37e6ab09,6246759f-70d0-5a8e-b557-6e04e8c5b556,0.49,,
 47074565-ab4c-5510-9867-172d77a733b5,64d870fa-e324-5c5a-a234-abb8b2fad313,0.732,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 4967b8bf-c70b-5249-bb31-08771919d430,64d870fa-e324-5c5a-a234-abb8b2fad313,0.652,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 50fbaf82-80e5-59a8-9d83-cb6e7c702263,64d870fa-e324-5c5a-a234-abb8b2fad313,0.745,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
-53d79bba-1f06-5f45-bac3-8ef88e9909a3,64d870fa-e324-5c5a-a234-abb8b2fad313,0.58,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 59d015ca-46f0-5675-814e-c9aec1abfc18,64d870fa-e324-5c5a-a234-abb8b2fad313,0.732,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 5e465642-d31f-569f-9bcb-20239b10d9a8,64d870fa-e324-5c5a-a234-abb8b2fad313,0.6609999999999999,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 648b9ec1-f0e4-58ee-ab8a-a72f1b866619,64d870fa-e324-5c5a-a234-abb8b2fad313,0.687,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 677f9fa9-1a44-5a22-b1e5-61a4e6d5f679,64d870fa-e324-5c5a-a234-abb8b2fad313,0.742,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
-6a8aab44-4a60-58d1-8a74-9ecfe5ac764a,64d870fa-e324-5c5a-a234-abb8b2fad313,0.74,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 6cfe95c0-5e74-53e7-8639-a22305eb33c6,64d870fa-e324-5c5a-a234-abb8b2fad313,0.7290000000000001,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 70fc2cc7-dc79-5630-9dbc-d377d009f441,64d870fa-e324-5c5a-a234-abb8b2fad313,0.755,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 7e3e2e05-0e00-5211-bc69-9b211248f244,64d870fa-e324-5c5a-a234-abb8b2fad313,0.758,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
@@ -1747,7 +1742,6 @@ fed155d2-f6ea-5e34-99da-0f5a37e6ab09,6246759f-70d0-5a8e-b557-6e04e8c5b556,0.49,,
 9cf06ff3-483b-5582-95ad-b93bf1ee2f74,64d870fa-e324-5c5a-a234-abb8b2fad313,0.768,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 a30435c9-0f32-5bad-9e84-32acb0c8933f,64d870fa-e324-5c5a-a234-abb8b2fad313,0.758,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 aa171667-405f-5abd-ba45-085ecbe4dddb,64d870fa-e324-5c5a-a234-abb8b2fad313,0.748,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
-b1d1428d-820f-524f-a0da-2c9175c36337,64d870fa-e324-5c5a-a234-abb8b2fad313,0.57,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 baac4101-72fc-5e5a-998e-f7b1489319bf,64d870fa-e324-5c5a-a234-abb8b2fad313,0.7190000000000001,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 cba2ed31-eaef-563a-a241-280fedc2b807,64d870fa-e324-5c5a-a234-abb8b2fad313,0.755,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 d78d0734-95a3-57d1-876c-cd11b66e9b27,64d870fa-e324-5c5a-a234-abb8b2fad313,0.523,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
@@ -1967,7 +1961,6 @@ a39a5036-c51d-5077-b6b4-01fb02bba351,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.8118
 a440b5a2-2106-5b29-8f2c-bd6b54b4dcb1,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.4848484848484848,0.0356071651653106,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fhp4x7bhBYhkQqZoZFf4dTZ.eval,
 a4f8025e-fc35-586f-a361-2ae32162be1c,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.3465909090909091,0.0250762559835514,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FmTa4f52zsEuxdrPy7WfQvX.eval,
 a51a210a-6d30-5193-8a32-b5681e7e2b3c,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.2392676767676767,0.0162788039127732,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FFGEsLTxzZ7fE9aq7DhdqZb.eval,
-a63d518c-a9e6-5ba9-a426-287062b2d91f,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.0928030303030303,0.0106634855736934,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FdszRh7ELyCEukWnwYnUxMp.eval,
 a72dc748-98c8-5db6-9319-6173a1b88da0,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.8882575757575758,0.0196384042004821,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FVw7spGUnJyf3vuzSjTcj2F.eval,
 a73fe160-4ed3-5b13-94ee-0bd9cbbd8017,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.490530303030303,0.0277174432619586,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FV2CVKXcEdLnEXmppjUEB9M.eval,
 a85710df-0bb2-5fd2-863e-96dd590d7474,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.4744318181818182,0.028523027562061,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FTxXS78Wg2pSCDbpmeJuzQn.eval,
@@ -1999,7 +1992,7 @@ bb9272ac-b15f-5c0f-b5fc-58c73b9696c7,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.5561
 bbd463a7-4c62-522c-9684-ace6f8f6fec4,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.8131313131313131,0.0277725333342189,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FKM4G49tQZB8ce67RxYGyMy.eval,
 bd8c2c09-1ff7-5eb7-88af-af27ff485507,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.8617424242424242,0.0207878360998519,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2F9nPyNrZxwtoT7eS4DZbQF6.eval,
 be1f69db-0624-58b9-b160-4e6e6e742cb7,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.4608585858585858,0.0259578300457906,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2Fd6JihAFVqUy3u9suNt4P3L.eval,
-be77f5d1-27f2-5b4d-ab8d-1fcb08f492ba,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.7878787878787878,0.0291265228345867,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FU5PsUdX2ak4kJ2hgnQkWnX.eval,
+be77f5d1-27f2-5b4d-ab8d-1fcb08f492ba,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.8167539267015707,0.0291265228345867,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FU5PsUdX2ak4kJ2hgnQkWnX.eval,
 bfa2a7f3-d319-5c0b-9353-eb3682e39257,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.9627525252525252,0.0128688465309724,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FoRxFiWKdd7DmcfFkg999ph.eval,
 bfd896ae-8b2b-52d7-8bd8-3eede5d82c7f,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.9166666666666666,0.0152425736299343,,epoch_live,Epoch AI internal evaluation,https://logs.epoch.ai/inspect-viewer/36231d6d/viewer.html?log_file=https%3A%2F%2Flogs.epoch.ai%2Finspect_ai_logs%2FnEJGtXGN588zynPkynZkxz.eval,
 c2c8cb8b-a221-5b54-82e3-3858421e8284,682f4533-6ba7-5ef3-9081-3f41ff7ab54c,0.9652777777777778,0.0120706101267513,,epoch_live,Epoch AI internal evaluation,,
@@ -3108,9 +3101,9 @@ f5a0bda3-faae-5e5d-81d8-02447eaf70eb,896676b1-e04f-5dad-a5a9-423b55bd5353,0.9125
 f87b6bf9-9171-5467-bcd6-ea744b4c1e38,896676b1-e04f-5dad-a5a9-423b55bd5353,0.7290000000000001,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 fed155d2-f6ea-5e34-99da-0f5a37e6ab09,896676b1-e04f-5dad-a5a9-423b55bd5353,0.36,,,rand,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,
 1cfcfb62-f81b-5a86-8e39-d7304226940d,8a97e2c9-3e8d-5f84-9da4-5d502d664ddd,0.535354,,,epoch,EpochAI,,
-1f50f5b7-b530-5c22-90e8-e4ad83b3afe0,8a97e2c9-3e8d-5f84-9da4-5d502d664ddd,0.7085859999999999,,,epoch,EpochAI,,
 3ae3be7a-98cf-500b-b96a-8f2cc42cb508,8a97e2c9-3e8d-5f84-9da4-5d502d664ddd,0.34057,,,epoch,EpochAI,,
 5653ca20-cca4-54a0-90d7-2a596e7dabcf,8a97e2c9-3e8d-5f84-9da4-5d502d664ddd,0.37996,,,epoch,EpochAI,,
+5e47af86-25cd-515c-ba72-0887760f9995,8a97e2c9-3e8d-5f84-9da4-5d502d664ddd,0.7085859999999999,,,epoch,EpochAI,,
 8bbeb26e-4de4-5385-a54f-10ebe3e46349,8a97e2c9-3e8d-5f84-9da4-5d502d664ddd,0.27834,,,epoch,EpochAI,,
 ab094032-5f8a-543c-912c-d48fb9e09d63,8a97e2c9-3e8d-5f84-9da4-5d502d664ddd,0.47576,,,epoch,EpochAI,,
 b339ecb6-520a-580e-9039-ba8d35bbb996,8a97e2c9-3e8d-5f84-9da4-5d502d664ddd,0.502525,,,epoch,EpochAI,,
@@ -6142,7 +6135,6 @@ f9fbf084-47df-59c1-98ad-bbb6b0b04481,ecf25073-c379-5472-ab88-b3df79e8aa65,0.591,
 70fc2cc7-dc79-5630-9dbc-d377d009f441,f43192c5-0d5d-5ccc-9fb5-9ed1a564be37,0.718500664893617,0.004099919993591888,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu-pro),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu-pro,
 7410d386-29ee-5d20-89ca-12baf77706fc,f43192c5-0d5d-5ccc-9fb5-9ed1a564be37,0.8668550531914894,0.0030971247221535715,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu-pro),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu-pro,
 744a4413-480f-5cd1-a82e-de29142c9b0e,f43192c5-0d5d-5ccc-9fb5-9ed1a564be37,0.8103390957446809,0.00357392482085699,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu-pro),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu-pro,
-7512466c-9c9d-549d-b07e-afcf94cc7a39,f43192c5-0d5d-5ccc-9fb5-9ed1a564be37,0.660904255319149,0.004315722899104231,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu-pro),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu-pro,
 782280fe-92fa-5caa-9aa3-91d71a699e89,f43192c5-0d5d-5ccc-9fb5-9ed1a564be37,0.9128699700698372,0.0025714832625606636,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu-pro),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu-pro,
 795192fd-4c8a-5aac-b803-52b1cd3fcccc,f43192c5-0d5d-5ccc-9fb5-9ed1a564be37,0.8121675531914894,0.0035606659665211736,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu-pro),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu-pro,
 7a97dac7-5010-53bf-b803-9f32ef94db8c,f43192c5-0d5d-5ccc-9fb5-9ed1a564be37,0.8636136968085106,0.0031287311618583675,Kaggle Open Benchmarks,kaggle,Kaggle Open Benchmarks (open-benchmarks/mmlu-pro),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu-pro,
