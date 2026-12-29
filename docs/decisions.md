@@ -725,3 +725,21 @@ Asked by the user after four passes that kept finding errors: are the correction
 - **Claude Fable 5 at low effort: 0.817 stays.** The empty answers stopped on `content_filter`: refusals, not truncations, so the condition left open on 2026-12-27 is settled.
 - **Gemini 2.5 Pro preview 05-06: 0.667 stays.** Its wrong answers are really wrong.
 - **DeepSeek-R1-0528-Qwen3-8B: stays dropped, cause found.** The text comes out with raw tokenizer symbols (`ANSWER:ĠA` for `ANSWER: A`): a right answer, probably not parsed. The run of the same model on OTIS Mock AIME (0.439) started 15 seconds later; its log is not read, and the score is kept until it is. Epoch's other GPQA and OTIS runs of 27 and 28 August, the DeepSeek-R1 distillations included, show no such collapse.
+
+## 2026-12-29, night audit of the scores (user)
+
+About 2,700 rows were compared with their sources in the night of 2026-12-28; the user asked for the corrections below.
+
+- **HELM Lite: the split of MMLU of 2026-12-27 is undone, it rested on an error.** Epoch links 80 MMLU scores to HELM Lite, but 77 of the 80 values are those of Stanford's full MMLU board (57 subjects, `crfm-helm-public/mmlu/benchmark_output/releases/v1.13.0`), and none of the 46 scores that had been set apart is a HELM Lite value. The first check had read what the link describes, not the numbers. `benchmark_version` is empty again on MMLU, for both repositories.
+- **27 scores wrong, copied or filed under another model** (`score_corrections.csv`, `score_variant_fixes.csv`, one reason per row).
+  - *Values*: Nemotron-4 15B on MMLU (0.587 is its BBH), Baichuan-2-7B-Base on HellaSwag (0.670), Llama 3 8B on MMLU (0.668).
+  - *Copy dropped*: GPT-3.5 Turbo 0613 on WinoGrande, the GPT-3.5 column of the GPT-4 report.
+  - *Moved to the model the source ran*: the Phi-3 report's comparison table (instruct models filed as base models: Mistral 7B, Mistral Nemo, Gemma 2 9B), the Llama 3 report's WinoGrande (Llama 3.1, pre-trained), HELM's MMLU (Command R and R+ of March and April 2024, Llama 3 base models), Phi-3-medium (six scores of the 4k model), Baichuan-2-7B on PIQA, GPT-4o on The Agent Company (August 2024) and Lech Mazur Writing (March 2025), DeepSeek V3.2 on CL-bench Life, and the two GPT-3.5 runs of Epoch's cyber table (gpt-3.5-turbo; the 0125 snapshot is inferred).
+  - *Five models enter*: Llama-3.1-8B, Llama-3.1-70B, c4ai-command-r-v01, c4ai-command-r-plus, Phi-3-medium-4k-instruct; three have one score only.
+  - *Fallbacks*: three models now show another published value: Mistral-7B-v0.1 on GSM8K (0.500, Mixtral paper), Meta-Llama-3-8B-Instruct on MMLU (0.665, Phi-3 report), Phi-3-medium-128k-instruct on MMLU (0.779, Phi-4 report, which does not say which of the two Phi-3-medium it ran: not settled).
+- **PostTrainBench is version 1.2, not 1.1.** All 25 values are the v1.2 averages of the board's data (`scores-v1.2.js`). The benchmark is renamed `PostTrainBench v1.2`, 6 evaluations instead of 7 (BFCL dropped), floor 0.080 instead of 0.075, the mean of the four base models under v1.2's weights. No score changes. It keeps the date of the benchmark it revises, 2026-03-11.
+- **DeepSWE v1.1 stays (user: errors that reject right answers are what the estimated ceiling is for).** Epoch rates it Flawed (2026-09-07): 23 of 113 tasks confirmed, all of them rejecting right solutions. Wrong solutions accepted were not looked for.
+- **LAB-Bench LitQA2: the human score (Domain Expert, 0.70) is withdrawn (user).** The paper's biologists could search the internet and had days per quiz, on questions about details of recent articles; the models answer from memory, without tools (arXiv 2407.10362, whose authors call the comparison not entirely equitable). The benchmark and its model scores stay.
+- **The other human scores questioned that night stay (user)**: The Agent Company, LAB-Bench SeqQA, Protocol and Cloning, TriviaQA, MATH Level 5 (two), GPQA Diamond Biology and Chemistry.
+- **Left open**: the HellaSwag and OpenBookQA scores of the phi-1.5 report, starcoder2-15b on MMLU, text-davinci-003 on GSM8K, release dates.
+- **Result.** Run 20261215 rebuilt (`build --date 20261215`, no feed refreshed): 6,278 scores (from 6,277), 1,070 models, 101 benchmarks, 54 human scores (from 55). Expected copies blessed again.

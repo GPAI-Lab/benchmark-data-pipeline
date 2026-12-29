@@ -6,7 +6,7 @@ import re
 from collections.abc import Iterator
 from pathlib import Path
 
-from benchmark_data.config import CLAUDE_HYBRID_BASES, MMLU_FULL
+from benchmark_data.config import CLAUDE_HYBRID_BASES
 from benchmark_data.identity import hybrid_mode
 from benchmark_data.sources.record import Record
 
@@ -22,9 +22,6 @@ KAGGLE_SPEC = {
 KAGGLE_SKIP = {
     'deepmind/simpleqa-verified': "F1 of the accuracy over all questions and over the attempted ones, which favours a model that abstains; Epoch's runs of SimpleQA Verified (epoch_live) publish the plain accuracy under an instruction not to abstain. One metric per benchmark: Epoch's (user, 2026-12-22)",
 }
-
-# The version of a board's scores, for the benchmarks whose series mixes several.
-KAGGLE_VERSION = {'open-benchmarks/mmlu': MMLU_FULL}
 
 if set(KAGGLE_SPEC) & set(KAGGLE_SKIP):
     raise ValueError(f"in both KAGGLE_SPEC and KAGGLE_SKIP: {sorted(set(KAGGLE_SPEC) & set(KAGGLE_SKIP))}")
@@ -59,4 +56,4 @@ def translate(feed_dir: Path) -> Iterator[Record]:
                 ci = num["confidenceInterval"] if num.get("hasConfidenceInterval") else ""
                 yield Record(raw, bench, num["value"], ci / _CI_TO_SD if ci != "" else "", "", HARNESS,
                              {}, f"Kaggle Open Benchmarks ({board})", BOARD_URL.format(board),
-                             hybrid_mode(raw, CLAUDE_HYBRID_BASES), KAGGLE_VERSION.get(board, ""))
+                             hybrid_mode(raw, CLAUDE_HYBRID_BASES))

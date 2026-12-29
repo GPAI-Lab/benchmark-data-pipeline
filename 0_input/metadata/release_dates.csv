@@ -115,3 +115,8 @@ Llama-3.2-1B-Instruct,,,2024-09-25,https://ai.meta.com/blog/llama-3-2-connect-20
 Llama-3.2-3B-Instruct,,,2024-09-25,https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/,"Llama 3.2 released on 2024-09-25. Epoch's score files and model_metadata.csv agree on 2024-09-24 (a day early), so the consistency report could not show it (code review, 2026-12-22)."
 Llama-3.2-11B-Vision-Instruct,,,2024-09-25,https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/,"Llama 3.2 released on 2024-09-25. Epoch's score files and model_metadata.csv agree on 2024-09-24 (a day early), so the consistency report could not show it (code review, 2026-12-22)."
 Llama-3.2-90B-Vision-Instruct,,,2024-09-25,https://ai.meta.com/blog/llama-3-2-connect-2024-vision-edge-mobile-devices/,"Llama 3.2 released on 2024-09-25. Epoch's score files and model_metadata.csv agree on 2024-09-24 (a day early), so the consistency report could not show it (code review, 2026-12-22)."
+Phi-3-medium-4k-instruct,,,2024-05-21,https://huggingface.co/microsoft/Phi-3-medium-4k-instruct,"Released with Phi-3-medium-128k-instruct and dated like it, although the repository's first commit is of 2024-05-02; 2026-12-29"
+Llama-3.1-8B,,,2024-07-23,https://ai.meta.com/blog/meta-llama-3-1/,Llama 3.1 announcement; 2026-12-29
+Llama-3.1-70B,,,2024-07-23,https://ai.meta.com/blog/meta-llama-3-1/,Llama 3.1 announcement; 2026-12-29
+c4ai-command-r-v01,,,2024-03-11,https://huggingface.co/CohereLabs/c4ai-command-r-v01,Repository created that day; the date HELM's metadata gives; 2026-12-29
+c4ai-command-r-plus,,,2024-04-04,https://cohere.com/blog/command-r-plus-microsoft-azure,Command R+ announcement; 2026-12-29

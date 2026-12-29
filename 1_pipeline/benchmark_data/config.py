@@ -30,7 +30,6 @@ BENCH_COLS = ["benchmark_id", "name", "category", "floor", "ceiling", "access", 
 # `benchmark_version`: the version a score was measured on, filled for the benchmarks whose series
 # mixes several (sources/epoch_zip.py, FILE_ROW_VERSION) and empty for every other. A consumer reads
 # the series as one benchmark, or splits it on this column.
-MMLU_FULL = "full"  # version of an MMLU score over the 57 subjects, beside `HELM Lite` over 5
 SCORE_COLS = ["model_id", "benchmark_id", "score", "stderr", "harness", "feed", "source_label",
               "source_url", "benchmark_version"]
 HUMAN_COLS = ["benchmark_id", "name", "group", "score", "note", "source"]

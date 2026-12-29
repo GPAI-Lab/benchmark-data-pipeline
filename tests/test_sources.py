@@ -95,23 +95,6 @@ def test_epoch_zip_keeps_an_earlier_version_only_where_the_current_one_is_missin
         list(epoch_zip.translate(tmp_path))
 
 
-def test_epoch_zip_marks_the_mmlu_scores_of_helm_lite(tmp_path):
-    """HELM Lite's MMLU is 5 of the 57 subjects: its rows carry the version `HELM Lite`, every
-    other `full`; a file where no row links to HELM Lite any more stops the build."""
-    d = tmp_path / "epoch"
-    d.mkdir()
-    path = d / "mmlu_external.csv"
-    head = "Model version,EM,Name,Source,Source link,Notes\n"
-    lite = "a-1,0.7,A,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,\n"
-    full = "b-1,0.8,B,B Technical Report,https://arxiv.org/abs/1,\nc-1,0.6,C,,,\n"
-    path.write_text(head + lite + full)
-    assert [(r.benchmark, r.benchmark_version) for r in epoch_zip.translate(tmp_path)] == [
-        ("MMLU", "HELM Lite"), ("MMLU", "full"), ("MMLU", "full")]
-    path.write_text(head + full)
-    with pytest.raises(ValueError, match="MMLU"):
-        list(epoch_zip.translate(tmp_path))
-
-
 def test_epoch_zip_reads_the_proofbench_version_off_the_note(tmp_path):
     d = tmp_path / "epoch"
     d.mkdir()
