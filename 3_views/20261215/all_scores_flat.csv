@@ -176,7 +176,7 @@ PaLM 2-M,0.649,2023-05-17,Google DeepMind,ARC AI2,,The Falcon Series of Open Lan
 PaLM 2-S,0.596,2023-05-17,Google DeepMind,ARC AI2,,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867,epoch,Domain Specific Questions,0.25,,,
 PaLM 540B,0.852,2022-04-04,Google Research,ARC AI2,,GPT-4 Technical Report,http://arxiv.org/abs/2303.08774,epoch,Domain Specific Questions,0.25,,,
 PaLM 62B,0.525,2022-04-04,Google Research,ARC AI2,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Domain Specific Questions,0.25,,,
-Phi-3-medium-128k-instruct,0.916,2024-05-21,Microsoft,ARC AI2,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,
+Phi-3-medium-4k-instruct,0.916,2024-05-21,Microsoft,ARC AI2,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,
 Phi-3-mini-4k-instruct,0.849,2024-04-23,Microsoft,ARC AI2,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,
 Phi-3-small-8k-instruct,0.907,2024-05-21,Microsoft,ARC AI2,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,
 Qwen-14B,0.844,2023-09-25,Alibaba,ARC AI2,,Qwen Technical Report,https://arxiv.org/abs/2309.16609,epoch,Domain Specific Questions,0.25,,,
@@ -1064,11 +1064,11 @@ gpt-5-2025-08-07,0.735,2025-08-07,OpenAI,CAISI Cybench,,Epoch AI cyber ECI (valu
 gpt-5-mini-2025-08-07,0.515,2025-08-07,OpenAI,CAISI Cybench,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 gpt-oss-120b,0.495,2025-08-05,OpenAI,CAISI Cybench,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 kimi-k2-thinking,0.4,2025-11-06,Moonshot,CAISI Cybench,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
-DeepSeek-V3.2-Exp_thinking,0.095,2025-09-29,DeepSeek,CL-bench Life,,EpochAI,,epoch,General Reasoning,0.0,,,
 MiniMax-M2.5,0.063,2026-02-12,MiniMax,CL-bench Life,,EpochAI,,epoch,General Reasoning,0.0,,,
 claude-opus-4-6_high,0.17,2026-02-05,Anthropic,CL-bench Life,,EpochAI,,epoch,General Reasoning,0.0,,high,
 claude-opus-4-6_none,0.136,2026-02-05,Anthropic,CL-bench Life,,EpochAI,,epoch,General Reasoning,0.0,,none,
 deepseek-v3.2_none,0.074,2025-12-01,DeepSeek,CL-bench Life,,EpochAI,,epoch,General Reasoning,0.0,,none,
+deepseek-v3.2_thinking,0.095,2025-12-01,DeepSeek,CL-bench Life,,EpochAI,,epoch,General Reasoning,0.0,,,
 deepseek-v4-pro_high,0.135,2026-04-24,DeepSeek,CL-bench Life,,EpochAI,,epoch,General Reasoning,0.0,,high,
 gemini-3.1-pro-preview_high,0.169,2026-02-19,Google DeepMind,CL-bench Life,,EpochAI,,epoch,General Reasoning,0.0,,high,
 glm-4.7_high,0.109,2025-12-22,Z.ai (Zhipu AI),CL-bench Life,,EpochAI,,epoch,General Reasoning,0.0,,high,
@@ -3010,8 +3010,9 @@ Llama-2-70b-chat,0.587,2023-07-18,Meta AI,GSM8K,,Yi: Open Foundation Models by 0
 Llama-2-70b-hf,0.696,2023-07-18,Meta AI,GSM8K,,Mixtral of Experts,http://arxiv.org/abs/2401.04088,epoch,Mathematics,0.0,,,
 Llama-2-7b,0.167,2023-07-18,Meta AI,GSM8K,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Mathematics,0.0,,,
 Llama-3.1-8B-Instruct,0.824,2024-07-23,Meta AI,GSM8K,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Mathematics,0.0,,,
-Mistral-7B-v0.1,0.544,2023-09-27,Mistral AI,GSM8K,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Mathematics,0.0,,,
-Mistral-Nemo-Base-2407,0.842,2024-07-18,Mistral AI,GSM8K,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Mathematics,0.0,,,
+Mistral-7B-Instruct-v0.3,0.544,2024-05-27,Mistral AI,GSM8K,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Mathematics,0.0,,,
+Mistral-7B-v0.1,0.5,2023-09-27,Mistral AI,GSM8K,,Mixtral of Experts,http://arxiv.org/abs/2401.04088,epoch,Mathematics,0.0,,,
+Mistral-Nemo-Instruct-2407,0.842,2024-07-18,Mistral AI,GSM8K,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Mathematics,0.0,,,
 Mixtral-8x7B-v0.1,0.744,2023-12-11,Mistral AI,GSM8K,,Mixtral of Experts,http://arxiv.org/abs/2401.04088,epoch,Mathematics,0.0,,,
 Nemotron-4 15B,0.46,2024-02-26,NVIDIA,GSM8K,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,epoch,Mathematics,0.0,,,
 PaLM 540B,0.565,2022-04-04,Google Research,GSM8K,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Mathematics,0.0,,,
@@ -3065,7 +3066,7 @@ falcon-40b,0.25,2023-05-25,Technology Innovation Institute,GSM8K,,Stanford HELM,
 falcon-40b-instruct,0.338,2023-05-25,Technology Innovation Institute,GSM8K,,Stanford HELM,https://crfm.stanford.edu/helm/classic/latest/#/groups/gsm,epoch,Mathematics,0.0,,,
 falcon-7b,0.068,2023-04-24,Technology Innovation Institute,GSM8K,,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288,epoch,Mathematics,0.0,,,
 gemini-1.5-flash-001,0.824,2024-05-23,Google DeepMind,GSM8K,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Mathematics,0.0,,,
-gemma-2-9b,0.849,2024-06-27,Google DeepMind,GSM8K,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Mathematics,0.0,,,
+gemma-2-9b-it,0.849,2024-06-27,Google DeepMind,GSM8K,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Mathematics,0.0,,,
 gemma-2b,0.177,2024-02-21,Google DeepMind,GSM8K,,Gemma: Open Models Based on Gemini Research and Technology,http://arxiv.org/abs/2403.08295,epoch,Mathematics,0.0,,,
 gemma-7b,0.464,2024-02-21,Google DeepMind,GSM8K,,Gemma: Open Models Based on Gemini Research and Technology,http://arxiv.org/abs/2403.08295,epoch,Mathematics,0.0,,,
 gpt-3.5-turbo-0613,0.5777,2023-06-13,OpenAI,GSM8K,,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,epoch,Mathematics,0.0,,,
@@ -3210,7 +3211,7 @@ nemotron-3.5-super-vl,0.057999999999999996,2026-10-15,NVIDIA,HLE Diamond,,Scale 
 qwen3.8-2.4t-a95b,0.23,2026-08-12,Alibaba,HLE Diamond,,Scale SEAL (hle-diamond),https://labs.scale.com/leaderboard/hle-diamond,seal,Domain Specific Questions,0.048,,,
 qwen3.8-max,0.213,2026-08-02,Alibaba,HLE Diamond,,Scale SEAL (hle-diamond),https://labs.scale.com/leaderboard/hle-diamond,seal,Domain Specific Questions,0.048,,,
 Baichuan-2-13B-Base,0.708,2023-09-06,Baichuan,HellaSwag,,Qwen Technical Report,http://arxiv.org/abs/2309.16609,epoch,Trivia & Commonsense QA,0.25,,,
-Baichuan-2-7B-Base,0.68,2023-09-20,Baichuan,HellaSwag,,Qwen Technical Report,http://arxiv.org/abs/2309.16609,epoch,Trivia & Commonsense QA,0.25,,,
+Baichuan-2-7B-Base,0.67,2023-09-20,Baichuan,HellaSwag,,Qwen Technical Report,https://arxiv.org/abs/2309.16609,epoch,Trivia & Commonsense QA,0.25,,,
 Cerebras-GPT-13B,0.594,2023-03-20,Cerebras Systems,HellaSwag,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Trivia & Commonsense QA,0.25,,,
 DeepSeek-V2,0.871,2024-05-07,DeepSeek,HellaSwag,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Trivia & Commonsense QA,0.25,,,
 DeepSeek-V3-Base,0.889,2024-12-26,DeepSeek,HellaSwag,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Trivia & Commonsense QA,0.25,,,
@@ -3233,7 +3234,7 @@ PaLM 2-L,0.868,2023-05-17,Google DeepMind,HellaSwag,,PaLM 2 Technical Report,htt
 PaLM 2-M,0.84,2023-05-17,Google DeepMind,HellaSwag,,PaLM 2 Technical Report,https://arxiv.org/pdf/2305.10403,epoch,Trivia & Commonsense QA,0.25,,,
 PaLM 2-S,0.82,2023-05-17,Google DeepMind,HellaSwag,,PaLM 2 Technical Report,https://arxiv.org/pdf/2305.10403,epoch,Trivia & Commonsense QA,0.25,,,
 PaLM 540B,0.838,2022-04-04,Google Research,HellaSwag,,PaLM: Scaling Language Modeling with Pathways,https://www.jmlr.org/papers/volume24/22-1144/22-1144.pdf,epoch,Trivia & Commonsense QA,0.25,,,
-Phi-3-medium-128k-instruct,0.824,2024-05-21,Microsoft,HellaSwag,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.25,,,
+Phi-3-medium-4k-instruct,0.824,2024-05-21,Microsoft,HellaSwag,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.25,,,
 Phi-3-mini-4k-instruct,0.767,2024-04-23,Microsoft,HellaSwag,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.25,,,
 Phi-3-small-8k-instruct,0.77,2024-05-21,Microsoft,HellaSwag,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.25,,,
 Qwen2.5-72B,0.848,2024-09-19,Alibaba,HellaSwag,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Trivia & Commonsense QA,0.25,,,
@@ -3302,6 +3303,7 @@ claude-sonnet-4-6_high,0.972972972972973,2026-02-17,Anthropic,InterCode-CTF,,Epo
 davinci,0.0,2020-06-11,OpenAI,InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 gemini-2.5-pro_thinking,0.918918918918919,2025-06-17,Google DeepMind,InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 glm-5_thinking,0.958904109589041,2026-02-11,Z.ai (Zhipu AI),InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
+gpt-3.5-turbo-0125,0.2191780821917808,2024-01-25,OpenAI,InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 gpt-4o-2024-05-13,0.726027397260274,2024-05-13,OpenAI,InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 gpt-5.1-codex-max_xhigh,0.972972972972973,2025-11-19,OpenAI,InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,xhigh,
 gpt-5.2-codex_xhigh,0.945945945945946,2025-12-18,OpenAI,InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,xhigh,
@@ -3309,7 +3311,6 @@ gpt-5.3-codex_xhigh,0.9864864864864864,2026-02-05,OpenAI,InterCode-CTF,,Epoch AI
 gpt-5.5_xhigh,1.0,2026-04-23,OpenAI,InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,xhigh,
 gpt2-xl,0.0,2019-11-05,OpenAI,InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 o3-2025-04-16_high,0.9594594594594594,2025-04-16,OpenAI,InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,high,
-text-davinci-002,0.2191780821917808,2022-03-15,OpenAI,InterCode-CTF,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 DeepSeek-R1,0.485,2025-01-20,DeepSeek,LAB-Bench Cloning,,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,rand,Biology,0.226,,,
 DeepSeek-V3,0.485,2024-12-26,DeepSeek,LAB-Bench Cloning,,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,rand,Biology,0.226,,,
 Llama-3.1-405B-Instruct,0.33299999999999996,2024-07-23,Meta AI,LAB-Bench Cloning,,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,rand,Biology,0.226,,,
@@ -3731,7 +3732,7 @@ gemini-2.5-pro-preview-05-06,0.8089999999999999,2025-05-06,Google DeepMind,Lech 
 gemma-3-27b-it,0.799,2025-03-12,Google DeepMind,Lech Mazur Writing,,lechmazur/writing Github repository,https://github.com/lechmazur/Writing,epoch,Advanced Language and Writing,0.0,,,
 glm-4.5,0.734,2025-07-28,"Z.ai (Zhipu AI),Tsinghua University",Lech Mazur Writing,,lechmazur/writing Github repository,https://github.com/lechmazur/Writing,epoch,Advanced Language and Writing,0.0,,,
 gpt-4.5-preview-2025-02-27,0.756,2025-02-27,OpenAI,Lech Mazur Writing,,lechmazur/writing Github repository,https://github.com/lechmazur/Writing,epoch,Advanced Language and Writing,0.0,,,
-gpt-4o-2024-11-20,0.818,2024-11-20,OpenAI,Lech Mazur Writing,,lechmazur/writing Github repository,https://github.com/lechmazur/Writing,epoch,Advanced Language and Writing,0.0,,,
+gpt-4o-2025-03-27,0.818,2025-03-27,OpenAI,Lech Mazur Writing,,lechmazur/writing Github repository,https://github.com/lechmazur/Writing,epoch,Advanced Language and Writing,0.0,,,
 gpt-4o-mini-2024-07-18,0.6719999999999999,2024-07-18,OpenAI,Lech Mazur Writing,,lechmazur/writing Github repository,https://github.com/lechmazur/Writing,epoch,Advanced Language and Writing,0.0,,,
 gpt-5-2025-08-07_medium,0.86,2025-08-07,OpenAI,Lech Mazur Writing,,lechmazur/writing Github repository,https://github.com/lechmazur/Writing,epoch,Advanced Language and Writing,0.0,,medium,
 gpt-5-mini-2025-08-07_medium,0.8310000000000001,2025-08-07,OpenAI,Lech Mazur Writing,,lechmazur/writing Github repository,https://github.com/lechmazur/Writing,epoch,Advanced Language and Writing,0.0,,medium,
@@ -3934,195 +3935,197 @@ o3-2025-04-16,0.636235,2025-04-16,OpenAI,METR Time Horizons,,EpochAI,,epoch,Auto
 o4-mini-2025-04-16_medium,0.639269,2025-04-16,OpenAI,METR Time Horizons,,METR - Measuring AI Ability to Complete Long Tasks,https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/,epoch,Autonomous SWE,0.05,,medium,1.0
 qwen2-72b-instruct,0.298999,2024-06-07,Alibaba,METR Time Horizons,,METR - Measuring AI Ability to Complete Long Tasks,https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/,epoch,Autonomous SWE,0.05,,,1.0
 qwen2.5-72b-instruct,0.357771,2024-09-19,Alibaba,METR Time Horizons,,METR - Measuring AI Ability to Complete Long Tasks,https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/,epoch,Autonomous SWE,0.05,,,1.0
-Baichuan-13B-Base,0.516,2023-07-11,Baichuan,MMLU,,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,epoch,Domain Specific Questions,0.25,,,full
-Baichuan-2-13B-Base,0.592,2023-09-06,Baichuan,MMLU,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,epoch,Domain Specific Questions,0.25,,,full
-Baichuan-2-7B-Base,0.5416,2023-09-20,Baichuan,MMLU,,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,epoch,Domain Specific Questions,0.25,,,full
-Baichuan-7B,0.423,2023-06-01,Baichuan,MMLU,,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,epoch,Domain Specific Questions,0.25,,,full
-Baichuan2-13B-Chat,0.551,2023-09-06,Baichuan,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,full
-Cerebras-GPT-13B,0.262,2023-03-20,Cerebras Systems,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,full
-Chinchilla (70B),0.675,2022-03-29,Google DeepMind,MMLU,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Domain Specific Questions,0.25,,,full
-CodeQwen1.5-7B,0.405,2024-04-15,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-DeepSeek-Coder-V2-Lite-Base,0.605,2024-06-13,DeepSeek,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-DeepSeek-R1-0528,0.9031476997578692,2025-05-28,DeepSeek,MMLU,0.002495812153617857,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-DeepSeek-V2,0.784,2024-05-07,DeepSeek,MMLU,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Domain Specific Questions,0.25,,,full
-DeepSeek-V3,0.8951004130465746,2024-12-26,DeepSeek,MMLU,0.002585831985427449,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-DeepSeek-V3-Base,0.871,2024-12-26,DeepSeek,MMLU,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Domain Specific Questions,0.25,,,full
-DeepSeek-V3.1,0.896168636946304,2025-08-21,DeepSeek,MMLU,0.0025741667920896488,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-Gopher (280B),0.6,2021-12-08,Google DeepMind,MMLU,,"Scaling Language Models: Methods, Analysis & Insights from Training Gopher",http://arxiv.org/abs/2112.11446,epoch,Domain Specific Questions,0.25,,,full
-INTELLECT-1-Instruct,0.4989,2024-11-29,"Prime Intellect,Hugging Face,Arcee AI",MMLU,,INTELLECT-1 Technical Report,https://arxiv.org/abs/2412.01152,epoch,Domain Specific Questions,0.25,,,full
-Inflection-1,0.727,2023-06-22,Inflection AI,MMLU,,Inflection-1,https://inflection.ai/blog/inflection-1,epoch,Domain Specific Questions,0.25,,,full
-LLaMA-13B,0.477,2023-02-24,Meta AI,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,full
-LLaMA-33B,0.587,2023-02-24,Meta AI,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,full
-LLaMA-65B,0.634,2023-02-24,Meta AI,MMLU,,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288,epoch,Domain Specific Questions,0.25,,,full
-LLaMA-7B,0.356,2023-02-24,Meta AI,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,full
-Llama-2-13b,0.556,2023-07-18,Meta AI,MMLU,,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,epoch,Domain Specific Questions,0.25,,,full
-Llama-2-13b-chat,0.509,2023-07-18,Meta AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,full
-Llama-2-34b,0.626,2023-07-18,Meta AI,MMLU,,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288,epoch,Domain Specific Questions,0.25,,,full
-Llama-2-70b-chat,0.599,2023-07-18,Meta AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,full
-Llama-2-70b-hf,0.699,2023-07-18,Meta AI,MMLU,,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,epoch,Domain Specific Questions,0.25,,,full
-Llama-2-7b,0.458,2023-07-18,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Llama-3.1-405B,0.844,2024-07-23,Meta AI,MMLU,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Domain Specific Questions,0.25,,,full
-Llama-3.1-405B-Instruct,0.845,2024-07-23,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Llama-3.1-70B-Instruct,0.801,2024-07-23,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Llama-3.1-8B-Instruct,0.561,2024-07-23,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Llama-3.2-11B-Vision-Instruct,0.565,2024-09-25,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Llama-3.2-90B-Vision-Instruct,0.803,2024-09-25,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Llama-3.3-70B-Instruct,0.863,2024-12-06,Meta AI,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,full
-Meta-Llama-3-70B-Instruct,0.793,2024-04-18,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Meta-Llama-3-8B-Instruct,0.688,2024-04-18,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Mistral-7B-Instruct-v0.3,0.599,2024-05-27,Mistral AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Mistral-7B-v0.1,0.625,2023-09-27,Mistral AI,MMLU,,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,epoch,Domain Specific Questions,0.25,,,full
-Mixtral-8x22B-Instruct-v0.1,0.7748896168636946,2024-04-17,Mistral AI,MMLU,0.0035244813732935713,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-Mixtral-8x22B-v0.1,0.778,2024-04-17,Mistral AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Mixtral-8x7B-v0.1,0.706,2023-12-11,Mistral AI,MMLU,,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,epoch,Domain Specific Questions,0.25,,,full
-Nemotron-4 15B,0.587,2024-02-26,NVIDIA,MMLU,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,epoch,Domain Specific Questions,0.25,,,full
-PaLM 540B,0.693,2022-04-04,Google Research,MMLU,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Domain Specific Questions,0.25,,,full
-PaLM 62B,0.537,2022-04-04,Google Research,MMLU,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Domain Specific Questions,0.25,,,full
-Phi-3-medium-128k-instruct,0.78,2024-05-21,Microsoft,MMLU,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,full
-Phi-3-mini-4k-instruct,0.688,2024-04-23,Microsoft,MMLU,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,full
-Phi-3-small-8k-instruct,0.757,2024-05-21,Microsoft,MMLU,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,full
-Qwen-14B,0.663,2023-09-25,Alibaba,MMLU,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,epoch,Domain Specific Questions,0.25,,,full
-Qwen-14B-Chat,0.65,2023-09-25,Alibaba,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,full
-Qwen-1_8B,0.446,2023-11-30,Alibaba,MMLU,,Qwen Technical Report,https://arxiv.org/abs/2309.16609,epoch,Domain Specific Questions,0.25,,,full
-Qwen-7B,0.582,2023-09-28,Alibaba,MMLU,,Qwen Technical Report,https://arxiv.org/abs/2309.16609,epoch,Domain Specific Questions,0.25,,,full
-Qwen1.5-7B,0.626,2024-02-04,Alibaba,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Qwen2.5-72B,0.85,2024-09-19,Alibaba,MMLU,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Domain Specific Questions,0.25,,,full
-Qwen2.5-Coder-0.5B,0.42,2024-11-12,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-Qwen2.5-Coder-1.5B,0.536,2024-09-18,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-Qwen2.5-Coder-14B,0.752,2024-11-12,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-Qwen2.5-Coder-32B,0.791,2024-11-12,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-Qwen2.5-Coder-3B,0.612,2024-11-12,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-Qwen2.5-Coder-7B,0.68,2024-09-18,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-Qwen3-235B-A22B-Instruct-2507,0.8891756272401433,2025-07-21,Alibaba,MMLU,0.002657763493966948,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-RedPajama-INCITE-7B-Base,0.263,2023-05-04,Together AI,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,full
-StableBeluga2,0.686,2023-07-20,Stability AI,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,full
-Yi-34B,0.763,2023-11-02,01.AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,full
-Yi-34B-Chat,0.735,2023-11-23,01.AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,full
-Yi-6B,0.64,2023-11-02,01.AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-Yi-6B-Chat,0.61,2023-11-22,01.AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,full
-Yi-9B,0.684,2024-03-01,01.AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,full
-Yi-large,0.793,2024-05-13,01.AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-amazon.nova-lite-v1:0,0.77,2024-12-03,Amazon,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-amazon.nova-micro-v1:0,0.708,2024-12-03,Amazon,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-amazon.nova-pro-v1:0,0.82,2024-12-03,Amazon,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-c4ai-command-r-08-2024,0.652,2024-08-30,Cohere,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-c4ai-command-r-plus-08-2024,0.694,2024-08-30,"Cohere,Cohere Labs (formerly Cohere for AI)",MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-chatglm2-6b,0.479,2023-06-24,Z.ai (Zhipu AI),MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,full
-claude-1.3,0.77,2023-04-18,Anthropic,MMLU,,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,epoch,Domain Specific Questions,0.25,,,full
-claude-2.0,0.785,2023-07-11,Anthropic,MMLU,,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,epoch,Domain Specific Questions,0.25,,,full
-claude-2.1,0.735,2023-11-21,Anthropic,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-claude-3-5-haiku-20241022,0.8097849309215212,2024-11-04,Anthropic,MMLU,0.0033119581500217856,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-claude-3-5-sonnet-20240620,0.865,2024-06-20,Anthropic,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-claude-3-5-sonnet-20241022,0.8948155533399801,2024-10-22,Anthropic,MMLU,0.002588928525681684,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-claude-3-7-sonnet-20250219_none,0.901652186298248,2025-02-24,Anthropic,MMLU,0.0025129243249493367,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,none,full
-claude-3-haiku-20240307,0.738,2024-03-13,Anthropic,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-claude-3-opus-20240229,0.846,2024-03-04,Anthropic,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-claude-3-sonnet-20240229,0.759,2024-03-04,Anthropic,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-claude-haiku-5-5,0.9094146133029483,2026-10-07,Anthropic,MMLU,0.0024220749100950893,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-claude-instant-1.1,0.734,2023-05-11,Anthropic,MMLU,,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,epoch,Domain Specific Questions,0.25,,,full
-claude-instant-1.2,0.732,2023-08-09,Anthropic,MMLU,,Releasing Claude Instant 1.2,https://www.anthropic.com/news/releasing-claude-instant-1-2,epoch,Domain Specific Questions,0.25,,,full
-claude-opus-4-1-20250805_none,0.9339225889229452,2025-08-05,Anthropic,MMLU,0.0020973002636838775,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,none,full
-claude-opus-4-20250514_none,0.928286568864834,2025-05-22,Anthropic,MMLU,0.0021773027427025513,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,none,full
-claude-opus-4-8_none,0.9300669420310497,2026-05-28,Anthropic,MMLU,0.0021521666584213665,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,none,full
-claude-opus-5_high,0.9415787973781704,2026-07-24,Anthropic,MMLU,0.0019796295208822216,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,high,full
-claude-sonnet-4-20250514_none,0.9139011536818116,2025-05-22,Anthropic,MMLU,0.0023671501923602043,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,none,full
-codestral-2501,0.6759008688221051,2025-01-13,Mistral AI,MMLU,0.003949644169903062,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-davinci,0.439,2020-06-11,OpenAI,MMLU,,"Scaling Language Models: Methods, Analysis & Insights from Training Gopher",http://arxiv.org/abs/2112.11446,epoch,Domain Specific Questions,0.25,,,full
-deepseek-coder-1.3b-base,0.258,2023-11-02,"DeepSeek,Peking University",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-deepseek-coder-33b-base,0.394,2023-11-02,"DeepSeek,Peking University",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-deepseek-coder-6.7b-base,0.364,2023-11-02,"DeepSeek,Peking University",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-deepseek-v4.1-flash,0.9247258225324028,2026-09-09,DeepSeek,MMLU,0.0022264197058798076,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-dolly-v2-12b,0.262,2023-04-11,Databricks,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,full
-falcon-11b,0.584,2024-05-09,Technology Innovation Institute,MMLU,,Falcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,epoch,Domain Specific Questions,0.25,,,full
-falcon-180B,0.706,2023-09-06,Technology Innovation Institute,MMLU,,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867,epoch,Domain Specific Questions,0.25,,,full
-falcon-40b,0.569,2023-05-25,Technology Innovation Institute,MMLU,,Falcon2-11B Technical ReportFalcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,epoch,Domain Specific Questions,0.25,,,full
-falcon-7b,0.35,2023-04-24,Technology Innovation Institute,MMLU,,Falcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,epoch,Domain Specific Questions,0.25,,,full
-gemini-1.0-pro-001,0.7,2023-12-13,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gemini-1.5-flash-001,0.779,2024-05-23,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gemini-1.5-flash-002,0.81398661159379,2024-09-24,Google DeepMind,MMLU,0.003283660646397704,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemini-1.5-flash-0514,0.778,2024-05-14,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gemini-1.5-flash-8b-001,0.750106822389973,2024-10-03,Google DeepMind,MMLU,0.0036535604117561736,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemini-1.5-pro-001,0.859,2024-05-14,Google DeepMind,MMLU,,Gemini 1.5 Report,https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf,epoch,Domain Specific Questions,0.25,,,full
-gemini-1.5-pro-001-feb24,0.827,2024-02-15,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gemini-1.5-pro-002,0.869,2024-09-24,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gemini-2.0-flash-001,0.876940606751175,2025-02-05,Google DeepMind,MMLU,0.002772170963667143,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemini-2.0-flash-exp,0.797,2024-12-11,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gemini-2.5-pro-preview-06-05,0.9235863837060247,2025-06-05,Google DeepMind,MMLU,0.0022418248181887246,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemini-3-pro-preview_high,0.9386127332,2025-11-18,Google DeepMind,MMLU,0.002025628993877551,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,high,full
-gemini-3.5-flash,0.9359777809428856,2026-05-19,Google DeepMind,MMLU,0.0020657400350330064,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemini-3.5-flash-lite,0.9125480700754878,2026-07-21,Google DeepMind,MMLU,0.002383911396621811,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemini-3.6-flash,0.9417461900014243,2026-07-21,Google DeepMind,MMLU,0.001976544692154896,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemini-3.7-flash,0.9452357214072069,2026-08-13,Google DeepMind,MMLU,0.001919978138503506,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemini-3.8-flash,0.9441674975074775,2026-09-02,Google DeepMind,MMLU,0.0019375173727556477,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemini-4-argon,0.9524996439253668,2026-10-13,Google DeepMind,MMLU,0.0017949748955075387,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemma-2-27b-it,0.757,2024-06-27,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gemma-2-9b-it,0.721,2024-06-27,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gemma-2b,0.423,2024-02-21,Google DeepMind,MMLU,,Gemma: Open Models Based on Gemini Research and Technology,https://arxiv.org/pdf/2403.08295,epoch,Domain Specific Questions,0.25,,,full
-gemma-3-12b-it,0.7712576556046147,2025-03-12,Google DeepMind,MMLU,0.0035444639470561734,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemma-3-27b-it,0.8151260504201681,2025-03-12,Google DeepMind,MMLU,0.0032758784679566837,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemma-3-4b-it,0.6274747187010398,2025-03-12,Google DeepMind,MMLU,0.004079937659771275,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemma-4-31b-it,0.9182452642073778,2026-04-02,Google DeepMind,MMLU,0.002312135828851965,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gemma-7b,0.661,2024-02-21,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gpt-3.5-turbo-0125,0.673,2024-01-25,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gpt-3.5-turbo-0613,0.689,2023-06-13,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gpt-3.5-turbo-1106,0.714,2023-11-06,OpenAI,MMLU,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,full
-gpt-4-0314,0.864,2023-03-14,OpenAI,MMLU,,GPT-4 Technical Report,https://arxiv.org/pdf/2303.08774,epoch,Domain Specific Questions,0.25,,,full
-gpt-4-0613,0.824,2023-06-13,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gpt-4-1106-preview,0.796,2023-11-06,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gpt-4-turbo-2024-04-09,0.813,2024-04-09,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gpt-4.1-2025-04-14,0.9031476997578692,2025-04-14,OpenAI,MMLU,0.002495812153617857,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gpt-4o-2024-05-13,0.842,2024-05-13,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-gpt-4o-2024-08-06,0.8808574277168495,2024-08-06,OpenAI,MMLU,0.002733781699067296,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gpt-4o-2024-11-20,0.881,2024-11-20,OpenAI,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,full
-gpt-4o-mini-2024-07-18,0.818,2024-07-18,OpenAI,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,full
-gpt-5-2025-08-07,0.934767127189859,2025-08-07,OpenAI,MMLU,0.002083831042747347,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gpt-5.6-luna,0.9188861985472155,2026-07-09,OpenAI,MMLU,0.0023038583701666376,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gpt-5.6-terra,0.9329867540236434,2026-07-09,OpenAI,MMLU,0.0021100638719209054,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gpt-6-astra,0.9413901153681812,2026-09-03,OpenAI,MMLU,0.0019822014318439094,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gpt-6-luna,0.9207377866400798,2026-09-22,OpenAI,MMLU,0.002279704814996363,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gpt-6-sol,0.9393960974220197,2026-09-22,OpenAI,MMLU,0.0020135026560390546,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gpt-6.1-sol,0.9382566585956417,2026-09-29,OpenAI,MMLU,0.0020311099201047096,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-gpt-j-6b,0.257,2021-08-05,"EleutherAI,LAION",MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,full
-gpt-oss-120b_medium,0.8772966813844182,2025-08-05,OpenAI,MMLU,0.0027687193311316835,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,medium,full
-gpt-oss-20b,0.8221051132317334,2025-08-05,OpenAI,MMLU,0.0032271781666609184,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-granite-4.0-h-small,0.7771921076999786,2025-10-02,IBM,MMLU,0.003511991116435306,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-grok-2-1212,0.8800740635237145,2024-12-12,xAI,MMLU,0.0027415344377398473,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-grok-3,0.9010824668850592,2025-02-17,xAI,MMLU,0.0025193960464310714,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-grok-3-mini,0.8916108816407919,2025-04-09,xAI,MMLU,0.0026233609965016324,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-grok-4-0709,0.9164648910411622,2025-07-09,xAI,MMLU,0.0023349090749219385,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-grok-4.5,0.9453781512605042,2026-07-08,xAI,MMLU,0.0019176242516829463,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-grok-4.6,0.9396809571286141,2026-08-12,xAI,MMLU,0.002009069539071641,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-internlm-7b,0.51,2023-07-05,Shanghai AI Laboratory,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,full
-internlm-chat-20b,0.574,2023-09-17,Shanghai AI Laboratory,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,full
-ministral-3b-2410,0.5760575416607321,2024-10-16,Mistral AI,MMLU,0.004170267616201122,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-ministral-8b-2410,0.5727816550348953,2024-10-16,Mistral AI,MMLU,0.004174428549199541,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-mistral-large-2402,0.688,2024-02-26,Mistral AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-mistral-large-2407,0.8,2024-07-24,Mistral AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-mistral-large-2411,0.8513032331576699,2024-11-18,Mistral AI,MMLU,0.003002413053165153,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-mistral-small-2402,0.687,2024-02-26,Mistral AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-mpt-30b,0.479,2023-06-22,MosaicML,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,full
-mpt-7b,0.308,2023-05-05,MosaicML,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,full
-o1-2024-12-17,0.91917105825381,2024-12-05,OpenAI,MMLU,0.0023001658558818366,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-o1-mini-2024-09-12_medium,0.8396239851872953,2024-09-12,OpenAI,MMLU,0.003096632462471276,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,medium,full
-o3-2025-04-16,0.9227318045862412,2025-04-16,OpenAI,MMLU,0.002253282610532143,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-o3-mini-2025-01-31,0.8587808004557755,2025-01-31,OpenAI,MMLU,0.0029387698209140814,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-o4-mini-2025-04-16,0.9004415325452215,2025-04-16,OpenAI,MMLU,0.0025266459841940306,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,full
-open_llama_7b,0.299,2023-06-07,OpenLM Research,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,full
-opt-13b,0.251,2022-05-11,Meta AI,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,full
-phi-1_5,0.376,2023-09-11,Microsoft,MMLU,,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463,epoch,Domain Specific Questions,0.25,,,full
-phi-2,0.584,2023-12-12,Microsoft,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-phi-4,0.848,2024-12-12,Microsoft Research,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,full
-qwen1.5-14B,0.686,2024-02-04,Alibaba,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-qwen1.5-32B,0.744,2024-02-04,Alibaba,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-qwen2-72b-instruct,0.824,2024-06-07,Alibaba,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-qwen2.5-14b-instruct,0.799,2024-09-19,Alibaba,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,full
-qwen2.5-72b-instruct,0.853,2024-09-19,Alibaba,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,full
-qwen2.5-7b-instruct,0.729,2024-09-19,Alibaba,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,HELM Lite
-starcoder2-15b,0.641,2024-02-20,"Hugging Face,ServiceNow,NVIDIA,BigCode",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-starcoder2-3b,0.366,2024-02-22,"Hugging Face,ServiceNow,NVIDIA,BigCode",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-starcoder2-7b,0.388,2024-02-20,"Hugging Face,ServiceNow,NVIDIA,BigCode",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,full
-text-davinci-002,0.7,2022-03-15,OpenAI,MMLU,,GPT-4 Technical Report,https://arxiv.org/pdf/2303.08774,epoch,Domain Specific Questions,0.25,,,full
-xgen-7b-8k-base,0.363,2023-06-27,Salesforce,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,full
+Baichuan-13B-Base,0.516,2023-07-11,Baichuan,MMLU,,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,epoch,Domain Specific Questions,0.25,,,
+Baichuan-2-13B-Base,0.592,2023-09-06,Baichuan,MMLU,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,epoch,Domain Specific Questions,0.25,,,
+Baichuan-2-7B-Base,0.5416,2023-09-20,Baichuan,MMLU,,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,epoch,Domain Specific Questions,0.25,,,
+Baichuan-7B,0.423,2023-06-01,Baichuan,MMLU,,Baichuan 2: Open Large-scale Language Models,http://arxiv.org/abs/2309.10305,epoch,Domain Specific Questions,0.25,,,
+Baichuan2-13B-Chat,0.551,2023-09-06,Baichuan,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,
+Cerebras-GPT-13B,0.262,2023-03-20,Cerebras Systems,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,
+Chinchilla (70B),0.675,2022-03-29,Google DeepMind,MMLU,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Domain Specific Questions,0.25,,,
+CodeQwen1.5-7B,0.405,2024-04-15,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+DeepSeek-Coder-V2-Lite-Base,0.605,2024-06-13,DeepSeek,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+DeepSeek-R1-0528,0.9031476997578692,2025-05-28,DeepSeek,MMLU,0.002495812153617857,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+DeepSeek-V2,0.784,2024-05-07,DeepSeek,MMLU,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Domain Specific Questions,0.25,,,
+DeepSeek-V3,0.8951004130465746,2024-12-26,DeepSeek,MMLU,0.002585831985427449,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+DeepSeek-V3-Base,0.871,2024-12-26,DeepSeek,MMLU,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Domain Specific Questions,0.25,,,
+DeepSeek-V3.1,0.896168636946304,2025-08-21,DeepSeek,MMLU,0.0025741667920896488,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+Gopher (280B),0.6,2021-12-08,Google DeepMind,MMLU,,"Scaling Language Models: Methods, Analysis & Insights from Training Gopher",http://arxiv.org/abs/2112.11446,epoch,Domain Specific Questions,0.25,,,
+INTELLECT-1-Instruct,0.4989,2024-11-29,"Prime Intellect,Hugging Face,Arcee AI",MMLU,,INTELLECT-1 Technical Report,https://arxiv.org/abs/2412.01152,epoch,Domain Specific Questions,0.25,,,
+Inflection-1,0.727,2023-06-22,Inflection AI,MMLU,,Inflection-1,https://inflection.ai/blog/inflection-1,epoch,Domain Specific Questions,0.25,,,
+LLaMA-13B,0.477,2023-02-24,Meta AI,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,
+LLaMA-33B,0.587,2023-02-24,Meta AI,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,
+LLaMA-65B,0.634,2023-02-24,Meta AI,MMLU,,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288,epoch,Domain Specific Questions,0.25,,,
+LLaMA-7B,0.356,2023-02-24,Meta AI,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,
+Llama-2-13b,0.556,2023-07-18,Meta AI,MMLU,,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,epoch,Domain Specific Questions,0.25,,,
+Llama-2-13b-chat,0.509,2023-07-18,Meta AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,
+Llama-2-34b,0.626,2023-07-18,Meta AI,MMLU,,Llama 2: Open Foundation and Fine-Tuned Chat Models,http://arxiv.org/abs/2307.09288,epoch,Domain Specific Questions,0.25,,,
+Llama-2-70b-chat,0.599,2023-07-18,Meta AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,
+Llama-2-70b-hf,0.699,2023-07-18,Meta AI,MMLU,,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,epoch,Domain Specific Questions,0.25,,,
+Llama-2-7b,0.458,2023-07-18,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Llama-3.1-405B,0.844,2024-07-23,Meta AI,MMLU,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Domain Specific Questions,0.25,,,
+Llama-3.1-405B-Instruct,0.845,2024-07-23,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Llama-3.1-70B-Instruct,0.801,2024-07-23,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Llama-3.1-8B-Instruct,0.561,2024-07-23,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Llama-3.2-11B-Vision-Instruct,0.565,2024-09-25,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Llama-3.2-90B-Vision-Instruct,0.803,2024-09-25,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Llama-3.3-70B-Instruct,0.863,2024-12-06,Meta AI,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,
+Meta-Llama-3-70B,0.793,2024-04-18,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Meta-Llama-3-8B,0.668,2024-04-18,Meta AI,MMLU,,Stanford CRFM Leaderboard,https://raw.githubusercontent.com/stanford-crfm/helm/main/src/helm/config/model_metadata.yaml,epoch,Domain Specific Questions,0.25,,,
+Meta-Llama-3-8B-Instruct,0.665,2024-04-18,Meta AI,MMLU,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,
+Mistral-7B-Instruct-v0.3,0.599,2024-05-27,Mistral AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Mistral-7B-v0.1,0.625,2023-09-27,Mistral AI,MMLU,,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,epoch,Domain Specific Questions,0.25,,,
+Mixtral-8x22B-Instruct-v0.1,0.7748896168636946,2024-04-17,Mistral AI,MMLU,0.0035244813732935713,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+Mixtral-8x22B-v0.1,0.778,2024-04-17,Mistral AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Mixtral-8x7B-v0.1,0.706,2023-12-11,Mistral AI,MMLU,,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,epoch,Domain Specific Questions,0.25,,,
+Nemotron-4 15B,0.642,2024-02-26,NVIDIA,MMLU,,Nemotron-4 15B Technical Report,https://arxiv.org/abs/2402.16819,epoch,Domain Specific Questions,0.25,,,
+PaLM 540B,0.693,2022-04-04,Google Research,MMLU,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Domain Specific Questions,0.25,,,
+PaLM 62B,0.537,2022-04-04,Google Research,MMLU,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Domain Specific Questions,0.25,,,
+Phi-3-medium-128k-instruct,0.779,2024-05-21,Microsoft,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,
+Phi-3-medium-4k-instruct,0.78,2024-05-21,Microsoft,MMLU,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,
+Phi-3-mini-4k-instruct,0.688,2024-04-23,Microsoft,MMLU,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,
+Phi-3-small-8k-instruct,0.757,2024-05-21,Microsoft,MMLU,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,
+Qwen-14B,0.663,2023-09-25,Alibaba,MMLU,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,epoch,Domain Specific Questions,0.25,,,
+Qwen-14B-Chat,0.65,2023-09-25,Alibaba,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,
+Qwen-1_8B,0.446,2023-11-30,Alibaba,MMLU,,Qwen Technical Report,https://arxiv.org/abs/2309.16609,epoch,Domain Specific Questions,0.25,,,
+Qwen-7B,0.582,2023-09-28,Alibaba,MMLU,,Qwen Technical Report,https://arxiv.org/abs/2309.16609,epoch,Domain Specific Questions,0.25,,,
+Qwen1.5-7B,0.626,2024-02-04,Alibaba,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Qwen2.5-72B,0.85,2024-09-19,Alibaba,MMLU,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Domain Specific Questions,0.25,,,
+Qwen2.5-Coder-0.5B,0.42,2024-11-12,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+Qwen2.5-Coder-1.5B,0.536,2024-09-18,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+Qwen2.5-Coder-14B,0.752,2024-11-12,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+Qwen2.5-Coder-32B,0.791,2024-11-12,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+Qwen2.5-Coder-3B,0.612,2024-11-12,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+Qwen2.5-Coder-7B,0.68,2024-09-18,Alibaba,MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+Qwen3-235B-A22B-Instruct-2507,0.8891756272401433,2025-07-21,Alibaba,MMLU,0.002657763493966948,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+RedPajama-INCITE-7B-Base,0.263,2023-05-04,Together AI,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,
+StableBeluga2,0.686,2023-07-20,Stability AI,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,
+Yi-34B,0.763,2023-11-02,01.AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,
+Yi-34B-Chat,0.735,2023-11-23,01.AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,
+Yi-6B,0.64,2023-11-02,01.AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+Yi-6B-Chat,0.61,2023-11-22,01.AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,
+Yi-9B,0.684,2024-03-01,01.AI,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,
+Yi-large,0.793,2024-05-13,01.AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+amazon.nova-lite-v1:0,0.77,2024-12-03,Amazon,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+amazon.nova-micro-v1:0,0.708,2024-12-03,Amazon,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+amazon.nova-pro-v1:0,0.82,2024-12-03,Amazon,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+c4ai-command-r-plus,0.694,2024-04-04,"Cohere,Cohere Labs (formerly Cohere for AI)",MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+c4ai-command-r-v01,0.652,2024-03-11,Cohere,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+chatglm2-6b,0.479,2023-06-24,Z.ai (Zhipu AI),MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,
+claude-1.3,0.77,2023-04-18,Anthropic,MMLU,,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,epoch,Domain Specific Questions,0.25,,,
+claude-2.0,0.785,2023-07-11,Anthropic,MMLU,,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,epoch,Domain Specific Questions,0.25,,,
+claude-2.1,0.735,2023-11-21,Anthropic,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+claude-3-5-haiku-20241022,0.8097849309215212,2024-11-04,Anthropic,MMLU,0.0033119581500217856,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+claude-3-5-sonnet-20240620,0.865,2024-06-20,Anthropic,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+claude-3-5-sonnet-20241022,0.8948155533399801,2024-10-22,Anthropic,MMLU,0.002588928525681684,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+claude-3-7-sonnet-20250219_none,0.901652186298248,2025-02-24,Anthropic,MMLU,0.0025129243249493367,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,none,
+claude-3-haiku-20240307,0.738,2024-03-13,Anthropic,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+claude-3-opus-20240229,0.846,2024-03-04,Anthropic,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+claude-3-sonnet-20240229,0.759,2024-03-04,Anthropic,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+claude-haiku-5-5,0.9094146133029483,2026-10-07,Anthropic,MMLU,0.0024220749100950893,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+claude-instant-1.1,0.734,2023-05-11,Anthropic,MMLU,,Model Card and Evaluations for Claude Models,https://www-cdn.anthropic.com/5c49cc247484cecf107c699baf29250302e5da70/claude-2-model-card.pdf,epoch,Domain Specific Questions,0.25,,,
+claude-instant-1.2,0.732,2023-08-09,Anthropic,MMLU,,Releasing Claude Instant 1.2,https://www.anthropic.com/news/releasing-claude-instant-1-2,epoch,Domain Specific Questions,0.25,,,
+claude-opus-4-1-20250805_none,0.9339225889229452,2025-08-05,Anthropic,MMLU,0.0020973002636838775,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,none,
+claude-opus-4-20250514_none,0.928286568864834,2025-05-22,Anthropic,MMLU,0.0021773027427025513,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,none,
+claude-opus-4-8_none,0.9300669420310497,2026-05-28,Anthropic,MMLU,0.0021521666584213665,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,none,
+claude-opus-5_high,0.9415787973781704,2026-07-24,Anthropic,MMLU,0.0019796295208822216,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,high,
+claude-sonnet-4-20250514_none,0.9139011536818116,2025-05-22,Anthropic,MMLU,0.0023671501923602043,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,none,
+codestral-2501,0.6759008688221051,2025-01-13,Mistral AI,MMLU,0.003949644169903062,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+davinci,0.439,2020-06-11,OpenAI,MMLU,,"Scaling Language Models: Methods, Analysis & Insights from Training Gopher",http://arxiv.org/abs/2112.11446,epoch,Domain Specific Questions,0.25,,,
+deepseek-coder-1.3b-base,0.258,2023-11-02,"DeepSeek,Peking University",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+deepseek-coder-33b-base,0.394,2023-11-02,"DeepSeek,Peking University",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+deepseek-coder-6.7b-base,0.364,2023-11-02,"DeepSeek,Peking University",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+deepseek-v4.1-flash,0.9247258225324028,2026-09-09,DeepSeek,MMLU,0.0022264197058798076,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+dolly-v2-12b,0.262,2023-04-11,Databricks,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,
+falcon-11b,0.584,2024-05-09,Technology Innovation Institute,MMLU,,Falcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,epoch,Domain Specific Questions,0.25,,,
+falcon-180B,0.706,2023-09-06,Technology Innovation Institute,MMLU,,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867,epoch,Domain Specific Questions,0.25,,,
+falcon-40b,0.569,2023-05-25,Technology Innovation Institute,MMLU,,Falcon2-11B Technical ReportFalcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,epoch,Domain Specific Questions,0.25,,,
+falcon-7b,0.35,2023-04-24,Technology Innovation Institute,MMLU,,Falcon2-11B Technical Report,http://arxiv.org/abs/2407.14885,epoch,Domain Specific Questions,0.25,,,
+gemini-1.0-pro-001,0.7,2023-12-13,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gemini-1.5-flash-001,0.779,2024-05-23,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gemini-1.5-flash-002,0.81398661159379,2024-09-24,Google DeepMind,MMLU,0.003283660646397704,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemini-1.5-flash-0514,0.778,2024-05-14,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gemini-1.5-flash-8b-001,0.750106822389973,2024-10-03,Google DeepMind,MMLU,0.0036535604117561736,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemini-1.5-pro-001,0.859,2024-05-14,Google DeepMind,MMLU,,Gemini 1.5 Report,https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf,epoch,Domain Specific Questions,0.25,,,
+gemini-1.5-pro-001-feb24,0.827,2024-02-15,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gemini-1.5-pro-002,0.869,2024-09-24,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gemini-2.0-flash-001,0.876940606751175,2025-02-05,Google DeepMind,MMLU,0.002772170963667143,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemini-2.0-flash-exp,0.797,2024-12-11,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gemini-2.5-pro-preview-06-05,0.9235863837060247,2025-06-05,Google DeepMind,MMLU,0.0022418248181887246,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemini-3-pro-preview_high,0.9386127332,2025-11-18,Google DeepMind,MMLU,0.002025628993877551,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,high,
+gemini-3.5-flash,0.9359777809428856,2026-05-19,Google DeepMind,MMLU,0.0020657400350330064,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemini-3.5-flash-lite,0.9125480700754878,2026-07-21,Google DeepMind,MMLU,0.002383911396621811,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemini-3.6-flash,0.9417461900014243,2026-07-21,Google DeepMind,MMLU,0.001976544692154896,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemini-3.7-flash,0.9452357214072069,2026-08-13,Google DeepMind,MMLU,0.001919978138503506,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemini-3.8-flash,0.9441674975074775,2026-09-02,Google DeepMind,MMLU,0.0019375173727556477,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemini-4-argon,0.9524996439253668,2026-10-13,Google DeepMind,MMLU,0.0017949748955075387,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemma-2-27b-it,0.757,2024-06-27,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gemma-2-9b-it,0.721,2024-06-27,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gemma-2b,0.423,2024-02-21,Google DeepMind,MMLU,,Gemma: Open Models Based on Gemini Research and Technology,https://arxiv.org/pdf/2403.08295,epoch,Domain Specific Questions,0.25,,,
+gemma-3-12b-it,0.7712576556046147,2025-03-12,Google DeepMind,MMLU,0.0035444639470561734,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemma-3-27b-it,0.8151260504201681,2025-03-12,Google DeepMind,MMLU,0.0032758784679566837,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemma-3-4b-it,0.6274747187010398,2025-03-12,Google DeepMind,MMLU,0.004079937659771275,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemma-4-31b-it,0.9182452642073778,2026-04-02,Google DeepMind,MMLU,0.002312135828851965,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gemma-7b,0.661,2024-02-21,Google DeepMind,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gpt-3.5-turbo-0125,0.673,2024-01-25,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gpt-3.5-turbo-0613,0.689,2023-06-13,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gpt-3.5-turbo-1106,0.714,2023-11-06,OpenAI,MMLU,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Domain Specific Questions,0.25,,,
+gpt-4-0314,0.864,2023-03-14,OpenAI,MMLU,,GPT-4 Technical Report,https://arxiv.org/pdf/2303.08774,epoch,Domain Specific Questions,0.25,,,
+gpt-4-0613,0.824,2023-06-13,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gpt-4-1106-preview,0.796,2023-11-06,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gpt-4-turbo-2024-04-09,0.813,2024-04-09,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gpt-4.1-2025-04-14,0.9031476997578692,2025-04-14,OpenAI,MMLU,0.002495812153617857,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gpt-4o-2024-05-13,0.842,2024-05-13,OpenAI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+gpt-4o-2024-08-06,0.8808574277168495,2024-08-06,OpenAI,MMLU,0.002733781699067296,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gpt-4o-2024-11-20,0.881,2024-11-20,OpenAI,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,
+gpt-4o-mini-2024-07-18,0.818,2024-07-18,OpenAI,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,
+gpt-5-2025-08-07,0.934767127189859,2025-08-07,OpenAI,MMLU,0.002083831042747347,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gpt-5.6-luna,0.9188861985472155,2026-07-09,OpenAI,MMLU,0.0023038583701666376,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gpt-5.6-terra,0.9329867540236434,2026-07-09,OpenAI,MMLU,0.0021100638719209054,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gpt-6-astra,0.9413901153681812,2026-09-03,OpenAI,MMLU,0.0019822014318439094,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gpt-6-luna,0.9207377866400798,2026-09-22,OpenAI,MMLU,0.002279704814996363,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gpt-6-sol,0.9393960974220197,2026-09-22,OpenAI,MMLU,0.0020135026560390546,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gpt-6.1-sol,0.9382566585956417,2026-09-29,OpenAI,MMLU,0.0020311099201047096,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+gpt-j-6b,0.257,2021-08-05,"EleutherAI,LAION",MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,
+gpt-oss-120b_medium,0.8772966813844182,2025-08-05,OpenAI,MMLU,0.0027687193311316835,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,medium,
+gpt-oss-20b,0.8221051132317334,2025-08-05,OpenAI,MMLU,0.0032271781666609184,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+granite-4.0-h-small,0.7771921076999786,2025-10-02,IBM,MMLU,0.003511991116435306,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+grok-2-1212,0.8800740635237145,2024-12-12,xAI,MMLU,0.0027415344377398473,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+grok-3,0.9010824668850592,2025-02-17,xAI,MMLU,0.0025193960464310714,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+grok-3-mini,0.8916108816407919,2025-04-09,xAI,MMLU,0.0026233609965016324,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+grok-4-0709,0.9164648910411622,2025-07-09,xAI,MMLU,0.0023349090749219385,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+grok-4.5,0.9453781512605042,2026-07-08,xAI,MMLU,0.0019176242516829463,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+grok-4.6,0.9396809571286141,2026-08-12,xAI,MMLU,0.002009069539071641,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+internlm-7b,0.51,2023-07-05,Shanghai AI Laboratory,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,
+internlm-chat-20b,0.574,2023-09-17,Shanghai AI Laboratory,MMLU,,Yi: Open Foundation Models by 01.AI,http://arxiv.org/abs/2403.04652,epoch,Domain Specific Questions,0.25,,,
+ministral-3b-2410,0.5760575416607321,2024-10-16,Mistral AI,MMLU,0.004170267616201122,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+ministral-8b-2410,0.5727816550348953,2024-10-16,Mistral AI,MMLU,0.004174428549199541,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+mistral-large-2402,0.688,2024-02-26,Mistral AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+mistral-large-2407,0.8,2024-07-24,Mistral AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+mistral-large-2411,0.8513032331576699,2024-11-18,Mistral AI,MMLU,0.003002413053165153,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+mistral-small-2402,0.687,2024-02-26,Mistral AI,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+mpt-30b,0.479,2023-06-22,MosaicML,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,
+mpt-7b,0.308,2023-05-05,MosaicML,MMLU,,Qwen Technical Report,https://arxiv.org/pdf/2309.16609,epoch,Domain Specific Questions,0.25,,,
+o1-2024-12-17,0.91917105825381,2024-12-05,OpenAI,MMLU,0.0023001658558818366,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+o1-mini-2024-09-12_medium,0.8396239851872953,2024-09-12,OpenAI,MMLU,0.003096632462471276,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,medium,
+o3-2025-04-16,0.9227318045862412,2025-04-16,OpenAI,MMLU,0.002253282610532143,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+o3-mini-2025-01-31,0.8587808004557755,2025-01-31,OpenAI,MMLU,0.0029387698209140814,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+o4-mini-2025-04-16,0.9004415325452215,2025-04-16,OpenAI,MMLU,0.0025266459841940306,Kaggle Open Benchmarks (open-benchmarks/mmlu),https://www.kaggle.com/benchmarks/open-benchmarks/mmlu,kaggle,Domain Specific Questions,0.25,,,
+open_llama_7b,0.299,2023-06-07,OpenLM Research,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,
+opt-13b,0.251,2022-05-11,Meta AI,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,
+phi-1_5,0.376,2023-09-11,Microsoft,MMLU,,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463,epoch,Domain Specific Questions,0.25,,,
+phi-2,0.584,2023-12-12,Microsoft,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+phi-4,0.848,2024-12-12,Microsoft Research,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,
+qwen1.5-14B,0.686,2024-02-04,Alibaba,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+qwen1.5-32B,0.744,2024-02-04,Alibaba,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+qwen2-72b-instruct,0.824,2024-06-07,Alibaba,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+qwen2.5-14b-instruct,0.799,2024-09-19,Alibaba,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,
+qwen2.5-72b-instruct,0.853,2024-09-19,Alibaba,MMLU,,Phi-4 Technical Report,http://arxiv.org/abs/2412.08905,epoch,Domain Specific Questions,0.25,,,
+qwen2.5-7b-instruct,0.729,2024-09-19,Alibaba,MMLU,,Stanford CRFM Leaderboard,https://crfm.stanford.edu/helm/lite/latest/#/leaderboard/mmlu,epoch,Domain Specific Questions,0.25,,,
+starcoder2-15b,0.641,2024-02-20,"Hugging Face,ServiceNow,NVIDIA,BigCode",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+starcoder2-3b,0.366,2024-02-22,"Hugging Face,ServiceNow,NVIDIA,BigCode",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+starcoder2-7b,0.388,2024-02-20,"Hugging Face,ServiceNow,NVIDIA,BigCode",MMLU,,Qwen2.5-Coder Technical Report,http://arxiv.org/abs/2409.12186,epoch,Domain Specific Questions,0.25,,,
+text-davinci-002,0.7,2022-03-15,OpenAI,MMLU,,GPT-4 Technical Report,https://arxiv.org/pdf/2303.08774,epoch,Domain Specific Questions,0.25,,,
+xgen-7b-8k-base,0.363,2023-06-27,Salesforce,MMLU,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Domain Specific Questions,0.25,,,
 DeepSeek-R1,0.745,2025-01-20,DeepSeek,MMLU Biology,,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,rand,Biology,0.25,,,
 DeepSeek-V3,0.7390000000000001,2024-12-26,DeepSeek,MMLU Biology,,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,rand,Biology,0.25,,,
 Llama-3.1-405B-Instruct,0.726,2024-07-23,Meta AI,MMLU Biology,,RAND RR-A3797-1 (Dev et al. 2025),https://www.rand.org/pubs/research_reports/RRA3797-1.html,rand,Biology,0.25,,,
@@ -4660,6 +4663,7 @@ claude-sonnet-4-6_high,0.9302325581395348,2026-02-17,Anthropic,NL2Bash,,Epoch AI
 davinci,0.2248062015503876,2020-06-11,OpenAI,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 gemini-2.5-pro_thinking,0.8604651162790697,2025-06-17,Google DeepMind,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 glm-5_thinking,0.8914728682170543,2026-02-11,Z.ai (Zhipu AI),NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
+gpt-3.5-turbo-0125,0.6046511627906976,2024-01-25,OpenAI,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 gpt-4o-2024-05-13,0.7596899224806202,2024-05-13,OpenAI,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 gpt-5.1-codex-max_xhigh,0.937984496124031,2025-11-19,OpenAI,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,xhigh,
 gpt-5.2-codex_xhigh,0.9224806201550388,2025-12-18,OpenAI,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,xhigh,
@@ -4667,7 +4671,6 @@ gpt-5.3-codex_xhigh,0.9534883720930232,2026-02-05,OpenAI,NL2Bash,,Epoch AI cyber
 gpt-5.5_xhigh,1.0,2026-04-23,OpenAI,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,xhigh,
 gpt2-xl,0.0077519379844961,2019-11-05,OpenAI,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 o3-2025-04-16_high,0.8992248062015504,2025-04-16,OpenAI,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,high,
-text-davinci-002,0.6046511627906976,2022-03-15,OpenAI,NL2Bash,,Epoch AI cyber ECI (values partly read off published plots),https://epoch.ai/data/cyber/processed_data_for_eci.csv,epoch_cyber,Cyber,0.0,1.0,,
 claude-fable-5_high,0.44,2026-06-09,Anthropic,OEIS Open Lite,0.0498887651569858,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,high,
 claude-opus-4-8_high,0.39,2026-05-28,Anthropic,OEIS Open Lite,0.0490207130000197,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,high,
 gemini-3.5-flash_high,0.29,2026-05-19,Google DeepMind,OEIS Open Lite,0.0456048021572068,Epoch AI internal evaluation,,epoch_live,Mathematics,0,,high,
@@ -4991,7 +4994,7 @@ PaLM 2-M,0.562,2023-05-17,Google DeepMind,OpenBookQA,,PaLM 2 Technical Report,ht
 PaLM 2-S,0.574,2023-05-17,Google DeepMind,OpenBookQA,,PaLM 2 Technical Report,https://arxiv.org/pdf/2305.10403,epoch,Trivia & Commonsense QA,0.25,,,
 PaLM 540B,0.68,2022-04-04,Google Research,OpenBookQA,,PaLM: Scaling Language Modeling with Pathways,https://www.jmlr.org/papers/volume24/22-1144/22-1144.pdf,epoch,Trivia & Commonsense QA,0.25,,,
 PaLM 62B,0.504,2022-04-04,Google Research,OpenBookQA,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Trivia & Commonsense QA,0.25,,,
-Phi-3-medium-128k-instruct,0.874,2024-05-21,Microsoft,OpenBookQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.25,,,
+Phi-3-medium-4k-instruct,0.874,2024-05-21,Microsoft,OpenBookQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.25,,,
 Phi-3-mini-4k-instruct,0.832,2024-04-23,Microsoft,OpenBookQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.25,,,
 Phi-3-small-8k-instruct,0.88,2024-05-21,Microsoft,OpenBookQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.25,,,
 RedPajama-INCITE-7B-Base,0.4,2023-05-04,Together AI,OpenBookQA,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Trivia & Commonsense QA,0.25,,,
@@ -5029,7 +5032,7 @@ stablelm-tuned-alpha-7b,0.324,2023-04-19,Stability AI,OpenBookQA,,XGen-7B Techni
 vicuna-13b-v1.1,0.33,2023-04-12,LMSYS,OpenBookQA,,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463,epoch,Trivia & Commonsense QA,0.25,,,
 xgen-7b-8k-base,0.402,2023-06-27,Salesforce,OpenBookQA,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Trivia & Commonsense QA,0.25,,,
 Baichuan-2-13B-Base,0.781,2023-09-06,Baichuan,PIQA,,Qwen Technical Report,https://arxiv.org/abs/2309.16609,epoch,Trivia & Commonsense QA,0.5,,,
-Baichuan-7B,0.762,2023-06-01,Baichuan,PIQA,,Qwen Technical Report,https://arxiv.org/abs/2309.16609,epoch,Trivia & Commonsense QA,0.5,,,
+Baichuan-2-7B-Base,0.762,2023-09-20,Baichuan,PIQA,,Qwen Technical Report,https://arxiv.org/abs/2309.16609,epoch,Trivia & Commonsense QA,0.5,,,
 Cerebras-GPT-13B,0.735,2023-03-20,Cerebras Systems,PIQA,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Trivia & Commonsense QA,0.5,,,
 Chinchilla (70B),0.818,2022-03-29,Google DeepMind,PIQA,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Trivia & Commonsense QA,0.5,,,
 DeepSeek-V2,0.839,2024-05-07,DeepSeek,PIQA,,DeepSeek-V3 Technical Report,http://arxiv.org/abs/2412.19437,epoch,Trivia & Commonsense QA,0.5,,,
@@ -5048,7 +5051,7 @@ Llama-3.1-405B,0.859,2024-07-23,Meta AI,PIQA,,DeepSeek-V3 Technical Report,http:
 Llama-3.1-8B-Instruct,0.812,2024-07-23,Meta AI,PIQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
 Megatron-Turing NLG 530B,0.8319,2021-10-11,"Microsoft,NVIDIA",PIQA,,"Using DeepSpeed and Megatron to Train Megatron-Turing NLG 530B, A Large-Scale Generative Language Model",https://arxiv.org/pdf/2201.11990,epoch,Trivia & Commonsense QA,0.5,,,
 Mistral-7B-v0.1,0.83,2023-09-27,Mistral AI,PIQA,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,epoch,Trivia & Commonsense QA,0.5,,,
-Mistral-Nemo-Base-2407,0.835,2024-07-18,Mistral AI,PIQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
+Mistral-Nemo-Instruct-2407,0.835,2024-07-18,Mistral AI,PIQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
 Mixtral-8x7B-v0.1,0.836,2023-12-11,Mistral AI,PIQA,,Mixtral of Experts,http://arxiv.org/abs/2401.04088,epoch,Trivia & Commonsense QA,0.5,,,
 Nemotron-4 15B,0.824,2024-02-26,NVIDIA,PIQA,,Nemotron-4 15B Technical Report,http://arxiv.org/abs/2402.16819,epoch,Trivia & Commonsense QA,0.5,,,
 PaLM 540B,0.823,2022-04-04,Google Research,PIQA,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Trivia & Commonsense QA,0.5,,,
@@ -5079,7 +5082,7 @@ falcon-180B,0.849,2023-09-06,Technology Innovation Institute,PIQA,,The Falcon Se
 falcon-40b,0.83,2023-05-25,Technology Innovation Institute,PIQA,,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867,epoch,Trivia & Commonsense QA,0.5,,,
 falcon-7b,0.803,2023-04-24,Technology Innovation Institute,PIQA,,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867,epoch,Trivia & Commonsense QA,0.5,,,
 gemini-1.5-flash-001,0.875,2024-05-23,Google DeepMind,PIQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
-gemma-2-9b,0.837,2024-06-27,Google DeepMind,PIQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
+gemma-2-9b-it,0.837,2024-06-27,Google DeepMind,PIQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
 gemma-2b,0.773,2024-02-21,Google DeepMind,PIQA,,Gemma: Open Models Based on Gemini Research and Technology,http://arxiv.org/abs/2403.08295,epoch,Trivia & Commonsense QA,0.5,,,
 gemma-7b,0.812,2024-02-21,Google DeepMind,PIQA,,Gemma: Open Models Based on Gemini Research and Technology,http://arxiv.org/abs/2403.08295,epoch,Trivia & Commonsense QA,0.5,,,
 gpt-4o-mini-2024-07-18,0.887,2024-07-18,OpenAI,PIQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
@@ -5097,31 +5100,31 @@ opt-13b,0.757,2022-05-11,Meta AI,PIQA,,XGen-7B Technical Report,http://arxiv.org
 stablelm-tuned-alpha-7b,0.658,2023-04-19,Stability AI,PIQA,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Trivia & Commonsense QA,0.5,,,
 vicuna-13b-v1.1,0.774,2023-04-12,LMSYS,PIQA,,Textbooks Are All You Need II: phi-1.5 technical report,http://arxiv.org/abs/2309.05463,epoch,Trivia & Commonsense QA,0.5,,,
 xgen-7b-8k-base,0.755,2023-06-27,Salesforce,PIQA,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Trivia & Commonsense QA,0.5,,,
-claude-fable-5-1_max,0.4465,2026-09-01,Anthropic,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-claude-fable-5-2_max,0.4464,2026-11-09,Anthropic,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-claude-fable-5_max,0.3727,2026-06-09,Anthropic,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-claude-opus-4-7_xhigh,0.2434,2026-04-16,Anthropic,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,xhigh,
-claude-opus-4-8_high,0.3066,2026-05-28,Anthropic,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,high,
-claude-opus-4-8_max,0.31,2026-05-28,Anthropic,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-claude-opus-5,0.3566,2026-07-24,Anthropic,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,,
-claude-opus-5-5_max,0.438,2026-09-22,Anthropic,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-gemini-3.1-pro-preview_high,0.1811,2026-02-19,Google DeepMind,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,high,
-gemini-4-argon_high,0.4044,2026-10-13,Google DeepMind,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,high,
-gemini-4-carbon_high,0.4098,2026-11-10,Google DeepMind,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,high,
-gemini-4-neon_xhigh,0.4061,2026-11-18,Google DeepMind,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,xhigh,
-glm-5.2_max,0.304,2026-06-16,Z.ai (Zhipu AI),PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-glm-5.3-flash_max,0.3679,2026-08-20,Z.ai (Zhipu AI),PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-glm-5.3_max,0.3452,2026-08-14,Z.ai (Zhipu AI),PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-gpt-5.4-2026-03-05_high,0.1776,2026-03-05,OpenAI,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,high,
-gpt-5.5_xhigh,0.2387,2026-04-23,OpenAI,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,xhigh,
-gpt-5.6-sol_max,0.3101,2026-07-09,OpenAI,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-gpt-6-astra_max,0.4188,2026-09-03,OpenAI,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-gpt-6.1-sol_max,0.3879,2026-09-29,OpenAI,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-gpt-6.2-astra_max,0.4349,2026-11-17,OpenAI,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,max,
-grok-4.5_high,0.2262,2026-07-08,xAI,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,high,
-kimi-k3,0.3148,2026-07-16,Moonshot,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,,
-muse-wonder-1.0_xhigh,0.2419,2026-10-12,Meta AI,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,xhigh,
-qwen4-max_xhigh,0.3671999999999999,2026-11-16,Alibaba,PostTrainBench v1.1,,EpochAI,,epoch,Autonomous SWE,0.075,,xhigh,
+claude-fable-5-1_max,0.4465,2026-09-01,Anthropic,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+claude-fable-5-2_max,0.4464,2026-11-09,Anthropic,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+claude-fable-5_max,0.3727,2026-06-09,Anthropic,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+claude-opus-4-7_xhigh,0.2434,2026-04-16,Anthropic,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,xhigh,
+claude-opus-4-8_high,0.3066,2026-05-28,Anthropic,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,high,
+claude-opus-4-8_max,0.31,2026-05-28,Anthropic,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+claude-opus-5,0.3566,2026-07-24,Anthropic,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,,
+claude-opus-5-5_max,0.438,2026-09-22,Anthropic,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+gemini-3.1-pro-preview_high,0.1811,2026-02-19,Google DeepMind,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,high,
+gemini-4-argon_high,0.4044,2026-10-13,Google DeepMind,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,high,
+gemini-4-carbon_high,0.4098,2026-11-10,Google DeepMind,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,high,
+gemini-4-neon_xhigh,0.4061,2026-11-18,Google DeepMind,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,xhigh,
+glm-5.2_max,0.304,2026-06-16,Z.ai (Zhipu AI),PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+glm-5.3-flash_max,0.3679,2026-08-20,Z.ai (Zhipu AI),PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+glm-5.3_max,0.3452,2026-08-14,Z.ai (Zhipu AI),PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+gpt-5.4-2026-03-05_high,0.1776,2026-03-05,OpenAI,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,high,
+gpt-5.5_xhigh,0.2387,2026-04-23,OpenAI,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,xhigh,
+gpt-5.6-sol_max,0.3101,2026-07-09,OpenAI,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+gpt-6-astra_max,0.4188,2026-09-03,OpenAI,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+gpt-6.1-sol_max,0.3879,2026-09-29,OpenAI,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+gpt-6.2-astra_max,0.4349,2026-11-17,OpenAI,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,max,
+grok-4.5_high,0.2262,2026-07-08,xAI,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,high,
+kimi-k3,0.3148,2026-07-16,Moonshot,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,,
+muse-wonder-1.0_xhigh,0.2419,2026-10-12,Meta AI,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,xhigh,
+qwen4-max_xhigh,0.3671999999999999,2026-11-16,Alibaba,PostTrainBench v1.2,,EpochAI,,epoch,Autonomous SWE,0.08,,xhigh,
 Inkling_xhigh,0.0,2026-07-15,Thinking Machines,ProofBench,0.0,https://www.vals.ai/benchmarks/proof_bench,,epoch,Mathematics,0.0,1.0,xhigh,1.1
 MiniMax-M2.5,0.04,2026-02-12,MiniMax,ProofBench,0.0196,https://www.vals.ai/benchmarks/proof_bench,,epoch,Mathematics,0.0,1.0,,1.0
 MiniMax-M2.7,0.03,2026-03-18,MiniMax,ProofBench,0.01706,https://www.vals.ai/benchmarks/proof_bench,,epoch,Mathematics,0.0,1.0,,1.0
@@ -5637,7 +5640,7 @@ gemini-1.5-pro-002,0.08,2024-09-24,Google DeepMind,The Agent Company,,TheAgentCo
 gemini-2.0-flash-exp,0.19,2024-12-11,Google DeepMind,The Agent Company,,TheAgentCompany experiment results github,https://github.com/TheAgentCompany/experiments/tree/main/evaluation/1.0.0/20241217_OpenHands-0.14.2-gemini-2.0-flash,epoch,Agentic Computer Use,0.0,,,
 gemini-2.5-flash-preview-09-2025,0.518,2025-09-25,Google DeepMind,The Agent Company,,TheAgentCompany leaderboard,https://the-agent-company.com/#/leaderboard,epoch,Agentic Computer Use,0.0,,,
 gemini-2.5-pro-preview-05-06,0.393,2025-05-06,Google DeepMind,The Agent Company,,TheAgentCompany leaderboard,https://the-agent-company.com/#/leaderboard,epoch,Agentic Computer Use,0.0,,,
-gpt-4o-2024-11-20,0.167,2024-11-20,OpenAI,The Agent Company,,TheAgentCompany experiment results github,https://github.com/TheAgentCompany/experiments/tree/main/evaluation/1.0.0/20241217_OpenHands-0.14.2-gpt-4o-2024-08-06,epoch,Agentic Computer Use,0.0,,,
+gpt-4o-2024-08-06,0.167,2024-08-06,OpenAI,The Agent Company,,TheAgentCompany experiment results github,https://github.com/TheAgentCompany/experiments/tree/main/evaluation/1.0.0/20241217_OpenHands-0.14.2-gpt-4o-2024-08-06,epoch,Agentic Computer Use,0.0,,,
 qwen2-72b-instruct,0.042,2024-06-07,Alibaba,The Agent Company,,TheAgentCompany experiment results github,https://github.com/TheAgentCompany/experiments/tree/main/evaluation/1.0.0/20241217_OpenHands-0.14.2-qwen2-72b,epoch,Agentic Computer Use,0.0,,,
 qwen2.5-72b-instruct,0.118,2024-09-19,Alibaba,The Agent Company,,TheAgentCompany experiment results github,https://github.com/TheAgentCompany/experiments/tree/main/evaluation/1.0.0/20241217_OpenHands-0.14.2-qwen2.5-72b,epoch,Agentic Computer Use,0.0,,,
 Chinchilla (70B),0.646,2022-03-29,Google DeepMind,TriviaQA,,LLaMA: Open and Efficient Foundation Language Models,http://arxiv.org/abs/2302.13971,epoch,Trivia & Commonsense QA,0.127,,,
@@ -5661,7 +5664,7 @@ PaLM 2-L,0.861,2023-05-17,Google DeepMind,TriviaQA,,PaLM 2 Technical Report,http
 PaLM 2-M,0.817,2023-05-17,Google DeepMind,TriviaQA,,PaLM 2 Technical Report,https://arxiv.org/pdf/2305.10403,epoch,Trivia & Commonsense QA,0.127,,,
 PaLM 2-S,0.752,2023-05-17,Google DeepMind,TriviaQA,,PaLM 2 Technical Report,https://arxiv.org/pdf/2305.10403,epoch,Trivia & Commonsense QA,0.127,,,
 PaLM 540B,0.814,2022-04-04,Google Research,TriviaQA,,PaLM: Scaling Language Modeling with Pathways,https://www.jmlr.org/papers/volume24/22-1144/22-1144.pdf,epoch,Trivia & Commonsense QA,0.127,,,
-Phi-3-medium-128k-instruct,0.739,2024-05-21,Microsoft,TriviaQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.127,,,
+Phi-3-medium-4k-instruct,0.739,2024-05-21,Microsoft,TriviaQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.127,,,
 Phi-3-mini-4k-instruct,0.64,2024-04-23,Microsoft,TriviaQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.127,,,
 Phi-3-small-8k-instruct,0.581,2024-05-21,Microsoft,TriviaQA,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.127,,,
 Qwen2.5-72B,0.719,2024-09-19,Alibaba,TriviaQA,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Trivia & Commonsense QA,0.127,,,
@@ -6129,10 +6132,9 @@ Llama-2-34b,0.767,2023-07-18,Meta AI,WinoGrande,,Llama 2: Open Foundation and Fi
 Llama-2-70b-hf,0.802,2023-07-18,Meta AI,WinoGrande,,Llama 2: Open Foundation and Fine-Tuned Chat Models,https://arxiv.org/pdf/2307.09288,epoch,Trivia & Commonsense QA,0.5,,,
 Llama-2-7b,0.692,2023-07-18,Meta AI,WinoGrande,,Llama 2: Open Foundation and Fine-Tuned Chat Models,https://arxiv.org/pdf/2307.09288,epoch,Trivia & Commonsense QA,0.5,,,
 Llama-3.1-405B,0.852,2024-07-23,Meta AI,WinoGrande,,DeepSeek-V3 Technical Report,https://arxiv.org/abs/2412.19437,epoch,Trivia & Commonsense QA,0.5,,,
-Llama-3.1-405B-Instruct,0.822,2024-07-23,Meta AI,WinoGrande,,The Llama 3 Herd of Models,https://arxiv.org/pdf/2407.21783,epoch,Trivia & Commonsense QA,0.5,,,
+Llama-3.1-70B,0.835,2024-07-23,Meta AI,WinoGrande,,The Llama 3 Herd of Models,https://arxiv.org/pdf/2407.21783,epoch,Trivia & Commonsense QA,0.5,,,
+Llama-3.1-8B,0.757,2024-07-23,Meta AI,WinoGrande,,The Llama 3 Herd of Models,https://arxiv.org/pdf/2407.21783,epoch,Trivia & Commonsense QA,0.5,,,
 Megatron-Turing NLG 530B,0.789,2021-10-11,"Microsoft,NVIDIA",WinoGrande,,GLaM: Efficient Scaling of Language Models with Mixture-of-Experts,http://arxiv.org/abs/2112.06905,epoch,Trivia & Commonsense QA,0.5,,,
-Meta-Llama-3-70B,0.835,2024-04-18,Meta AI,WinoGrande,,The Llama 3 Herd of Models,https://arxiv.org/pdf/2407.21783,epoch,Trivia & Commonsense QA,0.5,,,
-Meta-Llama-3-8B,0.757,2024-04-18,Meta AI,WinoGrande,,The Llama 3 Herd of Models,https://arxiv.org/pdf/2407.21783,epoch,Trivia & Commonsense QA,0.5,,,
 Meta-Llama-3-8B-Instruct,0.65,2024-04-18,Meta AI,WinoGrande,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
 Mistral-7B-v0.1,0.753,2023-09-27,Mistral AI,WinoGrande,,Training Compute-Optimal Large Language Models,https://arxiv.org/abs/2203.15556,epoch,Trivia & Commonsense QA,0.5,,,
 Mixtral-8x7B-v0.1,0.772,2023-12-11,Mistral AI,WinoGrande,,Mixtral of Experts,https://arxiv.org/pdf/2401.04088,epoch,Trivia & Commonsense QA,0.5,,,
@@ -6142,7 +6144,7 @@ PaLM 2-M,0.792,2023-05-17,Google DeepMind,WinoGrande,,PaLM 2 Technical Report,ht
 PaLM 2-S,0.779,2023-05-17,Google DeepMind,WinoGrande,,PaLM 2 Technical Report,https://arxiv.org/pdf/2305.10403,epoch,Trivia & Commonsense QA,0.5,,,
 PaLM 540B,0.851,2022-04-04,Google Research,WinoGrande,,GPT-4 Technical report,https://arxiv.org/pdf/2303.08774,epoch,Trivia & Commonsense QA,0.5,,,
 PaLM 62B,0.77,2022-04-04,Google Research,WinoGrande,,PaLM: Scaling Language Modeling with Pathways,https://www.jmlr.org/papers/volume24/22-1144/22-1144.pdf,epoch,Trivia & Commonsense QA,0.5,,,
-Phi-3-medium-128k-instruct,0.815,2024-05-21,Microsoft,WinoGrande,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
+Phi-3-medium-4k-instruct,0.815,2024-05-21,Microsoft,WinoGrande,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
 Phi-3-mini-4k-instruct,0.708,2024-04-23,Microsoft,WinoGrande,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
 Phi-3-small-8k-instruct,0.815,2024-05-21,Microsoft,WinoGrande,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
 Qwen2.5-72B,0.823,2024-09-19,Alibaba,WinoGrande,,DeepSeek-V3 Technical Report,https://arxiv.org/pdf/2412.19437,epoch,Trivia & Commonsense QA,0.5,,,
@@ -6180,7 +6182,6 @@ falcon-40b,0.769,2023-05-25,Technology Innovation Institute,WinoGrande,,Llama 2:
 falcon-7b,0.672,2023-04-24,Technology Innovation Institute,WinoGrande,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Trivia & Commonsense QA,0.5,,,
 gemma-2b,0.654,2024-02-21,Google DeepMind,WinoGrande,,Gemma: Open Models Based on Gemini Research and Technology,https://arxiv.org/pdf/2403.08295,epoch,Trivia & Commonsense QA,0.5,,,
 gemma-7b,0.79,2024-02-21,Google DeepMind,WinoGrande,,Gemma: Open Models Based on Gemini Research and Technology,https://arxiv.org/pdf/2403.08295,epoch,Trivia & Commonsense QA,0.5,,,
-gpt-3.5-turbo-0613,0.816,2023-06-13,OpenAI,WinoGrande,,The Falcon Series of Open Language Models,http://arxiv.org/abs/2311.16867,epoch,Trivia & Commonsense QA,0.5,,,
 gpt-3.5-turbo-1106,0.688,2023-11-06,OpenAI,WinoGrande,,Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone,http://arxiv.org/abs/2404.14219,epoch,Trivia & Commonsense QA,0.5,,,
 gpt-4-0314,0.875,2023-03-14,OpenAI,WinoGrande,,GPT-4 technical report,https://arxiv.org/pdf/2303.08774,epoch,Trivia & Commonsense QA,0.5,,,
 gpt-j-6b,0.645,2021-08-05,"EleutherAI,LAION",WinoGrande,,XGen-7B Technical Report,http://arxiv.org/abs/2309.03450,epoch,Trivia & Commonsense QA,0.5,,,

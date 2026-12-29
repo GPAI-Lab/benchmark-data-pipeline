@@ -78,7 +78,7 @@ bb413e20-4afc-5bb3-b3aa-cd3d1d4f5a42,NL2Bash,Cyber,0.0,1.0,public,2017-11-01
 cc417b11-5486-5d0f-8a3c-21db2f51b772,OTIS Mock AIME 2024-2025,Mathematics,0.001,1.0,public,2024-12-19
 362fe089-970b-5a6d-b539-ab9245f63878,OpenBookQA,Trivia & Commonsense QA,0.25,,public,2018-09-08
 52dbd75e-8f17-5888-a0de-00593c63a0a0,PIQA,Trivia & Commonsense QA,0.5,,public,2019-07-02
-09d827ed-6ae3-5b60-8641-66a733170178,PostTrainBench v1.1,Autonomous SWE,0.075,,public,2026-03-11
+83313751-7344-52ad-a92e-d41d70ff8ab7,PostTrainBench v1.2,Autonomous SWE,0.08,,public,2026-03-11
 612673c9-c8bb-5f0a-b8f9-07f27a325173,ProofBench,Mathematics,0.0,1.0,semi_private,2026-01-30
 8fc2ca29-9cf9-5b32-8ab5-0b871ab0bd5e,Remote Labor Index,Core AGI Progress,0.0,,semi_private,2025-10-29
 20b11c15-b9b8-553c-8115-d7b33508d624,SEAL Tool Use (Enterprise),Agentic Computer Use,0.0,,public,2024-09-19
