@@ -1387,7 +1387,6 @@ a5a1118c-c262-5a1e-843c-aa5723fa223a,epoch,muse-spark-1.3_unknown,5
 a5df70a2-d291-5bcc-af82-6f109707da2d,epoch,gpt-3.5-turbo-instruct,1
 a5e24a43-5780-5edc-bb7d-28f37b2958d1,epoch,codestral-2501,1
 a5e24a43-5780-5edc-bb7d-28f37b2958d1,kaggle,codestral-2501,2
-a63d518c-a9e6-5ba9-a426-287062b2d91f,epoch_live,deepseek-r1-0528-qwen3-8b,1
 a63f29ea-cb11-5899-86bc-8322ee4f05d7,epoch,gpt-5-mini-2025-08-07_low,2
 a63f29ea-cb11-5899-86bc-8322ee4f05d7,epoch_live,gpt-5-mini-2025-08-07_low,2
 a6578ae6-0b1d-5944-b9fd-38ad4d435b29,epoch,gpt-6.2-sol_xhigh,3

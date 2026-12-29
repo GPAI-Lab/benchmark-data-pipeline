@@ -1,7 +1,7 @@
 {
   "schema_version": "2.5",
-  "built_at": "2026-12-29T12:52:02+01:00",
-  "git_commit": "b8a6337aa80afa678be3815959af7ec86dac86f1",
+  "built_at": "2026-12-29T12:59:28+01:00",
+  "git_commit": "c3861b2048c8a4eb9e04e35c58b3c50d13db48a9",
   "feeds": {
     "0_input/feed/board_rows/board_rows.csv": {
       "byte_size": 3472,
@@ -1890,18 +1890,18 @@
     "0_input/metadata/model_exclusions.csv": "b2f7dce59e456d5f1851a79d18f56eebc49aebbe7596405063b68ef1529e5276",
     "0_input/metadata/organizations.csv": "f7a456f7cd0dcf43ea774426895c5624c0b169ef423899e143a83b1fbaabb7ca",
     "0_input/metadata/release_dates.csv": "88385a87903bf3da64cb6a0b56d3b334e5f512da65693ee406fea86a9e933611",
-    "0_input/metadata/score_corrections.csv": "b7ffc88ed6e6e9c283b85815c87310e73a1e71c5b577ac50ab82ce08176ff681",
+    "0_input/metadata/score_corrections.csv": "06bef3822e4387b352843084ab2c7d75eca37734b0d053fb1d5a6e8e9243ac90",
     "0_input/metadata/score_drop_kept.csv": "f94240dbf2166fc36fd970b17cd6bd48ada7976846e29235aff80ecfc2ab45d2",
     "0_input/metadata/score_drop_rules.csv": "6212113b5eff011171037a76057885bfc091c220092e24f1d1023bf6a381b369",
     "0_input/metadata/score_variant_fixes.csv": "a9c0f710e0c34b0a2ce8bde4f08a3cabd836ac160efd4c7a025bbd83883fd246",
     "0_input/metadata/sibling_merges.csv": "fd85935b300c00a9eae14b6300e9ad0a48d4c25dfc3021a219c4dc2ad4af5bb6"
   },
   "rows": {
-    "models.csv": 1070,
+    "models.csv": 1069,
     "benchmarks.csv": 101,
-    "scores.csv": 6278,
+    "scores.csv": 6277,
     "human_baselines.csv": 54,
-    "model_names.csv": 2094,
+    "model_names.csv": 2093,
     "excluded_benchmarks.csv": 56
   }
 }
