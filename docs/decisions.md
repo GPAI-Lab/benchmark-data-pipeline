@@ -743,3 +743,11 @@ About 2,700 rows were compared with their sources in the night of 2026-12-28; th
 - **The other human scores questioned that night stay (user)**: The Agent Company, LAB-Bench SeqQA, Protocol and Cloning, TriviaQA, MATH Level 5 (two), GPQA Diamond Biology and Chemistry.
 - **Left open**: the HellaSwag and OpenBookQA scores of the phi-1.5 report, starcoder2-15b on MMLU, text-davinci-003 on GSM8K, release dates.
 - **Result.** Run 20261215 rebuilt (`build --date 20261215`, no feed refreshed): 6,278 scores (from 6,277), 1,070 models, 101 benchmarks, 54 human scores (from 55). Expected copies blessed again.
+
+## 2026-12-29, five Epoch logs read by the user
+
+- **DeepSeek-R1-0528-Qwen3-8B on OTIS (0.439): dropped.** Nearly all the answers counted wrong are empty and the text is full of raw tokenizer symbols, as on its GPQA Diamond run (dropped on 2026-12-27). It was the model's last score: the model leaves the database.
+- **Claude Opus 5 on GPQA Diamond, default run (0.929) and low effort (0.879): kept as published.** One empty answer each, stopped on `content_filter`.
+- **Claude Opus 5 at max on GPQA Diamond (0.939): stays dropped.** Of its 12 empty answers most stopped on `content_filter`, some on `max_tokens`: part of the run is truncated, which is what the `max-effort` rule is for.
+- **Claude Fable 5 at high effort on GPQA Diamond (0.833): the reason of the rule does not hold, open.** Its empty answers stopped on `content_filter`: refusals, not truncations. By the treatment of its low-effort run it would come back with the refused questions left out; that needs the number of empty answers, which was not noted (7 at low effort, 21 at max, so between 0.864 and 0.932). Still dropped by `claude-high` until then.
+- **Result.** Run 20261215 rebuilt (`build --date 20261215`, no feed refreshed): 6,277 scores (from 6,278), 1,069 models (from 1,070). Expected copies blessed again.
