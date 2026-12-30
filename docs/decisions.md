@@ -751,3 +751,25 @@ About 2,700 rows were compared with their sources in the night of 2026-12-28; th
 - **Claude Opus 5 at max on GPQA Diamond (0.939): stays dropped.** Of its 12 empty answers most stopped on `content_filter`, some on `max_tokens`: part of the run is truncated, which is what the `max-effort` rule is for.
 - **Claude Fable 5 at high effort on GPQA Diamond (0.833): the reason of the rule does not hold, open.** Its empty answers stopped on `content_filter`: refusals, not truncations. By the treatment of its low-effort run it would come back with the refused questions left out; that needs the number of empty answers, which was not noted (7 at low effort, 21 at max, so between 0.864 and 0.932). Still dropped by `claude-high` until then.
 - **Result.** Run 20261215 rebuilt (`build --date 20261215`, no feed refreshed): 6,277 scores (from 6,278), 1,069 models (from 1,070). Expected copies blessed again.
+
+## 2026-12-29, Claude Fable 5 at high effort on GPQA Diamond (user)
+
+- **0.833 -> 0.927, and the score comes back.** The user counted 20 empty answers out of 198, stopped on `content_filter`: refusals, not truncations. 165 right out of 178 answered, the treatment of the low-effort run (`score_corrections.csv`). `score_drop_kept.csv` lifts the `claude-high` rule for this run only: the rule is about answers cut at the output cap. This closes the point left open above.
+- **Result.** Run 20261215 rebuilt (`build --date 20261215`, no feed refreshed): 6,278 scores (from 6,277), 1,069 models. Expected copies blessed again.
+
+## 2026-12-29, open data points of the night audit (user: "applique-les")
+
+Each point was settled on what its source says, or on two sources compared **on the same models**, never on the distance between a score and what a model fit expects.
+
+- **OpenBookQA, 14 scores dropped** (`score_corrections.csv`): five of the phi-1.5 report and nine of the XGen report. Both use another scoring rule than the Llama 2 report: 0.20 to 0.29 lower (phi-1.5, four shared models) and 0.08 to 0.13 lower (XGen, three shared models). No comparable value is published. The XGen report's other benchmarks agree with the other sources and stay.
+- **HellaSwag, five scores of the phi-1.5 report replaced** by the length-normalised accuracy of the Open LLM Leaderboard: the report prints the raw accuracy, 0.20 lower on the four shared models. The leaderboard gives 10 examples instead of none, worth 0.01 to 0.03 on the models checked.
+- **`starcoder2-15b` on MMLU (0.641) dropped**: a slip in the Qwen2.5-Coder report, which repeats the model's HellaSwag.
+- **`text-davinci-003` on GSM8K (0.782) moved to `gpt-3.5-turbo-0613`**: the GPT-3.5 row of the Qwen report is a chat model. Probable: the footnote that names the model belongs to another table. `text-davinci-003` falls back to 0.571.
+- **`Phi-3-medium-128k-instruct` on MMLU: 0.779 -> 0.766**, the value of its card. The Phi-4 report and HELM both measured the 4k version; HELM's row moves there.
+- **Kimi K3.1 Pro on CritPt v2: 0.706 -> 0.626, at max effort**: the value Artificial Analysis prints now.
+- **Claude Haiku 4.5 `xhigh` on SWE-Bench Pro V2 read as `_thinking`** (`feed/seal/aliases.csv`): Anthropic gives this model no effort setting. Same reading as the board's "max" row.
+- **Ten release dates corrected** (`release_dates.csv`): GLM-5.3-Flash, Beam 1.0, Inkling-Small, Qwen3.5-397B, 9B and 4B, Qwen3-Coder-480B, Qwen1.5-32B, Qwen-7B, Baichuan-7B. Baichuan-7B's day is approximate.
+- **Chess Puzzles gets a human reference**: Domain Expert 0.667, the three players rated 2000 or more by the US Chess Federation (40 of 60 puzzles).
+- **DrugDiscoveryBench, an exception to the refusal rule.** The benchmark scores a refusal 0 on purpose, and its paper counts the refusals of Claude Opus 4.8 only (4 to 6 tasks of 82, so 0.49 to 0.51 instead of 0.468). The answered-only score cannot be computed for the other Claude models, so every row stays as published: this benchmark reads low for models that refuse.
+- **Known limit, not corrected.** The common-sense benchmarks mix two ways of asking: letter choice (Phi-3 report, recent models) and answer likelihood (reports of 2020 to 2024). On the same model the gap reaches +0.24 on ARC AI2 and -0.20 on WinoGrande (Mistral-7B). No conversion is published.
+- **Result.** Run 20261215 rebuilt (`build --date 20261215`, no feed refreshed): 6,263 scores (from 6,278), 1,068 models (from 1,069: `claude-haiku-4-5-20251001_xhigh` had this one score), 55 human baselines (from 54). Checked row by row: 15 scores gone, 2 relabelled, 8 values changed, 10 dates, nothing else. Expected copies blessed again.

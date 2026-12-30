@@ -120,3 +120,13 @@ Llama-3.1-8B,,,2024-07-23,https://ai.meta.com/blog/meta-llama-3-1/,Llama 3.1 ann
 Llama-3.1-70B,,,2024-07-23,https://ai.meta.com/blog/meta-llama-3-1/,Llama 3.1 announcement; 2026-12-29
 c4ai-command-r-v01,,,2024-03-11,https://huggingface.co/CohereLabs/c4ai-command-r-v01,Repository created that day; the date HELM's metadata gives; 2026-12-29
 c4ai-command-r-plus,,,2024-04-04,https://cohere.com/blog/command-r-plus-microsoft-azure,Command R+ announcement; 2026-12-29
+glm-5.3-flash,,,2026-08-26,https://docs.z.ai/release-notes.md,Release notes; 2026-08-20 was an anonymous test on OpenRouter; 2026-12-29
+beam-1.0,,,2026-10-16,https://www.unite.ai/reflection-releases-beams-open-weights-under-apache-2-0-license/,Weights and API that day; 2026-10-05 was an announcement with a waitlist; 2026-12-29
+inkling-small,,,2026-07-30,https://venturebeat.com/2026/07/30/thinking-machines-debuts-inkling-small-open-source-ai-model-nearing-performance-of-predecessor-at-about-1-4-size/,Weights that day (date of the article's address; page not readable by a tool; the Hugging Face card is edited throughout 2026-07-30); 2026-07-15 was the preview announced with Inkling; 2026-12-29
+qwen3.5-9B,,,2026-03-02,https://github.com/QwenLM/Qwen3.5,News list of the repository; 2026-02-24 is the medium series; 2026-12-29
+qwen3.5-4b,,,2026-03-02,https://github.com/QwenLM/Qwen3.5,News list of the repository; 2026-02-24 is the medium series; 2026-12-29
+qwen3.5-397b-a17b,,,2026-02-16,https://github.com/QwenLM/Qwen3.5,News list of the repository; 2026-12-29
+Qwen3-Coder-480B-A35B-Instruct,,,2025-07-22,https://qwenlm.github.io/blog/qwen3-coder/,Announcement; 2026-12-29
+qwen1.5-32B,,,2024-04-02,https://qwenlm.github.io/blog/qwen1.5-32b/,Announcement; not part of the 2024-02-04 family; 2026-12-29
+Qwen-7B,,,2023-08-03,https://huggingface.co/Qwen/Qwen-7B,Repository created that day; 2023-09-28 is the technical report; 2026-12-29
+Baichuan-7B,,,2023-06-15,https://github.com/baichuan-inc/Baichuan-7B,"Approximate: repositories created 2023-06-13 (Hugging Face) and 2023-06-14 (GitHub), usage instructions published 2023-06-15; announcement not read; 2026-12-29"
