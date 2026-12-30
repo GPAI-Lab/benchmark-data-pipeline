@@ -1,7 +1,7 @@
 {
   "schema_version": "2.5",
-  "built_at": "2026-12-29T12:59:28+01:00",
-  "git_commit": "c3861b2048c8a4eb9e04e35c58b3c50d13db48a9",
+  "built_at": "2026-12-30T10:57:32+01:00",
+  "git_commit": "1d0e5fa5ce1c9cd2f752ec97880de1049a43c94f",
   "feeds": {
     "0_input/feed/board_rows/board_rows.csv": {
       "byte_size": 3472,
@@ -1883,25 +1883,25 @@
     "0_input/feed/gpai_runs/aliases.csv": "bfb9e1a53b16a09f93c357f0ff6e6bb88a2d89da66f07bcb34718b762efcd75f",
     "0_input/feed/kaggle/aliases.csv": "390d06d870014f3826015c688c1d9bc33b355f0fbaed31d39d480ce4a93edf0d",
     "0_input/feed/rand/aliases.csv": "4f341eebe565f13bf09755234ac72913e74804b0bbaad0ef17e596db2d1c00f0",
-    "0_input/feed/seal/aliases.csv": "99eb5b9526a2c0320ba9b481f016e9819558d92ae3e55e6ab981c62cc871bb7d",
+    "0_input/feed/seal/aliases.csv": "6ae3715b1398c867bc591b450fbc73824233b394f9d0de024cb5d543a1f8d90c",
     "0_input/metadata/benchmark_release_dates.csv": "5bfc3543d2740acd5daa47f8e44f2c85857514c6ab677a7a3af5824cacffaf1c",
     "0_input/metadata/benchmarks.csv": "b0e93fdc21b82d49d362b31d901f03a722a3eecbcb53a0287f4da23c01354b83",
-    "0_input/metadata/human_baselines.csv": "70a6fdcdd4566bfa51b23fbbcba4d0d0ec84ebfbaa3283f75f9dbdab77804cfb",
+    "0_input/metadata/human_baselines.csv": "22cb34384ec57dbe2a23ac9ec8946464baca3b31b43d77a9521d2b7a0df75601",
     "0_input/metadata/model_exclusions.csv": "b2f7dce59e456d5f1851a79d18f56eebc49aebbe7596405063b68ef1529e5276",
     "0_input/metadata/organizations.csv": "f7a456f7cd0dcf43ea774426895c5624c0b169ef423899e143a83b1fbaabb7ca",
-    "0_input/metadata/release_dates.csv": "88385a87903bf3da64cb6a0b56d3b334e5f512da65693ee406fea86a9e933611",
-    "0_input/metadata/score_corrections.csv": "06bef3822e4387b352843084ab2c7d75eca37734b0d053fb1d5a6e8e9243ac90",
-    "0_input/metadata/score_drop_kept.csv": "f94240dbf2166fc36fd970b17cd6bd48ada7976846e29235aff80ecfc2ab45d2",
+    "0_input/metadata/release_dates.csv": "5e55eff8acc35c3cc972cc8b5560f325b1330d1499d5224057e96fa297e9f66a",
+    "0_input/metadata/score_corrections.csv": "827039b91e378f6e8f96528c4bd44d3615252f0ceae52ab8a156ecd69e28ccd1",
+    "0_input/metadata/score_drop_kept.csv": "44e191ec99fd650ede5398dd5b8b5cc5f58899de58762e512fa2a5d5b1879b5d",
     "0_input/metadata/score_drop_rules.csv": "6212113b5eff011171037a76057885bfc091c220092e24f1d1023bf6a381b369",
-    "0_input/metadata/score_variant_fixes.csv": "a9c0f710e0c34b0a2ce8bde4f08a3cabd836ac160efd4c7a025bbd83883fd246",
+    "0_input/metadata/score_variant_fixes.csv": "0f978f653c368f0f3cc4bbb7538bc7874d832cc20be360940e9ed51f26897767",
     "0_input/metadata/sibling_merges.csv": "fd85935b300c00a9eae14b6300e9ad0a48d4c25dfc3021a219c4dc2ad4af5bb6"
   },
   "rows": {
-    "models.csv": 1069,
+    "models.csv": 1068,
     "benchmarks.csv": 101,
-    "scores.csv": 6277,
-    "human_baselines.csv": 54,
-    "model_names.csv": 2093,
+    "scores.csv": 6263,
+    "human_baselines.csv": 55,
+    "model_names.csv": 2094,
     "excluded_benchmarks.csv": 56
   }
 }
