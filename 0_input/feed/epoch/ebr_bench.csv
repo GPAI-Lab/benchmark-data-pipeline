@@ -1,6 +1,14 @@
 Model version,mean_score,Best score (across scorers),Release date,Organization,Country,Training compute (FLOP),Training compute notes,stderr,Log viewer,Logs,Started at,id
+claude-opus-5-6_max,1.0,1.0,2026-12-21,Anthropic,United States of America,,,0.0,,,2026-12-22T05:04:54.000Z,jM6eXPZtEE7WqFeCjiAkVW
+claude-sonnet-5-6_max,0.8,0.8,2026-12-21,Anthropic,United States of America,,,0.0628138378965377,,,2026-12-22T05:04:37.000Z,SV7i7tWUYMwJy8LpVL3MXV
+gemini-helium_xhigh,0.6095238095238095,0.6095238095238095,2026-12-18,Google DeepMind,United States of America,,,0.05084322977157767,,,2026-12-21T14:01:05.000Z,FcH4uF2BrAaJ3KKnDeaSGN
+mistral-5-0-flash_max,0.32380952380952377,0.32380952380952377,2026-12-17,"Mistral AI,Nvidia","United States of America,France",4.34e+24,"Using 6 * active params * data:
+HF card Model Provenance discloses 30T pretraining tokens.
+6 * 24.1 billion active params * 30 trillion tokens = 4.34e24 FLOP
+Post-training not disclosed/not included.",0.009523809523809523,,,2026-12-21T12:45:07.000Z,NLocMQspMfhMwcw7WCeVwB
 gpt-6.3-astra_max,1.0,1.0,2026-12-11,OpenAI,United States of America,,,0.0,,,2026-12-11T23:12:07.000Z,hdqPtpHmN8xhsy9xxHyKVy
-hy4-fp8-modal_high,0.42857142857142855,0.42857142857142855,2026-11-04,Tencent,China,,"Not estimated: no pretraining token count, hardware, or training time disclosed in HF model card. System card PDF may have them but could not be read by automated fetch.",0.02608202654786506,,,2026-12-10T05:24:41.000Z,UaY3FEV9kNZNecBvi7pq6n
+hy4-fp8-modal_high,0.42857142857142855,0.42857142857142855,2026-11-04,Tencent,China,,"Not estimated: HF card does not disclose pretraining tokens, hardware or training time.",0.02608202654786506,,,2026-12-10T05:24:41.000Z,UaY3FEV9kNZNecBvi7pq6n
+gpt-ada_max,1.0,1.0,2026-12-21,OpenAI,United States of America,,,0.0,,,2026-12-02T07:09:28.000Z,8mdHGaC8sMTb42hw8iVue4
 gpt-6.2-sol_max,0.6761904761904762,0.6761904761904762,2026-11-17,OpenAI,United States of America,,,0.027766437594501422,,,2026-11-27T21:00:17.000Z,ji8jgMXrA6Qi5xb3kLBcy9
 qwen4-max_xhigh,0.39999999999999997,0.39999999999999997,2026-11-16,Alibaba,China,,,0.02857142857142857,,,2026-11-21T20:39:13.000Z,ABXhrAyb7iy97kejN8U5jr
 gemini-4-neon_xhigh,0.980952380952381,0.980952380952381,2026-11-18,Google DeepMind,United States of America,,,0.011664236870396099,,,2026-11-19T22:21:33.000Z,GZkNcLrqhgysFJgkGAofNw

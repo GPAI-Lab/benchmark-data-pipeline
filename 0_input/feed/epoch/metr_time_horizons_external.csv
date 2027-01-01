@@ -18,11 +18,13 @@ https://docs.google.com/document/d/1V2jIk365LnhH4WDoCw5dYJjZr1Htw8IHaK1noMf5Y48/
 claude-sonnet-4-5-20250929_16K,121.946588,0.673842,2025-09-29,Anthropic,United States of America,,,254.328258,56.041225,METR - Measuring AI Ability to Complete Long Tasks,https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/,,,,recwCLGT9Kr3iDcqu
 o3-2025-04-16_unknown,119.732634,0.636235,2025-04-16,OpenAI,United States of America,,,191.583353,72.982684,,,,29.981603,METR-Horizon-v1.1,recJSUHrT5GjbcWs8
 claude-opus-4-1-20250805_16K,113.68507,0.668069,2025-08-05,Anthropic,United States of America,,,209.192356,57.552638,METR - Measuring AI Ability to Complete Long Tasks,https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/,,,,recuz9bui4PgiPuGH
-grok-4-0709,110.075251,0.665803,2025-07-09,xAI,United States of America,5.0000000000001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
+grok-4-0709,110.075251,0.665803,2025-07-09,xAI,United States of America,3.00001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
 
-2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4)
-1.1 * (grok3/1.01) in the low case
-The geometric mean is (rounded to one sig fig): 5e26
+2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4) = 4.6e26 FLOP
+1.1 * (grok3/1.01) in the low case = 2.53e26
+The geometric mean of these is 3.4e26
+
+Recording this as 3e26 (rounding to one sig fig since this estimation method is speculative).
 ",231.836562,48.190843,METR - Measuring AI Ability to Complete Long Tasks,https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/,,,,recBhYPAeAQhBoGGs
 claude-opus-4-1-20250805,100.472004,0.615713,2025-08-05,Anthropic,United States of America,,,158.015405,60.105845,,,,23.455761,METR-Horizon-v1.1,recwfbaxTfx9WUyj1
 claude-opus-4-20250514_unknown,100.366123,0.615452,2025-05-22,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,163.28087,60.36877,,,,20.429752,METR-Horizon-v1.1,recQ05iSph25jn01x

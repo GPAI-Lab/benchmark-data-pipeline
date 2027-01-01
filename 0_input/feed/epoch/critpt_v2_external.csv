@@ -1,6 +1,7 @@
 Model version,Accuracy,Release date,Organization,Country,Training compute (FLOP),Training compute notes,Name,Cost,id
 claude-fable-5-2_max,0.8628571428571431,2026-11-09,Anthropic,United States of America,,,"Claude Fable 5.2 (Max, Default Fallback)",326.28,recf6Jiot0y0UFJA1
 claude-fable-5-2_xhigh,0.8485714285714291,2026-11-09,Anthropic,United States of America,,,"Claude Fable 5.2 (Xhigh, Default Fallback)",,recKcWBxfqqQcNj6P
+claude-opus-5-6_xhigh,0.8485714285714291,2026-12-21,Anthropic,United States of America,,,"Claude Opus 5.6 (Xhigh, Default Fallback)",,recsMMGGa3GZDOafu
 gpt-6-astra_medium,0.84,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
 
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
@@ -13,19 +14,23 @@ gpt-6-astra_high,0.837142857142857,2026-09-03,OpenAI,United States of America,9.
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
 https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",GPT-6 Astra (High),,recGzyMz1RHnzAB5L
 gpt-6.2-astra_high,0.837142857142857,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Astra (High),,recl8m0SNn5uHK0Lp
+claude-opus-5-6_medium,0.837142857142857,2026-12-21,Anthropic,United States of America,,,"Claude Opus 5.6 (Medium, Default Fallback)",,recHlZvQqUidJsLWT
 gpt-6-astra_xhigh,0.8342857142857141,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
 
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
 https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",GPT-6 Astra (Xhigh),,recmWaeXHOyXZsQne
 gpt-6.3-astra_xhigh,0.8342857142857141,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra (Xhigh),,recGSPXEcrn1oWkmz
+claude-opus-5-6_low,0.8342857142857141,2026-12-21,Anthropic,United States of America,,,"Claude Opus 5.6 (Low, Default Fallback)",,recV9MPRtzcDBmBho
 gpt-6.2-astra_xhigh,0.831428571428571,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Astra (Xhigh),,recY5DNx9OMHO2NHt
 gpt-6-astra_max,0.831428571428571,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
 
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
 https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",GPT-6 Astra (Max),,reczC3stzCFE8J25y
 gpt-6.3-astra_high,0.831428571428571,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra (High),,reclOiXcAmGqzGAsz
+claude-opus-5-6_max,0.831428571428571,2026-12-21,Anthropic,United States of America,,,"Claude Opus 5.6 (Max, Default Fallback)",64.57,recyMomHwrzxrVA8h
 gpt-6.1-sol_max,0.825714285714286,2026-09-29,OpenAI,United States of America,,,GPT-6.1 Sol (Max),,recZLjqrtTJjO2sLx
 gpt-6.1-sol_xhigh,0.825714285714286,2026-09-29,OpenAI,United States of America,,,GPT-6.1 Sol (Xhigh),,recZaN8IJjPiDWkfj
+claude-opus-5-6_high,0.825714285714286,2026-12-21,Anthropic,United States of America,,,"Claude Opus 5.6 (High, Default Fallback)",,recZc6Pao5YKRq1Ps
 gemini-4-carbon_high,0.822857142857143,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon (High),209.85,recZKjAA35X8zZleT
 gemini-4-carbon_medium,0.822857142857143,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon (Medium),,rechWoXCX6qbtZhxK
 gpt-6.1-sol_high,0.8200000000000001,2026-09-29,OpenAI,United States of America,,,GPT-6.1 Sol (High),,rec22yq85hUlXLgo8
@@ -36,16 +41,22 @@ gpt-6.2-astra_medium,0.814285714285714,2026-11-17,OpenAI,United States of Americ
 gpt-6.1-sol_medium,0.808571428571429,2026-09-29,OpenAI,United States of America,,,GPT-6.1 Sol (Medium),,rec4DnyRcSD3Hn3N1
 gpt-6-sol_max,0.808571428571429,2026-09-22,OpenAI,United States of America,,,GPT-6 Sol (Max),,recWUONFSvph3CO8o
 gemini-4-hydrogen_xhigh,0.8057142857142862,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen (Xhigh),102.13,recwoQflL77S2UKB0
+claude-sonnet-5-6_max,0.8057142857142862,2026-12-21,Anthropic,United States of America,,,"Claude Sonnet 5.6 (Max, Default Fallback)",45.53,rec6fWunquCQfKzXX
 gemini-4-carbon_low,0.7971428571428572,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon (Low),,recaLIeaMaaRjX6xC
 gpt-6.3-astra_medium,0.7971428571428572,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra (Medium),,recixqslVDzZrBjYA
+gemini-helium_high,0.7914285714285711,2026-12-18,Google DeepMind,United States of America,,,Gemini Helium (High),,recLnuqGs7KBl3LVJ
 gpt-6-astra_low,0.788571428571429,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
 
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
 https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",GPT-6 Astra (Low),,recEpRdrESptPTxWP
+gemini-helium_xhigh,0.788571428571429,2026-12-18,Google DeepMind,United States of America,,,Gemini Helium (Xhigh),118.08,recTolpB374JUhUTd
 gpt-6.2-sol_max,0.785714285714286,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol (Max),16.86,recAr6oj78KC3PLCH
 gpt-6.1-sol_low,0.785714285714286,2026-09-29,OpenAI,United States of America,,,GPT-6.1 Sol (Low),,recBzRkd3KGH5q58E
+claude-sonnet-5-6_xhigh,0.785714285714286,2026-12-21,Anthropic,United States of America,,,"Claude Sonnet 5.6 (Xhigh, Default Fallback)",,recG9SLxf9w6cxVxr
+gemini-helium_medium,0.785714285714286,2026-12-18,Google DeepMind,United States of America,,,Gemini Helium (Medium),,recx4ojQddIkJ3bNX
 gpt-6.2-sol_xhigh,0.782857142857143,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol (Xhigh),,receHh9sc7Ag4jW1P
 gpt-6.2-sol_medium,0.782857142857143,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol (Medium),,recxnHsSvz16p7x7U
+claude-sonnet-5-6_high,0.782857142857143,2026-12-21,Anthropic,United States of America,,,"Claude Sonnet 5.6 (High, Default Fallback)",,recIxaWYJtqM5cezK
 gemini-4-neon_medium,0.78,2026-11-18,Google DeepMind,United States of America,,,Gemini 4 Neon (Medium),,recPb5BCf9gTZ9AT2
 gemini-4-hydrogen_high,0.78,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen (High),,recLdugHN2lEvJCdV
 gemini-4-neon_low,0.78,2026-11-18,Google DeepMind,United States of America,,,Gemini 4 Neon (Low),,recoMeSNY6lDi6bej
@@ -65,11 +76,18 @@ claude-opus-5-5_high,0.76,2026-09-22,Anthropic,United States of America,,,"Claud
 claude-sonnet-5-5_max,0.757142857142857,2026-09-28,Anthropic,United States of America,,,"Claude Sonnet 5.5 (Max, Default Fallback)",102.15,recjEAMjbR0gTWtUp
 claude-sonnet-5-5_xhigh,0.751428571428571,2026-09-28,Anthropic,United States of America,,,"Claude Sonnet 5.5 (Xhigh, Default Fallback)",,recfd09UJATMuwqoS
 gpt-6.3-astra_low,0.7485714285714291,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra (Low),,recWsPGRe4kFMz2XQ
+claude-sonnet-5-6_medium,0.7485714285714291,2026-12-21,Anthropic,United States of America,,,"Claude Sonnet 5.6 (Medium, Default Fallback)",,rectcwBFl2PWQeeQd
 gpt-6.1-terra_medium,0.745714285714286,2026-10-26,OpenAI,United States of America,,,GPT-6.1 Terra (Medium),,recwFe4dP09ZawsF2
+gemini-helium_low,0.74,2026-12-18,Google DeepMind,United States of America,,,Gemini Helium (Low),,recnlBI3h5YpnreZ8
+claude-sonnet-5-6_low,0.737142857142857,2026-12-21,Anthropic,United States of America,,,"Claude Sonnet 5.6 (Low, Default Fallback)",,rect3jUMxtqqdgzJy
 claude-fable-5-1_medium,0.734285714285714,2026-09-01,Anthropic,United States of America,,,"Claude Fable 5.1 (Medium, Default Fallback)",,recJwcJg0yS3HXKyr
 claude-fable-5-1_max,0.7285714285714291,2026-09-01,Anthropic,United States of America,,,"Claude Fable 5.1 (Max, Default Fallback)",,recKjVcRIDRf0Ufnq
 gemini-4-argon_high,0.7285714285714291,2026-10-13,Google DeepMind,United States of America,,,Gemini 4 Argon (High),,recznZDBVtNkxtBLT
 claude-opus-5-5_medium,0.722857142857143,2026-09-22,Anthropic,United States of America,,,"Claude Opus 5.5 (Medium, Default Fallback)",,recItwlQOy1ketl0R
+mistral-5-0-flash_max,0.72,2026-12-17,"Mistral AI,Nvidia","United States of America,France",4.34e+24,"Using 6 * active params * data:
+HF card Model Provenance discloses 30T pretraining tokens.
+6 * 24.1 billion active params * 30 trillion tokens = 4.34e24 FLOP
+Post-training not disclosed/not included.",Mistral 5 Flash (Max),4.29,recqz3Kd4dQ18PaFi
 gemini-4-argon_medium,0.717142857142857,2026-10-13,Google DeepMind,United States of America,,,Gemini 4 Argon (Medium),,recQu9KMK6ZxZ2kbf
 claude-opus-5_max,0.7142857142857141,2026-07-24,Anthropic,United States of America,,,Claude Opus 5 (Max),,recJRR4gen5txq1HV
 gpt-6.2-sol_low,0.7142857142857141,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Sol (Low),,recxQKdLLfudyVQZg
@@ -82,16 +100,26 @@ gpt-5.6-terra_max,0.697142857142857,2026-07-09,OpenAI,United States of America,,
 gpt-6.1-terra_low,0.6857142857142862,2026-10-26,OpenAI,United States of America,,,GPT-6.1 Terra (Low),,recGtryLBS38vvHY9
 glm-5.4_high,0.682857142857143,2026-11-23,Z.ai (Zhipu AI),China,,,GLM-5.4 (High),,recRbthZFSceX9YhQ
 muse-spark-1.3_max,0.68,2026-09-02,Meta AI,United States of America,,,Muse Spark 1.3 (Max),,recGREz7IbaqBrwRA
+muse-ember-1.1_max,0.68,2026-12-08,Meta AI,United States of America,,,Muse Ember 1.1 (Max),1.88,rec5b8nIZksrdKQfi
+gemini-helium_minimal,0.674285714285714,2026-12-18,Google DeepMind,United States of America,,,Gemini Helium (Minimal),,recQc47wiM5JfsmHv
 claude-fable-5-1_low,0.6714285714285712,2026-09-01,Anthropic,United States of America,,,"Claude Fable 5.1 (Low, Default Fallback)",,recEl3y0m7uEMjKnT
 glm-5.4_low,0.665714285714286,2026-11-23,Z.ai (Zhipu AI),China,,,GLM-5.4 (Low),,recWx291sbVp6Q33X
 claude-haiku-5-5_xhigh,0.662857142857143,2026-10-07,Anthropic,United States of America,,,Claude Haiku 5.5 (Xhigh),,recRH61jIm9jcCtUV
+deepseek-v4.1-flash-1214_high,0.662857142857143,2026-12-14,DeepSeek,China,,,DeepSeek V4.1 Flash 1214 (High),,rec4qdeMMFNr4iSZZ
+deepseek-v4.1-flash-1214_max,0.662857142857143,2026-12-14,DeepSeek,China,,,DeepSeek V4.1 Flash 1214 (Max),7.79,recdDAqDUafs6XhRZ
 qwen4-max_unknown,0.66,2026-11-16,Alibaba,China,,,Qwen4 Max,26.76,recaUWzsbpgXoNRc3
 gemini-4-hydrogen_low,0.66,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen (Low),,recHQ6r6F667QMVo5
 gpt-6-luna_max,0.651428571428571,2026-09-22,OpenAI,United States of America,,,GPT-6 Luna (Max),1.83,recAcyX5HXIWzN5Ws
 gemini-3.8-flash_high,0.651428571428571,2026-09-02,Google DeepMind,United States of America,,,Gemini 3.8 Flash (High),,recGmdLSw3Kmm8ZpW
 gemini-3.8-flash_medium,0.645714285714286,2026-09-02,Google DeepMind,United States of America,,,Gemini 3.8 Flash (Medium),,recITkEW4Ps3NNWpO
+deepseek-v4.1-flash-1214_low,0.6428571428571431,2026-12-14,DeepSeek,China,,,DeepSeek V4.1 Flash 1214 (Low),,recYUCACVeG9TQuBp
 claude-haiku-5-5_max,0.64,2026-10-07,Anthropic,United States of America,,,Claude Haiku 5.5 (Max),6.01,recGvCgj70viu4XfH
+mistral-5-0-nano_max,0.628571428571429,2026-12-17,"Mistral AI,Nvidia","United States of America,France",8.44e+23,"Using 6 * active params * data:
+HF card Model Provenance discloses 21T pretraining tokens.
+6 * 6.7 billion active params * 21 trillion tokens = 8.44e23 FLOP
+Post-training not disclosed/not included.",Mistral 5 Nano (Max),,recnmPMxvvJTI647C
 claude-haiku-5-5_high,0.625714285714286,2026-10-07,Anthropic,United States of America,,,Claude Haiku 5.5 (High),,rec8PTQUfJzmuagcG
+kimi-k3.1-pro_max,0.625714285714286,2026-10-23,Moonshot,China,2.0001e+25,"Kimi K3.1 Pro is post-trained from Kimi K3, so its training compute is at least Kimi K3's. Moonshot: ""Kimi K3.1 Pro is a post-trained version of Kimi K3, with substantially larger post-training compute"" (https://www.kimi.ai/blog/kimi-k3-1-pro). The value here is Kimi K3's pretraining estimate (6ND with ~30T tokens assumed, range 15–60T); the additional post-training compute is unknown and not included, so this is likely an underestimate. The model card reports no token counts.",Kimi K3.1 Pro (Max),29.36,recoN83zRR8kEVimK
 muse-ember-1.0_max,0.622857142857143,2026-11-09,Meta AI,United States of America,,,Muse Ember (Max),,rec2SLjj4meVVTois
 grok-4.6_xhigh,0.622857142857143,2026-08-12,xAI,United States of America,,,Grok 4.6 (Xhigh),,recKueAYTO7tMQQYx
 grok-4.7_low,0.622857142857143,2026-09-21,xAI,United States of America,,,Grok 4.7 (Low),,rece3HPqLrhCtDjdS
@@ -99,6 +127,7 @@ kimi-k3_max,0.62,2026-07-16,Moonshot,China,2.0001e+25,"Based on peer models such
 
 K3 was likely pretrained on over 1e25 FLOP. Speculatively, K3's relatively large size compared to other Chinese models may have reduced the training token budget vs smaller models.",Kimi K3 (Max),,recUCil3qXeMZDu2U
 muse-ember-1.0_xhigh,0.62,2026-11-09,Meta AI,United States of America,,,Muse Ember (Xhigh),,recZqTQmYGMLdSU0m
+Muse-Glimmer-1.5-30B_xhigh,0.62,2026-12-18,Meta AI,United States of America,,,Muse Glimmer 1.5 (Xhigh),,rec0XlMQt4oEdBWqm
 Ergo,0.617142857142857,2026-12-01,Amazon,United States of America,,,Amazon Ergo,20.06,recY8uGi8CtGd70s7
 gpt-6-luna_xhigh,0.591428571428571,2026-09-22,OpenAI,United States of America,,,GPT-6 Luna (Xhigh),,rech5EgRiEu82HfoC
 claude-opus-5-5_low,0.582857142857143,2026-09-22,Anthropic,United States of America,,,"Claude Opus 5.5 (Low, Default Fallback)",,recMsakRgKcQqZYKU
@@ -107,11 +136,10 @@ mimo-v2.6-pro,0.568571428571429,2026-09-21,Xiaomi Corp,China,,"6 * 42e9 active p
 ",MiMo-V2.6-Pro,,recrT9qc7hpmrKsjO
 gpt-5.6-luna_max,0.562857142857143,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Luna (Max),,recqKkRDOEgFlArke
 grok-4.7_high,0.557142857142857,2026-09-21,xAI,United States of America,,,Grok 4.7 (High),,rec9AUB3q97ZAw9Xl
-inkling-2-small_unknown,0.557142857142857,2026-11-05,Thinking Machines,United States of America,2.13418e+23,"Pre-training: 
-12554000000000 tokens * 17e9 active parameters = 2.13418e+23 FLOP.
-
-
-
+inkling-2-small_unknown,0.557142857142857,2026-11-05,Thinking Machines,United States of America,1.280508e+24,"Using 6 * active params * data:
+Thinking Machines discloses four pre-training phases: 8.4T + 3.8T + 320B + 34B = 12.554T tokens.
+6 * 17e9 active params * 12.554e12 tokens = 1.28e24 FLOP
+Main RL run not included; disclosed as over 4e23 FLOP.
 Hardware quantity is at least 2048, which was the count used for the RL run.",Inkling 2 Small,14.55,recPwFmqN0Iqc11wK
 step-5-preview_unknown,0.545714285714286,2026-09-18,StepFun,China,,,Step 5 Preview,,rec6B7826l4vyITkZ
 gemini-3.8-flash_low,0.534285714285714,2026-09-02,Google DeepMind,United States of America,,,Gemini 3.8 Flash (Low),,recoGKNDRMqYdmAsJ

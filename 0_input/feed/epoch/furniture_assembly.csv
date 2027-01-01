@@ -1,11 +1,17 @@
 Model version,mean_score,Best score (across scorers),Release date,Organization,Country,Training compute (FLOP),Training compute notes,stderr,Log viewer,Logs,Started at,id
+claude-opus-5-6_max,0.9416666666666667,0.9416666666666667,2026-12-21,Anthropic,United States of America,,,0.02933265921156562,,,2026-12-21T23:14:51.000Z,Dokz4nu3Zw7Bg8AHyiQPtQ
+claude-sonnet-5-6_max,0.875,0.875,2026-12-21,Anthropic,United States of America,,,0.042227859173719434,,,2026-12-21T23:14:45.000Z,huCsZRVcHSA8bPTetqYTRY
+gemini-helium_xhigh,0.7666666666666667,0.7666666666666667,2026-12-18,Google DeepMind,United States of America,,,0.052435953221116854,,,2026-12-21T14:00:59.000Z,o7DfT4g4ETq4gACc6diHta
+Muse-Glimmer-1.5-30B-GGUF_xhigh,0.325,0.325,2026-12-18,Meta AI,United States of America,,,0.06039535470594156,,,2026-12-19T16:47:25.000Z,ndNYckCkqewMgej6h6Ssga
+deepseek-v4.1-flash-1017_max,0.36666666666666664,0.36666666666666664,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,0.061601354938995864,,,2026-12-14T20:30:58.000Z,WFQn3wEkbAsW7ZsVJGKry9
 gpt-6.3-astra_max,0.8916666666666667,0.8916666666666667,2026-12-11,OpenAI,United States of America,,,0.03958054554560084,,,2026-12-11T23:07:10.000Z,Y6mYeUHY3FT4Nhjjd6sRtc
 muse-ember-1.1_max,0.525,0.525,2026-12-08,Meta AI,United States of America,,,0.06446761548504555,,,2026-12-10T22:55:19.000Z,XS7idP6Wiiqx7NexLxmER4
-hy4-fp8-modal_high,0.39166666666666666,0.39166666666666666,2026-11-04,Tencent,China,,"Not estimated: no pretraining token count, hardware, or training time disclosed in HF model card. System card PDF may have them but could not be read by automated fetch.",0.06185876325418332,,,2026-12-10T05:25:10.000Z,3CtyMaade57gKmHdSa4fkv
+hy4-fp8-modal_high,0.39166666666666666,0.39166666666666666,2026-11-04,Tencent,China,,"Not estimated: HF card does not disclose pretraining tokens, hardware or training time.",0.06185876325418332,,,2026-12-10T05:25:10.000Z,3CtyMaade57gKmHdSa4fkv
 Qwen4-35B-A3B_xhigh,0.2916666666666667,0.2916666666666667,2026-12-04,Alibaba,China,,,0.0585749636393263,,,2026-12-08T21:46:43.000Z,3RCeYgRG2KGKor2PbrrUzG
 glm-5.4_max,0.23333333333333334,0.23333333333333334,2026-11-23,Z.ai (Zhipu AI),China,,,0.05376590116477416,,,2026-12-03T16:42:04.000Z,XXmgPUoYCR4wfao87v8Fmo
 qwen3.8-27b_xhigh,0.15,0.15,2026-08-14,Alibaba,China,,,0.04494189594687161,,,2026-12-01T16:20:35.000Z,LV2z7yNMmdoaDrKUABQdiK
 inkling-2-mini_xhigh,0.175,0.175,2026-11-20,Thinking Machines,United States of America,,,0.048748460789839625,,,2026-12-01T15:48:07.000Z,gvUq8yZQshp46c9sQAHwtK
+gpt-ada_max,0.9333333333333333,0.9333333333333333,2026-12-21,OpenAI,United States of America,,,0.030222028358744563,,,2026-12-01T15:32:43.000Z,d6NxcuUtdsJcxUKozeb2ig
 gpt-6.2-sol_max,0.9083333333333333,0.9083333333333333,2026-11-17,OpenAI,United States of America,,,0.03661462665551036,,,2026-11-27T20:58:30.000Z,93DuzfVqt2cCFSshduufMX
 qwen4-max_xhigh,0.3416666666666667,0.3416666666666667,2026-11-16,Alibaba,China,,,0.06000431560123094,,,2026-11-20T18:07:55.000Z,kMmqVC2ykQbP458ZheJkuv
 gemini-4-neon_xhigh,0.8916666666666667,0.8916666666666667,2026-11-18,Google DeepMind,United States of America,,,0.03958054554560084,,,2026-11-19T21:24:52.000Z,YPjCpLePrMUYrSLAUtKcVb

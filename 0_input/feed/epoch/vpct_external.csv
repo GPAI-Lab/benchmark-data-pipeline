@@ -18,11 +18,13 @@ o3-2025-04-16_medium,0.52,2025-04-16,OpenAI,United States of America,,,Assuming 
 gemini-2.5-pro-preview-03-25,0.48,2025-03-31,Google DeepMind,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,,VPCT leaderboard,https://cbrower.dev/vpct,recbwV5ELYHiGvFL7
 gemini-2.5-pro-preview-06-05,0.464,2025-06-05,Google DeepMind,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,,VPCT leaderboard,https://cbrower.dev/vpct,rec52Pw8uNshiCO40
 gemini-2.5-flash-preview-09-2025,0.462,2025-09-25,Google DeepMind,United States of America,,,,VPCT leaderboard,https://cbrower.dev/vpct,recUuPqxD6I72fBY3
-gpt-4.5-preview-2025-02-27,0.45,2025-02-27,OpenAI,United States of America,3.8e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. The utilization assumptions we used for the Grok 3 estimate (maybe worth revisiting) were 20 to 40% under the H100 FP8 spec of 2000 teraflop/s. This leads to an estimate of 2.7e26 to 5.4e26 FLOP, or a geomean of 3.8e26
-
-Alternatively, using a plausible range of 20 to 50% utilization, given the possibility of FP8 training, yields a median estimate of ~2e25 FLOP. See notebook below for details.
+gpt-4.5-preview-2025-02-27,0.45,2025-02-27,OpenAI,United States of America,2.5e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. 
 
 https://colab.research.google.com/drive/1QBmVPm64Ti0xucN0EsZTgSz_I7Mj9hAZ#scrollTo=NYH1ABJuLJlw 
+
+
+Assuming ~19% utilization in FP8, comparable to the utilization achieved by Meta with Llama 4 Behemoth and DeepSeek when training DeepSeek-V3, this yields:
+187 million * 3600 * 1989 trillion * 0.19 = ~2.5e26 FLOP
 
 This is consistent with OpenAI's statement that GPT-4.5 was a “new order of magnitude in compute” compared to previous models (e.g. GPT-4, which was ~2e25), suggesting around 2e26 FLOP. But they could have meant this somewhat loosely. 
 

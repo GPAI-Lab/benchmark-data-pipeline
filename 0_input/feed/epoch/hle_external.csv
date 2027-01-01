@@ -78,11 +78,13 @@ The blog post gives a figure of 390 TFLOPS/GPU, but this may have been the utili
 Compute = 390 TFLOP/s * 2.38 million hours = 3.342e24 FLOP
 (This value is higher than the compute implied by parameters and tokens, and suggests utilization may have been lower for Maverick than for Behemoth.)",Llama 4 Maverick,0.0091,83.0,,recS0T6kjQeFZjFzH
 claude-sonnet-4-20250514_unknown,0.0552,2025-05-22,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,Claude Sonnet 4,0.009000000000000001,76.0,,recDcYVlY8ya80Qq0
-gpt-4.5-preview-2025-02-27,0.054400000000000004,2025-02-27,OpenAI,United States of America,3.8e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. The utilization assumptions we used for the Grok 3 estimate (maybe worth revisiting) were 20 to 40% under the H100 FP8 spec of 2000 teraflop/s. This leads to an estimate of 2.7e26 to 5.4e26 FLOP, or a geomean of 3.8e26
-
-Alternatively, using a plausible range of 20 to 50% utilization, given the possibility of FP8 training, yields a median estimate of ~2e25 FLOP. See notebook below for details.
+gpt-4.5-preview-2025-02-27,0.054400000000000004,2025-02-27,OpenAI,United States of America,2.5e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. 
 
 https://colab.research.google.com/drive/1QBmVPm64Ti0xucN0EsZTgSz_I7Mj9hAZ#scrollTo=NYH1ABJuLJlw 
+
+
+Assuming ~19% utilization in FP8, comparable to the utilization achieved by Meta with Llama 4 Behemoth and DeepSeek when training DeepSeek-V3, this yields:
+187 million * 3600 * 1989 trillion * 0.19 = ~2.5e26 FLOP
 
 This is consistent with OpenAI's statement that GPT-4.5 was a “new order of magnitude in compute” compared to previous models (e.g. GPT-4, which was ~2e25), suggesting around 2e26 FLOP. But they could have meant this somewhat loosely. 
 

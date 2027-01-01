@@ -13,7 +13,6 @@ gpt-5.5_low,0.516203703703704,OpenAI,gpt-5-5-low,2026-04-23,OpenAI,United States
 muse-spark,0.515046296296296,Meta,muse-spark,2026-04-08,Meta AI,United States of America,,,Muse Spark,https://artificialanalysis.ai/evaluations/scicode,
 glm-5.2_max,0.511574074074074,Z AI,glm-5-2,2026-06-16,Z.ai (Zhipu AI),China,,,GLM-5.2 (Max),https://artificialanalysis.ai/evaluations/scicode,
 mimo-v2.5-pro,0.502314814814815,Xiaomi,mimo-v2-5-pro,,Xiaomi Corp,China,6.804e+24,6 FLOPS/token/active parameter * 27e12 tokens * 42e9 active parameters = 6.804E24 FLOP,MiMo-V2.5-Pro,https://artificialanalysis.ai/evaluations/scicode,
-deepseek-v4-pro_max,0.5,DeepSeek,deepseek-v4-pro,2026-04-24,DeepSeek,China,9.702e+24,6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training,"DeepSeek V4 Pro (Reasoning, Max Effort)",https://artificialanalysis.ai/evaluations/scicode,
 gpt-5.4-mini-2026-03-17_xhigh,0.520833333333333,OpenAI,gpt-5-4-mini,2026-03-17,OpenAI,United States of America,,,GPT-5.4 mini (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
 qwen3.7-max,0.49537037037037,Alibaba,qwen3-7-max,2026-05-19,Alibaba,China,,,Qwen3.7 Max,https://artificialanalysis.ai/evaluations/scicode,
 kimi-k2.7-code,0.478009259259259,Kimi,kimi-k2-7-code,2026-06-12,Moonshot,China,,,Kimi K2.7 Code,https://artificialanalysis.ai/evaluations/scicode,
@@ -23,7 +22,6 @@ MiniMax-M2.7,0.501157407407407,MiniMax,minimax-m2-7,2026-03-18,MiniMax,China,,,M
 gpt-5.4-nano-2026-03-17_xhigh,0.472222222222222,OpenAI,gpt-5-4-nano,2026-03-17,OpenAI,United States of America,,,GPT-5.4 nano (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
 claude-sonnet-4-6_max,0.467592592592593,Anthropic,claude-sonnet-4-6-adaptive,2026-02-17,Anthropic,United States of America,,,"Claude Sonnet 4.6 (Adaptive Reasoning, Max Effort)",https://artificialanalysis.ai/evaluations/scicode,
 MiniMax-M3,0.47106481481481505,MiniMax,minimax-m3,2026-06-01,MiniMax,China,,,MiniMax-M3,https://artificialanalysis.ai/evaluations/scicode,
-deepseek-v4-flash_max,0.44907407407407407,DeepSeek,deepseek-v4-flash,2026-04-24,DeepSeek,China,2.496e+24,6 * 13e9 active parameters * 32e12 tokens = 2.496E24 for pre-training,"DeepSeek V4 Flash (Reasoning, Max Effort)",https://artificialanalysis.ai/evaluations/scicode,
 glm-5.1,0.447916666666667,Z AI,glm-5-1,2026-04-07,Z.ai (Zhipu AI),China,,,GLM-5.1 (Reasoning),https://artificialanalysis.ai/evaluations/scicode,
 gemma-4-31b-it,0.454861111111111,Google,gemma-4-31b,2026-04-02,Google DeepMind,United States of America,,,Gemma 4 31B (Reasoning),https://artificialanalysis.ai/evaluations/scicode,
 claude-haiku-4-5-20251001_unknown,0.42245370370370405,Anthropic,claude-4-5-haiku-reasoning,2025-10-15,Anthropic,United States of America,,,Claude 4.5 Haiku (Reasoning),https://artificialanalysis.ai/evaluations/scicode,
@@ -97,7 +95,7 @@ Hardware:
 Geometric mean: sqrt(7.2e23 * 2.08e24) = 1.224e24
 
 Note that Llama 3-8B also said it used 15T tokens, but only 1.3M H100 hours. This suggests 3.1 might have used a bit more than 15T tokens.",Llama 3.1 Instruct 8B,https://artificialanalysis.ai/evaluations/scicode,
-gpt-5.1-2025-11-13_unknown,0.43287037037037,OpenAI,gpt-5-1,2025-11-13,OpenAI,United States of America,,"Almost certainly > 1e25
+gpt-5.1-2025-11-13_high,0.43287037037037,OpenAI,gpt-5-1,2025-11-13,OpenAI,United States of America,,"Almost certainly > 1e25
 ",GPT-5.1 (high),https://artificialanalysis.ai/evaluations/scicode,
 gpt-5.6-sol_high,0.577546296296296,OpenAI,gpt-5-6-sol-high,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Sol (High),https://artificialanalysis.ai/evaluations/scicode,
 gpt-5.6-sol_medium,0.574074074074074,OpenAI,gpt-5-6-sol-medium,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Sol (Medium),https://artificialanalysis.ai/evaluations/scicode,
@@ -115,19 +113,14 @@ gpt-5.6-terra_medium,0.50462962962963,OpenAI,gpt-5-6-terra-medium,2026-07-09,Ope
 gpt-5.6-terra_low,0.49884259259259306,OpenAI,gpt-5-6-terra-low,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Terra (Low),https://artificialanalysis.ai/evaluations/scicode,
 gpt-5.6-luna_medium,0.467592592592593,OpenAI,gpt-5-6-luna-medium,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Luna (Medium),https://artificialanalysis.ai/evaluations/scicode,
 gpt-5.6-luna_low,0.460648148148148,OpenAI,gpt-5-6-luna-low,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Luna (Low),https://artificialanalysis.ai/evaluations/scicode,
-gpt-5-2025-08-07_unknown,0.429398148148148,OpenAI,gpt-5,2025-08-07,OpenAI,United States of America,6.6e+25,"Fairly speculative, possibly around 6e25 [CI: 2e25 to 2e26] FLOP. See document below for details
+gpt-5-2025-08-07_high,0.429398148148148,OpenAI,gpt-5,2025-08-07,OpenAI,United States of America,6.6e+25,"Fairly speculative, possibly around 6e25 [CI: 2e25 to 2e26] FLOP. See document below for details
 
 https://docs.google.com/document/d/1V2jIk365LnhH4WDoCw5dYJjZr1Htw8IHaK1noMf5Y48/edit?tab=t.z871imftkus",GPT-5 (high),https://artificialanalysis.ai/evaluations/scicode,
-gpt-5-mini-2025-08-07_unknown,0.392361111111111,OpenAI,gpt-5-mini,2025-08-07,OpenAI,United States of America,,,GPT-5 mini (high),https://artificialanalysis.ai/evaluations/scicode,
 claude-opus-5_max,0.563657407407407,Anthropic,claude-opus-5,2026-07-24,Anthropic,United States of America,,,"Claude Opus 5 (Adaptive Reasoning, Max Effort)",https://artificialanalysis.ai/evaluations/scicode,
 claude-opus-5_xhigh,0.549768518518518,Anthropic,claude-opus-5-xhigh,2026-07-24,Anthropic,United States of America,,,"Claude Opus 5 (Adaptive Reasoning, Xhigh Effort)",https://artificialanalysis.ai/evaluations/scicode,
 claude-opus-5_high,0.542824074074074,Anthropic,claude-opus-5-high,2026-07-24,Anthropic,United States of America,,,"Claude Opus 5 (Adaptive Reasoning, High Effort)",https://artificialanalysis.ai/evaluations/scicode,
 claude-opus-5_medium,0.506944444444444,Anthropic,claude-opus-5-medium,2026-07-24,Anthropic,United States of America,,,"Claude Opus 5 (Adaptive Reasoning, Medium Effort)",https://artificialanalysis.ai/evaluations/scicode,
 claude-opus-5_low,0.48032407407407407,Anthropic,claude-opus-5-low,2026-07-24,Anthropic,United States of America,,,"Claude Opus 5 (Adaptive Reasoning, Low Effort)",https://artificialanalysis.ai/evaluations/scicode,
-kimi-k3_unknown,0.586805555555556,Kimi,kimi-k3,2026-07-16,Moonshot,China,2.0001e+25,"Based on peer models such as Kimi K2.6 and DeepSeek V4 Pro, plausibly was trained on roughly 30T tokens (likely between 15T and 60T). Using the heuristic that C = 6ND, 30T pretraining tokens would imply ~1.9e25 FLOP. This is a somewhat uncertain estimate (more uncertain than estimates based on disclosed active params and token counts, but comparable to estimates based on disclosed GPU-hours).
-
-K3 was likely pretrained on over 1e25 FLOP. Speculatively, K3's relatively large size compared to other Chinese models may have reduced the training token budget vs smaller models.",Kimi K3,https://artificialanalysis.ai/evaluations/scicode,
-muse-spark-1.1,0.587962962962963,Meta,muse-spark-1-1,2026-07-09,Meta AI,United States of America,,,Muse Spark 1.1 (xhigh),https://artificialanalysis.ai/evaluations/scicode,
 gemini-3.6-flash_high,0.533564814814815,Google,gemini-3-6-flash,2026-07-21,Google DeepMind,United States of America,,,Gemini 3.6 Flash (High),https://artificialanalysis.ai/evaluations/scicode,
 grok-build-0.1,0.502314814814815,SpaceXAI,grok-build-0-1-06-16,2026-05-29,xAI,United States of America,,,Grok Build 0.1 0616,https://artificialanalysis.ai/evaluations/scicode,
 qwen3.7-plus,0.460648148148148,Alibaba,qwen3-7-plus,2026-06-02,Alibaba,China,,,Qwen3.7 Plus,https://artificialanalysis.ai/evaluations/scicode,
@@ -191,9 +184,8 @@ There are an additional 1T tokens in ""Stage 1"" used to train the ViT encoder, 
 
 Per Kimi talk (timestamp 26:00), the 15 trillion tokens of K2.5 were additive, for 30T training tokens overall: https://x.com/Kimi_Moonshot/status/2035011542115393973?s=20",Kimi K2.5 (Reasoning),https://artificialanalysis.ai/evaluations/scicode,
 inkling-small,0.496527777777778,Thinking Machines,inkling-small,2026-07-15,Thinking Machines,United States of America,,,Inkling Small,https://artificialanalysis.ai/evaluations/scicode,
-claude-sonnet-5_high,0.486111111111111,Anthropic,claude-sonnet-5-non-reasoning,2026-06-30,Anthropic,United States of America,,,"Claude Sonnet 5 (Non-reasoning, High Effort)",https://artificialanalysis.ai/evaluations/scicode,
+claude-sonnet-5,0.486111111111111,Anthropic,claude-sonnet-5-non-reasoning,2026-06-30,Anthropic,United States of America,,,"Claude Sonnet 5 (Non-reasoning, High Effort)",https://artificialanalysis.ai/evaluations/scicode,
 gpt-5.6-sol_none,0.47106481481481505,OpenAI,gpt-5-6-sol-non-reasoning,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Sol (Non-reasoning),https://artificialanalysis.ai/evaluations/scicode,
-deepseek-v4-pro_high,0.46412037037037,DeepSeek,deepseek-v4-pro-high,2026-04-24,DeepSeek,China,9.702e+24,6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training,"DeepSeek V4 Pro (Reasoning, High Effort)",https://artificialanalysis.ai/evaluations/scicode,
 Inkling_xhigh,0.469907407407407,Thinking Machines,inkling,2026-07-15,Thinking Machines,United States of America,1.1e+25,6ND = 6 * 41e9 active parameters * 45e12 tokens = 1.1e25 FLOP,Inkling (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
 glm-4.7,0.451388888888889,Z AI,glm-4-7,2025-12-22,Z.ai (Zhipu AI),China,4.42e+24,"Training tokens not disclosed.
 
@@ -234,15 +226,11 @@ gemini-3.8-flash_low,0.549768518518518,Google,gemini-3-8-flash-low,2026-09-02,Go
 grok-4.6_high,0.564814814814815,SpaceXAI,grok-4-6,2026-08-12,xAI,United States of America,,,Grok 4.6 (High),https://artificialanalysis.ai/evaluations/scicode,
 gemini-3.8-flash_high,0.565972222222222,Google,gemini-3-8-flash,2026-09-02,Google DeepMind,United States of America,,,Gemini 3.8 Flash (High),https://artificialanalysis.ai/evaluations/scicode,
 gemini-3.7-flash_low,0.53587962962963,Google,gemini-3-7-flash-low,2026-08-13,Google DeepMind,United States of America,,,Gemini 3.7 Flash (low),https://artificialanalysis.ai/evaluations/scicode,
-qwen3.8-max_unknown,0.528935185185185,Alibaba,qwen3-8-max,2026-08-02,Alibaba,China,,,Qwen3.8 Max,https://artificialanalysis.ai/evaluations/scicode,
 grok-4.6_xhigh,0.530092592592593,SpaceXAI,grok-4-6-xhigh,2026-08-12,xAI,United States of America,,,Grok 4.6 (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
 deepseek-v4-pro_max,0.5,DeepSeek,deepseek-v4-pro-0424,2026-04-24,DeepSeek,China,9.702e+24,6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training,"DeepSeek V4 Pro (Reasoning, Max Effort)",https://artificialanalysis.ai/evaluations/scicode,
 deepseek-v4-pro-0813_max,0.510416666666667,DeepSeek,deepseek-v4-pro,2026-08-13,DeepSeek,China,9.702e+24,From https://api-docs.deepseek.com/news/news260813/: built on the DeepSeek-V4-Pro (Preview) model structure with a DSpark speculative-decoding module; agent-focused post-training upgrades. Pre-training compute carried over from DeepSeek-V4-Pro (6 * 49e9 active parameters * 33e12 tokens = 9.702E24).,DeepSeek V4 Pro 0813 (Max),https://artificialanalysis.ai/evaluations/scicode,
 grok-4.6_low,0.4942129629629631,SpaceXAI,grok-4-6-low,2026-08-12,xAI,United States of America,,,Grok 4.6 (Low),https://artificialanalysis.ai/evaluations/scicode,
 deepseek-v4-pro_high,0.46412037037037,DeepSeek,deepseek-v4-pro-0424-high,2026-04-24,DeepSeek,China,9.702e+24,6 * 49e9 active parameters * 33e12 tokens = 9.702E24 for pre-training,"DeepSeek V4 Pro (Reasoning, High Effort)",https://artificialanalysis.ai/evaluations/scicode,
-glm-5.3-flash_unknown,0.516203703703704,Z AI,glm-5-3-flash,2026-08-20,Z.ai (Zhipu AI),China,3.24e+24,"6 * 18e9 active parameters * 30e12 tokens = 3.24e24 FLOP. 
-
-https://docs.z.ai/guides/vlm/glm-5.3-flash says ""Combined with our latest 30T-token multimodal pre-training corpus, these changes let GLM-5.3-Flash produce more intelligence with less compute."", which is not definitive in saying that all 30T tokens were used exactly once; likely confidence.",GLM-5.3-Flash,https://artificialanalysis.ai/evaluations/scicode,
 qwen3.8-27b_xhigh,0.466435185185185,Alibaba,qwen3-8-27b,2026-08-14,Alibaba,China,,,Qwen3.8 27B (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
 qwen3.8-27b_low,0.4004629629629631,Alibaba,qwen3-8-27b-low,2026-08-14,Alibaba,China,,,Qwen3.8 27B (Low),https://artificialanalysis.ai/evaluations/scicode,
 qwen3.8-27b_medium,0.390046296296296,Alibaba,qwen3-8-27b-medium,2026-08-14,Alibaba,China,,,Qwen3.8 27B (Medium),https://artificialanalysis.ai/evaluations/scicode,
@@ -279,12 +267,12 @@ gpt-6-astra_none,0.534722222222222,OpenAI,gpt-6-astra-non-reasoning,2026-09-03,O
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
 https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",GPT-6 Astra (Non-reasoning),https://artificialanalysis.ai/evaluations/scicode,
 muse-spark-1.3_xhigh,0.597222222222222,Meta,muse-spark-1-3-xhigh,2026-09-02,Meta AI,United States of America,,,Muse Spark 1.3 (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
-step-5-preview_unknown,0.58912037037037,StepFun,step-5,2026-09-18,StepFun,China,,,Step 5 Preview,https://artificialanalysis.ai/evaluations/scicode,
+step-5-preview_unknown,0.58912037037037,StepFun,step-5-preview,2026-09-18,StepFun,China,,,Step 5 Preview,https://artificialanalysis.ai/evaluations/scicode,
 muse-spark-1.3_max,0.587962962962963,Meta,muse-spark-1-3,2026-09-02,Meta AI,United States of America,,,Muse Spark 1.3 (Max),https://artificialanalysis.ai/evaluations/scicode,
 grok-4.7_xhigh,0.574074074074074,SpaceXAI,grok-4-7,2026-09-21,xAI,United States of America,,,Grok 4.7 (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
 qwen3.8-max-0902_unknown,0.520833333333333,Alibaba,qwen3-8-max,2026-09-01,Alibaba,China,,,Qwen3.8 Max (0902),https://artificialanalysis.ai/evaluations/scicode,
-deepseek-v4.1-flash_max,0.518518518518518,DeepSeek,deepseek-v4-1-flash,2026-09-09,DeepSeek,China,4.32e+24,"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP
-","DeepSeek V4.1 Flash (Reasoning, Max Effort)",https://artificialanalysis.ai/evaluations/scicode,
+deepseek-v4.1-flash_max,0.518518518518518,DeepSeek,deepseek-v4-1-flash-0910,2026-09-09,DeepSeek,China,4.32e+24,"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP
+",DeepSeek V4.1 Flash (Max),https://artificialanalysis.ai/evaluations/scicode,
 claude-opus-5-5_max,0.668981481481482,Anthropic,claude-opus-5-5,2026-09-22,Anthropic,United States of America,,,"Claude Opus 5.5 (Max, Default Fallback)",https://artificialanalysis.ai/evaluations/scicode,
 claude-opus-5-5_xhigh,0.650462962962963,Anthropic,claude-opus-5-5-xhigh,2026-09-22,Anthropic,United States of America,,,"Claude Opus 5.5 (Xhigh, Default Fallback)",https://artificialanalysis.ai/evaluations/scicode,
 claude-sonnet-5-5_max,0.609953703703704,Anthropic,claude-sonnet-5-5,2026-09-28,Anthropic,United States of America,,,"Claude Sonnet 5.5 (Max, Default Fallback)",https://artificialanalysis.ai/evaluations/scicode,
@@ -315,12 +303,12 @@ claude-opus-5-5_low,0.585648148148148,,claude-opus-5-5-low,2026-09-22,Anthropic,
 gemini-4-argon_high,0.618055555555556,Google,gemini-4-argon,2026-10-13,Google DeepMind,United States of America,,,Gemini 4 Argon (High),https://artificialanalysis.ai/evaluations/scicode,
 mimo-v2.6-pro,0.608796296296296,Xiaomi,mimo-v2-6-pro,2026-09-21,Xiaomi Corp,China,,"6 * 42e9 active parameters * 30e12 tokens = 7.56e24 FLOP, though this is only a lower bound because midtraining tokens aren't stated.
 ",MiMo-V2.6-Pro,https://artificialanalysis.ai/evaluations/scicode,
-muse-spark-1.1_xhigh,0.587962962962963,,muse-spark-1-1,2026-07-09,Meta AI,United States of America,,,Muse Spark 1.1 (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
+muse-spark-1.1_xhigh,0.587962962962963,Meta,muse-spark-1-1,2026-07-09,Meta AI,United States of America,,,Muse Spark 1.1 (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
 grok-4.7_high,0.577546296296296,,grok-4-7-high,2026-09-21,xAI,United States of America,,,Grok 4.7 (High),https://artificialanalysis.ai/evaluations/scicode,
 grok-4.7_low,0.548611111111111,,grok-4-7-low,2026-09-21,xAI,United States of America,,,Grok 4.7 (Low),https://artificialanalysis.ai/evaluations/scicode,
 claude-sonnet-5_high,0.542824074074074,,claude-sonnet-5-high,2026-06-30,Anthropic,United States of America,,,"Claude Sonnet 5 (Adaptive Reasoning, High Effort)",https://artificialanalysis.ai/evaluations/scicode,
 claude-sonnet-5_xhigh,0.540509259259259,,claude-sonnet-5-xhigh,2026-06-30,Anthropic,United States of America,,,"Claude Sonnet 5 (Adaptive Reasoning, Xhigh Effort)",https://artificialanalysis.ai/evaluations/scicode,
-qwen3.8-max_unknown,0.532407407407407,,qwen3-8-max-0803,2026-08-02,Alibaba,China,,,Qwen3.8 Max,https://artificialanalysis.ai/evaluations/scicode,
+qwen3.8-max_unknown,0.532407407407407,Alibaba,qwen3-8-max-0803,2026-08-02,Alibaba,China,,,Qwen3.8 Max,https://artificialanalysis.ai/evaluations/scicode,
 claude-sonnet-5_medium,0.516203703703704,,claude-sonnet-5-medium,2026-06-30,Anthropic,United States of America,,,"Claude Sonnet 5 (Adaptive Reasoning, Medium Effort)",https://artificialanalysis.ai/evaluations/scicode,
 mimo-v2.6-flash,0.512731481481482,,mimo-v2-6-flash,2026-09-21,Xiaomi Corp,China,4.32e+24,"6  * 15e9 active params * 48e12 tokens = 4.32e24 FLOP. Lower bound since it doesn't include midtraining tokens, which are likely to be a meaningful quantity. ",MiMo-V2.6-Flash,https://artificialanalysis.ai/evaluations/scicode,
 claude-sonnet-5_low,0.501157407407407,,claude-sonnet-5-low,2026-06-30,Anthropic,United States of America,,,"Claude Sonnet 5 (Adaptive Reasoning, Low Effort)",https://artificialanalysis.ai/evaluations/scicode,
@@ -333,7 +321,7 @@ deepseek-v4.1-flash_none,0.35532407407407407,,deepseek-v4-1-flash-non-reasoning,
 ",DeepSeek V4.1 Flash (Non-reasoning),https://artificialanalysis.ai/evaluations/scicode,
 muse-wonder-1.0_max,0.603009259259259,Meta,muse-wonder,2026-10-12,Meta AI,United States of America,,,Muse Wonder (Max),https://artificialanalysis.ai/evaluations/scicode,
 claude-haiku-5-5_max,0.549768518518518,Anthropic,claude-haiku-5-5,2026-10-07,Anthropic,United States of America,,,Claude Haiku 5.5 (Max),https://artificialanalysis.ai/evaluations/scicode,
-mistral-large-4-0_unknown,0.541666666666667,Mistral,mistral-large-4,2026-10-06,Mistral AI,France,1.24e+25,"From tech report: ""Mistral Large 4 was pretrained on 3,840 NVIDIA GB200 GPUs in a Mistral data center near Paris.
+mistral-large-4-0_unknown,0.541666666666667,Mistral,mistral-large-4-preview,2026-10-06,Mistral AI,France,1.24e+25,"From tech report: ""Mistral Large 4 was pretrained on 3,840 NVIDIA GB200 GPUs in a Mistral data center near Paris.
 Our internal training stack is built on PyTorch and CUDA. Pretraining took 45 days, or about 4.15 million GPU-hours, with a model FLOPs utilization (MFU) of 36% and a goodput of 94.1%. Webmeasure MFU against peak hardware BF16 FLOP/s, include matrix-multiplication and attention
 FLOPs.""
 
@@ -351,7 +339,7 @@ claude-haiku-5-5_medium,0.48958333333333304,,claude-haiku-5-5-medium,2026-10-07,
 claude-haiku-5-5_high,0.487268518518519,,claude-haiku-5-5-high,2026-10-07,Anthropic,United States of America,,,Claude Haiku 5.5 (High),https://artificialanalysis.ai/evaluations/scicode,
 Muse-Spark-Open-816B-A42B_xhigh,0.584490740740741,Meta,muse-spark-open,2026-10-15,Meta AI,United States of America,,,Muse Spark Open (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
 gemini-4-carbon_high,0.642361111111111,Google,gemini-4-carbon,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon (High),https://artificialanalysis.ai/evaluations/scicode,
-kimi-k3.1-pro_unknown,0.607638888888889,Kimi,kimi-k3-1-pro,2026-10-23,Moonshot,China,2.0001e+25,"Kimi K3.1 Pro is post-trained from Kimi K3, so its training compute is at least Kimi K3's. Moonshot: ""Kimi K3.1 Pro is a post-trained version of Kimi K3, with substantially larger post-training compute"" (https://www.kimi.ai/blog/kimi-k3-1-pro). The value here is Kimi K3's pretraining estimate (6ND with ~30T tokens assumed, range 15–60T); the additional post-training compute is unknown and not included, so this is likely an underestimate. The model card reports no token counts.",Kimi K3.1 Pro,https://artificialanalysis.ai/evaluations/scicode,
+kimi-k3.1-pro_max,0.607638888888889,Kimi,kimi-k3-1-pro,2026-10-23,Moonshot,China,2.0001e+25,"Kimi K3.1 Pro is post-trained from Kimi K3, so its training compute is at least Kimi K3's. Moonshot: ""Kimi K3.1 Pro is a post-trained version of Kimi K3, with substantially larger post-training compute"" (https://www.kimi.ai/blog/kimi-k3-1-pro). The value here is Kimi K3's pretraining estimate (6ND with ~30T tokens assumed, range 15–60T); the additional post-training compute is unknown and not included, so this is likely an underestimate. The model card reports no token counts.",Kimi K3.1 Pro (Max),https://artificialanalysis.ai/evaluations/scicode,
 deepseek-v4.1-flash-1017_max,0.559027777777778,DeepSeek,deepseek-v4-1-flash-1017,2026-10-17,DeepSeek,China,4.32e+24,(Pre-training; same as original DeepSeek V4.1 Flash) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP,DeepSeek V4.1 Flash 1017 (Max),https://artificialanalysis.ai/evaluations/scicode,
 gpt-6.1-terra_max,0.550925925925926,OpenAI,gpt-6-1-terra,2026-10-26,OpenAI,United States of America,,,GPT-6.1 Terra (Max),https://artificialanalysis.ai/evaluations/scicode,
 gpt-6.1-terra_xhigh,0.533564814814815,OpenAI,gpt-6-1-terra-xhigh,2026-10-26,OpenAI,United States of America,,,GPT-6.1 Terra (Xhigh),https://artificialanalysis.ai/evaluations/scicode,
@@ -359,11 +347,10 @@ gpt-6.1-terra_low,0.524305555555556,OpenAI,gpt-6-1-terra-low,2026-10-26,OpenAI,U
 gpt-6.1-terra_medium,0.516203703703704,OpenAI,gpt-6-1-terra-medium,2026-10-26,OpenAI,United States of America,,,GPT-6.1 Terra (Medium),https://artificialanalysis.ai/evaluations/scicode,
 gpt-6.1-terra_high,0.516203703703704,OpenAI,gpt-6-1-terra-high,2026-10-26,OpenAI,United States of America,,,GPT-6.1 Terra (High),https://artificialanalysis.ai/evaluations/scicode,
 gpt-6.1-terra_none,0.478009259259259,OpenAI,gpt-6-1-terra-non-reasoning,2026-10-26,OpenAI,United States of America,,,GPT-6.1 Terra (Non-reasoning),https://artificialanalysis.ai/evaluations/scicode,
-inkling-2-small_unknown,0.523148148148148,Thinking Machines,inkling-2-small,2026-11-05,Thinking Machines,United States of America,2.13418e+23,"Pre-training: 
-12554000000000 tokens * 17e9 active parameters = 2.13418e+23 FLOP.
-
-
-
+inkling-2-small_unknown,0.523148148148148,Thinking Machines,inkling-2-small,2026-11-05,Thinking Machines,United States of America,1.280508e+24,"Using 6 * active params * data:
+Thinking Machines discloses four pre-training phases: 8.4T + 3.8T + 320B + 34B = 12.554T tokens.
+6 * 17e9 active params * 12.554e12 tokens = 1.28e24 FLOP
+Main RL run not included; disclosed as over 4e23 FLOP.
 Hardware quantity is at least 2048, which was the count used for the RL run.",Inkling 2 Small,https://artificialanalysis.ai/evaluations/scicode,
 beam-1.0_unknown,0.48495370370370405,Reflection,reflection-beam,2026-10-05,Reflection,United States of America,3.2844e+24,"Pre-training 
 
@@ -381,6 +368,6 @@ claude-fable-5-2_high,0.594907407407407,Anthropic,claude-fable-5-2-high,2026-11-
 claude-fable-5-2_low,0.577546296296296,Anthropic,claude-fable-5-2-low,2026-11-09,Anthropic,United States of America,,,"Claude Fable 5.2 (Low, Default Fallback)",https://artificialanalysis.ai/evaluations/scicode,
 gemini-4-argon_medium,0.58912037037037,Google,gemini-4-argon-medium,2026-10-13,Google DeepMind,United States of America,,,Gemini 4 Argon (Medium),https://artificialanalysis.ai/evaluations/scicode,
 deepseek-v4-pro-0813_high,0.517361111111111,DeepSeek,deepseek-v4-pro-high,2026-08-13,DeepSeek,China,9.702e+24,From https://api-docs.deepseek.com/news/news260813/: built on the DeepSeek-V4-Pro (Preview) model structure with a DSpark speculative-decoding module; agent-focused post-training upgrades. Pre-training compute carried over from DeepSeek-V4-Pro (6 * 49e9 active parameters * 33e12 tokens = 9.702E24).,DeepSeek V4 Pro 0813 (High),https://artificialanalysis.ai/evaluations/scicode,
-glm-5.3-flash_max,0.516203703703704,Z AI,glm-5-3-flash-max,2026-08-20,Z.ai (Zhipu AI),China,3.24e+24,"6 * 18e9 active parameters * 30e12 tokens = 3.24e24 FLOP. 
+glm-5.3-flash_max,0.516203703703704,Z AI,glm-5-3-flash,2026-08-20,Z.ai (Zhipu AI),China,3.24e+24,"6 * 18e9 active parameters * 30e12 tokens = 3.24e24 FLOP. 
 
 https://docs.z.ai/guides/vlm/glm-5.3-flash says ""Combined with our latest 30T-token multimodal pre-training corpus, these changes let GLM-5.3-Flash produce more intelligence with less compute."", which is not definitive in saying that all 30T tokens were used exactly once; likely confidence.",GLM-5.3-Flash (Max),https://artificialanalysis.ai/evaluations/scicode,

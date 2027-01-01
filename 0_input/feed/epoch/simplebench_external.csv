@@ -1,11 +1,14 @@
 Model version,Score (AVG@5),Release date,Organization,Country,Training compute (FLOP),Training compute notes,Source,Source link (site from table),Notes,id
 claude-fable-5-2_unknown,0.9490000000000001,2026-11-09,Anthropic,United States of America,,,https://simple-bench.com/,,,recN3mZP1yRX5gFSK
 gemini-4-neon_unknown,0.9440000000000001,2026-11-18,Google DeepMind,United States of America,,,https://simple-bench.com/,,,recbPninPo45f6Vpe
+claude-opus-5-6_unknown,0.9309999999999999,2026-12-21,Anthropic,United States of America,,,https://simple-bench.com/,,,recX4SoDnzD2IFPrB
 gemini-4-carbon_unknown,0.9259999999999999,2026-11-10,Google DeepMind,United States of America,,,https://simple-bench.com/,,,recU9rQyUS6sy1xC5
 gemini-4-argon_unknown,0.917,2026-10-13,Google DeepMind,United States of America,,,https://simple-bench.com/,,,recH0IFVXmo0dBpeA
 gemini-4-hydrogen_unknown,0.917,2026-11-12,Google DeepMind,United States of America,,,https://simple-bench.com/,,,recYJOfpfFlmcNJXt
+claude-sonnet-5-6_unknown,0.8890000000000001,2026-12-21,Anthropic,United States of America,,,https://simple-bench.com/,,,recY8zXd8h4tQrp7a
 claude-opus-5-5_unknown,0.8840000000000001,2026-09-22,Anthropic,United States of America,,,https://simple-bench.com/,,,recuBLiEEJqdQ4TYm
 claude-fable-5-1_unknown,0.866,2026-09-01,Anthropic,United States of America,,,https://simple-bench.com/,,,recbHeicSjfR8H2d0
+gpt-6.3-astra_unknown,0.866,2026-12-11,OpenAI,United States of America,,,https://simple-bench.com/,,,recWIu2Nayptnl3DR
 gpt-6-astra_promax,0.865,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
 
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
@@ -61,11 +64,13 @@ kimi-k3_max,0.6070000000000001,2026-07-16,Moonshot,China,2.0001e+25,"Based on pe
 
 K3 was likely pretrained on over 1e25 FLOP. Speculatively, K3's relatively large size compared to other Chinese models may have reduced the training token budget vs smaller models.",https://lmcouncil.ai/benchmarks,,,recl8BAY5cq6WQkPy
 claude-sonnet-5_unknown,0.606,2026-06-30,Anthropic,United States of America,,,SimpleBench Leaderboard,,,recV9xJYjOKNzHcea
-grok-4-0709,0.605,2025-07-09,xAI,United States of America,5.0000000000001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
+grok-4-0709,0.605,2025-07-09,xAI,United States of America,3.00001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
 
-2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4)
-1.1 * (grok3/1.01) in the low case
-The geometric mean is (rounded to one sig fig): 5e26
+2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4) = 4.6e26 FLOP
+1.1 * (grok3/1.01) in the low case = 2.53e26
+The geometric mean of these is 3.4e26
+
+Recording this as 3e26 (rounding to one sig fig since this estimation method is speculative).
 ",https://lmcouncil.ai/benchmarks,https://simple-bench.com/,,reccvzfzhvNO8LxS5
 qwen3.8-27b,0.6020000000000001,2026-08-14,Alibaba,China,,,https://simple-bench.com/,,,recGKd5aF4hPjHL72
 claude-opus-4-1-20250805,0.6,2025-08-05,Anthropic,United States of America,,,SimpleBench Leaderboard,https://simple-bench.com/,,recNq0JntySeETz1j
@@ -95,7 +100,6 @@ DeepSeek-V3.2-Speciale,0.526,2025-12-01,DeepSeek,China,4.2e+24,"Pre-trained base
 
 Then, ""this framework allocates a
 post-training computational budget exceeding 10% of the pre-training cost"", so 4.18e24",SimpleBench Leaderboard,,,recADTeXCQKXTUdkk
-gemini-2.5-pro-exp-03-25,0.516,2025-03-25,Google DeepMind,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,SimpleBench Leaderboard,https://simple-bench.com/,,reccAb0YstbYurrte
 gemini-2.5-pro-preview-03-25,0.516,2025-03-31,Google DeepMind,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,SimpleBench Leaderboard,,,recpb2PdfImmfmr5y
 Inkling,0.5,2026-07-15,Thinking Machines,United States of America,1.1e+25,6ND = 6 * 41e9 active parameters * 45e12 tokens = 1.1e25 FLOP,https://lmcouncil.ai/benchmarks,,,rect1J5rw9Pr5Q4Ww
 gpt-5.6-terra_unknown,0.489,2026-07-09,OpenAI,United States of America,,,SimpleBench Leaderboard,,,recOLqv7N05mPCScD
@@ -141,16 +145,18 @@ DeepSeek-V3.1,0.4,2025-08-21,DeepSeek,China,3.594058e+24,"This was based on V3 w
 kimi-k2-thinking,0.396,2025-11-06,Moonshot,China,4.2e+24,"Assuming the additional post-training contributed between 1% and 100% of Kimi K2's training compute (which we confidently estimate at 2.976e+24), we get a range of 3.0e24 to 6.0e24, and a geometric mean of 4.2e24.",https://simple-bench.com/,,,recMMGYvS1BurlTri
 o4-mini-2025-04-16_high,0.387,2025-04-16,OpenAI,United States of America,,"We can’t make a precise estimate, but seems unlikely to exceed 10^25 FLOP. We think active parameter count is 10-30B. This would require >55T tokens to reach 10^25 FLOP at the large size, i.e. well beyond 10x overtraining relative to Chinchilla.",SimpleBench Leaderboard,https://simple-bench.com/,,recodGIOZHwIsosFv
 o1-2024-12-17_medium,0.367,2024-12-17,OpenAI,United States of America,,,SimpleBench Leaderboard,https://simple-bench.com/,,recCGePx18ITu5c6O
-grok-3,0.361,2025-04-09,xAI,United States of America,3.5e+26,"Estimate based on a cluster of 80,000 H100s per the xai website and an estimated training time of approximately three months.
+grok-3,0.361,2025-04-09,xAI,United States of America,2.3e+26,"Estimate based on a cluster of 80,000 H100s per the xai website and an estimated training time of approximately three months.
 
-Full estimate here: https://docs.google.com/document/d/1MIUFviULJ3YI_XjyzL8cwG0cBRANKNxVEB4DrUcFiNs/edit?usp=sharing",SimpleBench Leaderboard,https://simple-bench.com/,,recoLH9cFM9CmL37j
+Full estimate here: https://docs.google.com/document/d/1e-HcHcN2pOqsI52yaBGwMs5shpcEApfpjw-Mlsk5_c4/edit?tab=t.0",SimpleBench Leaderboard,https://simple-bench.com/,,recoLH9cFM9CmL37j
 qwen3.6-flash,0.35200000000000004,2026-04-27,Alibaba,China,,,https://simple-bench.com/,,,recPZCSfWzjzM8LFv
 MiniMax-M2.1,0.34700000000000003,2025-12-23,MiniMax,China,,,https://simple-bench.com/,,,recDilca4r9lCPw9d
-gpt-4.5-preview-2025-02-27,0.345,2025-02-27,OpenAI,United States of America,3.8e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. The utilization assumptions we used for the Grok 3 estimate (maybe worth revisiting) were 20 to 40% under the H100 FP8 spec of 2000 teraflop/s. This leads to an estimate of 2.7e26 to 5.4e26 FLOP, or a geomean of 3.8e26
-
-Alternatively, using a plausible range of 20 to 50% utilization, given the possibility of FP8 training, yields a median estimate of ~2e25 FLOP. See notebook below for details.
+gpt-4.5-preview-2025-02-27,0.345,2025-02-27,OpenAI,United States of America,2.5e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. 
 
 https://colab.research.google.com/drive/1QBmVPm64Ti0xucN0EsZTgSz_I7Mj9hAZ#scrollTo=NYH1ABJuLJlw 
+
+
+Assuming ~19% utilization in FP8, comparable to the utilization achieved by Meta with Llama 4 Behemoth and DeepSeek when training DeepSeek-V3, this yields:
+187 million * 3600 * 1989 trillion * 0.19 = ~2.5e26 FLOP
 
 This is consistent with OpenAI's statement that GPT-4.5 was a “new order of magnitude in compute” compared to previous models (e.g. GPT-4, which was ~2e25), suggesting around 2e26 FLOP. But they could have meant this somewhat loosely. 
 

@@ -1,14 +1,29 @@
 Model version,mean_score,Best score (across scorers),Release date,Organization,Country,Training compute (FLOP),Training compute notes,stderr,Log viewer,Logs,Started at,id
+claude-sonnet-5-6_max,0.86,0.86,2026-12-21,Anthropic,United States of America,,,0.034873508801977704,,,2026-12-21T23:14:47.000Z,XRMgCBDsg8CQhg5mftiDWW
+claude-opus-5-6_max,0.98,0.98,2026-12-21,Anthropic,United States of America,,,0.014070529413628968,,,2026-12-21T23:14:46.000Z,cUZbu6hbeZbvBFaEb2RHfZ
+Muse-Glimmer-1.5-30B-GGUF_high,0.16,0.16,2026-12-18,Meta AI,United States of America,,,0.036845294917747066,,,2026-12-20T23:18:04.000Z,hc6uTUV8Nw8moV8LGyVryD
+Muse-Glimmer-1.5-30B_high,0.19,0.19,2026-12-18,Meta AI,United States of America,,,0.039427724440366255,,,2026-12-19T16:14:11.000Z,iKMRWvYA59xTFdobopUenA
+Muse-Glimmer-1.5-30B_xhigh,0.17,0.17,2026-12-18,Meta AI,United States of America,,,0.03775251680686369,,,2026-12-19T01:47:15.000Z,ViAVJ8sfpzAiZH6MvgANHU
+mistral-5-0-flash_max,0.37,0.37,2026-12-17,"Mistral AI,Nvidia","United States of America,France",4.34e+24,"Using 6 * active params * data:
+HF card Model Provenance discloses 30T pretraining tokens.
+6 * 24.1 billion active params * 30 trillion tokens = 4.34e24 FLOP
+Post-training not disclosed/not included.",0.048523658709390974,,,2026-12-18T01:37:00.000Z,BV2BkzdzyTdxQaZQfWHp9g
+mistral-5-0-nano_max,0.24,0.24,2026-12-17,"Mistral AI,Nvidia","United States of America,France",8.44e+23,"Using 6 * active params * data:
+HF card Model Provenance discloses 21T pretraining tokens.
+6 * 6.7 billion active params * 21 trillion tokens = 8.44e23 FLOP
+Post-training not disclosed/not included.",0.04292346959909278,,,2026-12-18T01:36:55.000Z,UfTrG7KySV7WjxKXUugwY2
 gpt-6.3-astra_max,0.97,0.97,2026-12-11,OpenAI,United States of America,,,0.01714466079977653,,,2026-12-12T16:44:15.000Z,KHJs76o9j2A3T6LN8ufyqj
 muse-ember-1.1_max,0.33,0.33,2026-12-08,Meta AI,United States of America,,,0.04725815626252608,,,2026-12-11T09:39:06.000Z,VfedwCWFqXCyvNsVSKsfue
+gemma-4-31B-it-qat-w4a16-ct,0.13,0.13,2026-06-05,Google DeepMind,United States of America,,,0.033799766898963114,,,2026-12-10T22:59:00.000Z,L9RE2kbJPmiPNHB9xKdk6W
 gemma-4-31B-it-self-hosted,0.11,0.11,2026-04-02,Google DeepMind,United States of America,,,0.031446603773522014,,,2026-12-10T22:47:43.000Z,JHzK6PDuzmgGWLnjj9UQC9
-hy4-fp8-modal_high,0.38,0.38,2026-11-04,Tencent,China,,"Not estimated: no pretraining token count, hardware, or training time disclosed in HF model card. System card PDF may have them but could not be read by automated fetch.",0.04878317312145633,,,2026-12-09T22:57:20.000Z,4gePc8GkkHGB3R8RZJoJwM
+hy4-fp8-modal_high,0.38,0.38,2026-11-04,Tencent,China,,"Not estimated: HF card does not disclose pretraining tokens, hardware or training time.",0.04878317312145633,,,2026-12-09T22:57:20.000Z,4gePc8GkkHGB3R8RZJoJwM
 Qwen4-35B-A3B_xhigh,0.26,0.26,2026-12-04,Alibaba,China,,,0.0440844002276808,,,2026-12-08T21:56:48.000Z,7HpKVXiuy3WL6Ea6i7xuQT
 flint,0.09,0.09,2026-10-21,Recursive,,,,0.02876234912646613,,,2026-12-03T20:09:02.000Z,TgcY72tnqsPdfHAEokETeC
 flint-int4-gguf,0.13,0.13,2026-10-21,Recursive,,,,0.03379976689896311,,,2026-12-03T19:45:27.000Z,GQd9T6W62u9QPtaPBLRYLG
 glm-5.4_max,0.43,0.43,2026-11-23,Z.ai (Zhipu AI),China,,,0.0497569851956243,,,2026-12-03T16:41:52.000Z,HG9zJiQg8vf4vhQUt2DF5y
 Ergo,0.41,0.41,2026-12-01,Amazon,United States of America,,,0.04943110704237103,,,2026-12-02T13:30:17.000Z,RmNZHmtYQnqtBn4ChmKA72
 qwen3.8-27b_xhigh,0.17,0.17,2026-08-14,Alibaba,China,,,0.03775251680686369,,,2026-12-01T16:20:27.000Z,6LRyGTbPSwzBVx6afbWKDm
+gpt-ada_max,1.0,1.0,2026-12-21,OpenAI,United States of America,,,0.0,,,2026-12-01T15:30:06.000Z,iYb8Xon4cN9R7qQcmYEU4Z
 gpt-6.2-sol_max,0.93,0.93,2026-11-17,OpenAI,United States of America,,,0.02564323999762428,,,2026-11-27T20:58:34.000Z,m32RDVeTqTBFgagpQpz826
 qwen4-max_xhigh,0.36,0.36,2026-11-16,Alibaba,China,,,0.048241815132442176,,,2026-11-20T18:07:43.000Z,8simJX6sBUqgsZDwjw3o68
 gemini-4-neon_xhigh,0.85,0.85,2026-11-18,Google DeepMind,United States of America,,,0.03588702812826367,,,2026-11-19T21:24:50.000Z,mJRYugfe4i489xxrkjRLtK

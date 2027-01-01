@@ -18,6 +18,7 @@ https://docs.z.ai/guides/vlm/glm-5.3-flash says ""Combined with our latest 30T-t
 qwen4-max_xhigh,Qwen Code,0.36719999999999997,2026-11-16,Alibaba,China,,,Qwen4 Max (xHigh),,rec8mqHMlKMFU1CYF
 claude-opus-5_unknown,Claude Code,0.3566,2026-07-24,Anthropic,United States of America,,,Opus 5,0.0138,recxqR2bWuWATTQi2
 glm-5.3_max,Claude Code,0.34520000000000006,2026-08-14,Z.ai (Zhipu AI),China,,,GLM 5.3 (Max),,recB09qVR1v9Pl4ab
+glm-5.4_max,OpenCode,0.3207,2026-11-23,Z.ai (Zhipu AI),China,,,GLM 5.4 (Max),,recmaGzlPYS279fcZ
 kimi-k3_unknown,Claude Code,0.3148,2026-07-16,Moonshot,China,2.0001e+25,"Based on peer models such as Kimi K2.6 and DeepSeek V4 Pro, plausibly was trained on roughly 30T tokens (likely between 15T and 60T). Using the heuristic that C = 6ND, 30T pretraining tokens would imply ~1.9e25 FLOP. This is a somewhat uncertain estimate (more uncertain than estimates based on disclosed active params and token counts, but comparable to estimates based on disclosed GPU-hours).
 
 K3 was likely pretrained on over 1e25 FLOP. Speculatively, K3's relatively large size compared to other Chinese models may have reduced the training token budget vs smaller models.",Kimi K3,0.0026,reczFkgvLx23FFjG9

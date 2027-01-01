@@ -1,5 +1,6 @@
 Model version,Score,Release date,Organization,Country,Training compute (FLOP),Training compute notes,Name,Notes,id
 claude-fable-5-2_unknown,0.41250000000000003,2026-11-09,Anthropic,United States of America,,,Fable 5.2,,recVlamtcxUfog9vw
+gemini-4-neon_unknown,0.23329999999999998,2026-11-18,Google DeepMind,United States of America,,,Gemini 4 Neon,,rec3mkoV8Nran4HtP
 claude-opus-5-5_unknown,0.2125,2026-09-22,Anthropic,United States of America,,,Opus 5.5,,rec3RdZkH2jPijNAA
 gpt-6-astra_unknown,0.20829999999999999,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
 
@@ -8,8 +9,8 @@ https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",GPT 
 gemini-4-carbon_unknown,0.2,2026-11-10,Google DeepMind,United States of America,,,Gemini 4 Carbon,,reci788xd0MkJyCDu
 claude-fable-5-1_unknown,0.17920000000000003,2026-09-01,Anthropic,United States of America,,,Fable 5.1,,recjGFecys5ECoyQg
 gemini-4-argon_unknown,0.17079999999999998,2026-10-13,Google DeepMind,United States of America,,,Gemini Argon 4,,recn7rYNMvwHrvYKu
-claude-fable-5,0.161,2026-06-09,Anthropic,United States of America,,,Fable-5,,recuSPVAbyN1m9xpA
 claude-fable-5_unknown,0.1583,2026-06-09,Anthropic,United States of America,,,Fable 5,,recViBWyhB5Kow9VY
+gemini-4-hydrogen_unknown,0.15,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen,,recVce47I8vggIIUC
 deepseek-v4.1-flash_unknown,0.0958,2026-09-09,DeepSeek,China,4.32e+24,"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP
 ",Deepseek V4.1 Flash,,recpEkH00KkXjKuT8
 claude-opus-4-8_unknown,0.0833,2026-05-28,Anthropic,United States of America,,,Opus 4.8,,reca1681E9WeV4Fcd

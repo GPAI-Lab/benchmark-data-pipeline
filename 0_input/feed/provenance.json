@@ -14,21 +14,21 @@
     "url": "https://cybench.github.io/data/leaderboard.csv"
   },
   "0_input/feed/epoch (benchmark_data.zip)": {
-    "byte_size": 2405153,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "59f2e0748b08737a2bb781c3c6c7ae658d5b36403c337379283f16b87c80e1dc",
+    "byte_size": 2554546,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "b0690b4098c526da52ad8ef0b53ae86d0031040fc891059b2a7b8c4c745cf3fd",
     "url": "https://epoch.ai/data/benchmark_data.zip"
   },
   "0_input/feed/epoch_cyber/cyber_benchmarks.csv": {
     "byte_size": 29804,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
     "sha256": "e96dd58a9d9a23a1963047e5e72510e9acdd46d8049cea52c7c44d620f3dcd96",
     "url": "https://epoch.ai/data/cyber/processed_data_for_eci.csv"
   },
   "0_input/feed/epoch_live/epoch_live_benchmarks.csv": {
-    "byte_size": 4398315,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "8c14c275e31631c474e9c030f1dd81709986e986c7180c20dd7f141d23010f8e",
+    "byte_size": 4684144,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "cf03d97715e32be5580f565bcf846360fd798e9728eb7192ea664d5743070199",
     "url": "https://epoch.ai/data/benchmarks.csv"
   },
   "0_input/feed/gpai_runs/runs/20261014_claude-haiku-4-5-20251001_none_gpqa-biology/manifest.json": {
@@ -1719,21 +1719,21 @@
     "url": "https://github.com/General-Purpose-AI-Policy-Lab/benchmark-data-pipeline/blob/main/0_input/feed/gpai_runs/scores.csv"
   },
   "0_input/feed/kaggle/deepmind_simpleqa-verified.json": {
-    "byte_size": 86023,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "993d19e3ac041376662aa28f1cf7f696b3d6536f5dd50fb0f3e1f8bfe067f8fd",
+    "byte_size": 72447,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "f2d5a9a18d5502a8e9c74771620e215055f9c8cf655658e6e40d2854cab1a596",
     "url": "https://www.kaggle.com/api/v1/benchmarks/deepmind/simpleqa-verified/leaderboard"
   },
   "0_input/feed/kaggle/open-benchmarks_mmlu-pro.json": {
-    "byte_size": 93640,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "75fd7a7a6b76c61039a74a64219a47a75e65bcf8141178d787e945129e30a0ba",
+    "byte_size": 95140,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "e9529e4cec646078afe9732bfea3871673388094a182a99a34c361d809af379c",
     "url": "https://www.kaggle.com/api/v1/benchmarks/open-benchmarks/mmlu-pro/leaderboard"
   },
   "0_input/feed/kaggle/open-benchmarks_mmlu.json": {
-    "byte_size": 87318,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "f194466f23a7494aa8919e51f8a04cd0eeac7c8a299f114e54040c4537767f01",
+    "byte_size": 88644,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "064b97a40a36b047982f5483a5e96de8bddd47a4453be7552f64dd2c3a78f57f",
     "url": "https://www.kaggle.com/api/v1/benchmarks/open-benchmarks/mmlu/leaderboard"
   },
   "0_input/feed/rand/rand_benchmark_scores.csv": {
@@ -1744,129 +1744,129 @@
     "url": "https://www.rand.org/pubs/research_reports/RRA3797-1.html"
   },
   "0_input/feed/seal/audiomc.html": {
-    "byte_size": 133297,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "c9f0b8ad94fea3925d18d246645e1def88a2a027fe825074f3ad002fd7321b1e",
+    "byte_size": 134424,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "594c33e324530c033d87a5f72c697cceaf6b7fd321c2ade94cfd88fdb70dcf8b",
     "url": "https://labs.scale.com/leaderboard/audiomc"
   },
   "0_input/feed/seal/drugdiscoverybench.html": {
-    "byte_size": 184071,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "ae0539e3e03328ce7228520c3df7e121340a566e552c97b07d94f4f4b0afd656",
+    "byte_size": 176710,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "0318f4a7fd6e05b41650339f3c5e7db744c011a88576c7130cbb336ef167bab3",
     "url": "https://labs.scale.com/leaderboard/drugdiscoverybench"
   },
   "0_input/feed/seal/hil.html": {
-    "byte_size": 161860,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "6526ddc4c1d54e3a7fa10a9edc58bd7aeb20b09eaa2c77c80099b5a5f57d275f",
+    "byte_size": 161353,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "65638d347ede9bd6be92bb7ad919a18f49dcd1c18c242574f528fc6a55636b8b",
     "url": "https://labs.scale.com/leaderboard/hil"
   },
   "0_input/feed/seal/hle-diamond.html": {
-    "byte_size": 152002,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "8af0b96509725cb4aa4eefb602ccc4e2c852e2e47c1d46fdb3afca6a92cb475e",
+    "byte_size": 165850,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "a00317b1eba14524f2604cf9efd6e1c97000c3a3ab5529a8eed6b784f3458816",
     "url": "https://labs.scale.com/leaderboard/hle-diamond"
   },
   "0_input/feed/seal/instruction_following.html": {
-    "byte_size": 122192,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "545be307955461b280e8444ef7f7fb539cf7913a539e039faf356bcda452cdd4",
+    "byte_size": 124484,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "e42fd7c39c404e5537845967e0d8cfe6c6d208107839cbf187054f2d25018bcc",
     "url": "https://labs.scale.com/leaderboard/instruction_following"
   },
   "0_input/feed/seal/mcp_atlas.html": {
-    "byte_size": 213084,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "d0406134123bb3ee74b6e8fef97a1989540bf31f6fdc20167cf71b2764d76d06",
+    "byte_size": 223954,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "7b5483cde8fab13b095b07899fcb2c4ca6a33b455c916eac4c29a7634454c9a4",
     "url": "https://labs.scale.com/leaderboard/mcp_atlas"
   },
   "0_input/feed/seal/multichallenge.html": {
-    "byte_size": 158889,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "eda2573cbc1c66bfd45446199a5f4e4319a3366aa5145fcd43e1adae38da3a83",
+    "byte_size": 166842,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "196397034cae2a83903737167f90c0892f7d8f8ad205c519085caa30726d18ef",
     "url": "https://labs.scale.com/leaderboard/multichallenge"
   },
   "0_input/feed/seal/multinrc.html": {
-    "byte_size": 170208,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "fd24b5aaf9ab040e9dbd11d37da382440018cc746d5cb42c51348d10df335952",
+    "byte_size": 172363,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "801d54132ecfaaac4e2b23e2dd95d7ba6f0dc70cabf9b0b25853ae9936add8c5",
     "url": "https://labs.scale.com/leaderboard/multinrc"
   },
   "0_input/feed/seal/prbench-finance.html": {
-    "byte_size": 206044,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "ba09c8eb98d235f66a86470e012b8cdbfa0d10fcef24868b3eeb1b24664fed18",
+    "byte_size": 198979,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "686b3d957a415fa30ca4822fa7e4cddf799811c238095c3ca2c7e466648a3b9e",
     "url": "https://labs.scale.com/leaderboard/prbench-finance"
   },
   "0_input/feed/seal/prbench-legal.html": {
-    "byte_size": 209384,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "e256a328ccf40528df20a8e179189d6ea93c6d18f9c30b7cf3d2be962323062a",
+    "byte_size": 201687,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "2c7d0a2cea214fc551b76efa268509cb1d2ef73451a9f5f26a3a9c7e081a9ae7",
     "url": "https://labs.scale.com/leaderboard/prbench-legal"
   },
   "0_input/feed/seal/rli.html": {
-    "byte_size": 125867,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "f4d1b628d2727cedcc4fe5e677906481ea9275859e8a3adb4ef212186684abeb",
+    "byte_size": 127635,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "21d564dcc49f999b2a8893236873df08a58ccc6fdcf3a4840fb7d74d3fa35492",
     "url": "https://labs.scale.com/leaderboard/rli"
   },
   "0_input/feed/seal/swe_bench_pro_private.html": {
-    "byte_size": 155822,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "234817d145142348a02c133ba86f4e3ee948ca3a104303742a36a8ae548b7372",
+    "byte_size": 158447,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "6ce2e929542d52057331812d17546afc29f9834f037c0a4412e63c731a3f82b0",
     "url": "https://labs.scale.com/leaderboard/swe_bench_pro_private"
   },
   "0_input/feed/seal/swe_bench_pro_public.html": {
-    "byte_size": 155822,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "317852729dabe1bfd37379820c7ce0150fcb6d6dd41a9df992c1b6b9552303a8",
+    "byte_size": 158447,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "b2658c04821233855c55fad1218560e5183962ee6b808e5b8d271630214d4d47",
     "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public"
   },
   "0_input/feed/seal/swe_bench_pro_public_v2.html": {
-    "byte_size": 150218,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "98aca9112b7e0b77df477da81ae4f15a3d883ceda5270c40da79c7cc5a48e9b9",
+    "byte_size": 159376,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "e98023c81fdc48b2282d5753b37432ccb07b57b007a82983d0d6b99d989ba068",
     "url": "https://labs.scale.com/leaderboard/swe_bench_pro_public_v2"
   },
   "0_input/feed/seal/sweatlas-qna.html": {
-    "byte_size": 152468,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "331e5778d493bd03d3b2744103a3b42e85f0731cadd365bc4758924b9ed16882",
+    "byte_size": 154200,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "87571c767a44c144f34242ce51e469d8b9fd906d3ceadd46fef8a68a2a9613d2",
     "url": "https://labs.scale.com/leaderboard/sweatlas-qna"
   },
   "0_input/feed/seal/sweatlas-refactoring.html": {
-    "byte_size": 160592,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "b14ad3b01d874f8f38d96bcc3ba0b5058bebfc0501067d23a270587e81ec46a5",
+    "byte_size": 162275,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "a8de09114541f785001a60cb00f5b9f81880952ae422f72aca3c400f5709a74f",
     "url": "https://labs.scale.com/leaderboard/sweatlas-refactoring"
   },
   "0_input/feed/seal/sweatlas-tw.html": {
-    "byte_size": 169524,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "a57d63bca4ccecdee332278fa4348c98fec97053ed5a3cfa94985eff44633fde",
+    "byte_size": 171207,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "251175e0062d7df9c7859092dd498f975163aa6da519b7f3f3468fa93960e59e",
     "url": "https://labs.scale.com/leaderboard/sweatlas-tw"
   },
   "0_input/feed/seal/tool_use_enterprise.html": {
-    "byte_size": 178824,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "3e8a13bd8db5919ad2191d8598df54ee89bce1ef81d54243bf806d33393abd58",
+    "byte_size": 181116,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "1c99a41dc86c55af6552b7e5d072ea642ee83c0741b6903a23cdd0613257a227",
     "url": "https://labs.scale.com/leaderboard/tool_use_enterprise"
   },
   "0_input/feed/seal/tutorbench.html": {
-    "byte_size": 138761,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "e7813acd2b9ba8b4a1c8f789f482f100ff6fcb127312f14b7d6f4d0636803e23",
+    "byte_size": 141053,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "465f9323943eff1688f4a221646f176facd5e9913be083f4e302e6f31675e12b",
     "url": "https://labs.scale.com/leaderboard/tutorbench"
   },
   "0_input/feed/seal/visual_language_understanding.html": {
-    "byte_size": 235355,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "e84cebb1ea62301d8d13bb277e3bb99e604292fbc976c04df799cf60b346fb5e",
+    "byte_size": 237647,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "c6a31cce25e6e8fa9dc94696b7c3d50ca03c326beb467f97b8087f37dcc22dbb",
     "url": "https://labs.scale.com/leaderboard/visual_language_understanding"
   },
   "0_input/feed/seal/vtb.html": {
-    "byte_size": 120129,
-    "fetched_at": "2026-12-15T16:00:07.725410+00:00",
-    "sha256": "2e6dc46e8b242c7045a7d82d3ccd54ba2884340acf255de105993528df9728a8",
+    "byte_size": 122421,
+    "fetched_at": "2027-01-01T14:56:51.052277+00:00",
+    "sha256": "bbd7204fba1182e8a8f8a7004f46571b9ac2953fed457f6b336485a72fe5a394",
     "url": "https://labs.scale.com/leaderboard/vtb"
   }
 }

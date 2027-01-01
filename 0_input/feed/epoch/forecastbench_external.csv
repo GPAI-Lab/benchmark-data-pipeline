@@ -25,18 +25,22 @@ gpt-5-2025-08-07_unknown,64.9,2025-08-07,OpenAI,United States of America,6.6e+25
 https://docs.google.com/document/d/1V2jIk365LnhH4WDoCw5dYJjZr1Htw8IHaK1noMf5Y48/edit?tab=t.z871imftkus",gpt-5-2025-08-07†,4098,64.1,65.7,60.8,3779,60.5,61.2,69.6,319,67.8,71.2,,,,205,<0.001,0.01,reccWyhMQkRbeiDqp
 gemini-3-pro-preview,64.8,2025-11-18,Google DeepMind,United States of America,,Almost certainly >1e25,gemini-3-pro-preview†,8472,64.3,65.3,60.5,7707,60.2,60.8,69.7,765,68.6,70.8,,True,,214,<0.001,0.01,recuDEDrYZHnNAqIk
 claude-opus-4-5-20251101_unknown,64.5,2025-11-24,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,claude-opus-4-5-20251101†,4218,63.9,65.1,59.8,3856,59.4,60.1,70.0,362,68.6,71.4,,,,233,<0.001,0.03,rec8XTmcz8SApqjua
-grok-4-0709,64.5,2025-07-09,xAI,United States of America,5.0000000000001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
+grok-4-0709,64.5,2025-07-09,xAI,United States of America,3.00001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
 
-2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4)
-1.1 * (grok3/1.01) in the low case
-The geometric mean is (rounded to one sig fig): 5e26
+2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4) = 4.6e26 FLOP
+1.1 * (grok3/1.01) in the low case = 2.53e26
+The geometric mean of these is 3.4e26
+
+Recording this as 3e26 (rounding to one sig fig since this estimation method is speculative).
 ",grok-4-0709†,7908,64.0,64.9,59.9,7196,59.5,60.2,69.8,712,68.9,70.7,,,,233,<0.001,0.03,recuhguVHB0PtQHfd
 grok-4-fast,64.5,2025-09-19,xAI,United States of America,,,grok-4-fast-reasoning†,12201,64.1,65.0,60.0,11050,59.7,60.3,69.6,1151,68.7,70.6,,,,233,<0.001,0.03,rec2D8SZWc6m2WXP3
-gpt-4.5-preview-2025-02-27,64.4,2025-02-27,OpenAI,United States of America,3.8e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. The utilization assumptions we used for the Grok 3 estimate (maybe worth revisiting) were 20 to 40% under the H100 FP8 spec of 2000 teraflop/s. This leads to an estimate of 2.7e26 to 5.4e26 FLOP, or a geomean of 3.8e26
-
-Alternatively, using a plausible range of 20 to 50% utilization, given the possibility of FP8 training, yields a median estimate of ~2e25 FLOP. See notebook below for details.
+gpt-4.5-preview-2025-02-27,64.4,2025-02-27,OpenAI,United States of America,2.5e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. 
 
 https://colab.research.google.com/drive/1QBmVPm64Ti0xucN0EsZTgSz_I7Mj9hAZ#scrollTo=NYH1ABJuLJlw 
+
+
+Assuming ~19% utilization in FP8, comparable to the utilization achieved by Meta with Llama 4 Behemoth and DeepSeek when training DeepSeek-V3, this yields:
+187 million * 3600 * 1989 trillion * 0.19 = ~2.5e26 FLOP
 
 This is consistent with OpenAI's statement that GPT-4.5 was a “new order of magnitude in compute” compared to previous models (e.g. GPT-4, which was ~2e25), suggesting around 2e26 FLOP. But they could have meant this somewhat loosely. 
 
