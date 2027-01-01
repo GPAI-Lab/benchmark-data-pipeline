@@ -72,11 +72,13 @@ claude-sonnet-4-5-20250929_32K,0.041666666666666664,0.041666666666666664,2025-09
 grok-4-heavy-web-app,0.0208,0.0208,2025-07-10,xAI,United States of America,,,0.021,,,2025-10-09T16:00:00.000Z,grok-4-heavy-manual-run-frontiermath
 gpt-5-pro-2025-10-06_high,0.146,0.146,2025-10-07,OpenAI,United States of America,,,0.051,,,2025-10-09T13:40:00.000Z,VshpC5TEp4F72cutXRRmhs
 claude-sonnet-4-5-20250929,0.020833333333333332,0.020833333333333332,2025-09-29,Anthropic,United States of America,,,0.020833333333333332,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/2o8XZ8V6W5jKD7TuY4frux.eval,2025-09-29T17:41:54.543Z,2o8XZ8V6W5jKD7TuY4frux
-grok-4-0709,0.020833333333333332,0.020833333333333332,2025-07-09,xAI,United States of America,5.0000000000001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
+grok-4-0709,0.020833333333333332,0.020833333333333332,2025-07-09,xAI,United States of America,3.00001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
 
-2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4)
-1.1 * (grok3/1.01) in the low case
-The geometric mean is (rounded to one sig fig): 5e26
+2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4) = 4.6e26 FLOP
+1.1 * (grok3/1.01) in the low case = 2.53e26
+The geometric mean of these is 3.4e26
+
+Recording this as 3e26 (rounding to one sig fig since this estimation method is speculative).
 ",0.020833333333333332,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/Cqdzvvh9tdrdmDjvu8bntM.eval,2025-08-11T12:47:20.407Z,Cqdzvvh9tdrdmDjvu8bntM
 o4-mini-2025-04-16_medium,0.020833333333333332,0.020833333333333332,2025-04-16,OpenAI,United States of America,,"We can’t make a precise estimate, but seems unlikely to exceed 10^25 FLOP. We think active parameter count is 10-30B. This would require >55T tokens to reach 10^25 FLOP at the large size, i.e. well beyond 10x overtraining relative to Chinchilla.",0.020833333333333332,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/oBjz3oZSvAkw5ArLtZMwWW.eval,2025-08-07T22:00:02.124Z,oBjz3oZSvAkw5ArLtZMwWW
 gpt-5-2025-08-07_medium,0.0625,0.0625,2025-08-07,OpenAI,United States of America,6.6e+25,"Fairly speculative, possibly around 6e25 [CI: 2e25 to 2e26] FLOP. See document below for details
@@ -98,8 +100,8 @@ o3-mini-2025-01-31_high,0.041666666666666664,0.041666666666666664,2025-01-31,Ope
 claude-opus-4-20250514_27K,0.041666666666666664,0.041666666666666664,2025-05-22,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,0.029147663515556026,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/Ee6YnzHKyAUxmYeL23TL9s.eval,2025-07-01T17:05:12.990Z,Ee6YnzHKyAUxmYeL23TL9s
 claude-3-5-sonnet-20241022,0.0,0.0,2024-10-22,Anthropic,United States of America,,,0.0,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/8mhf6cwsHtrRkAwxZSBgfV.eval,2025-07-01T17:05:10.267Z,8mhf6cwsHtrRkAwxZSBgfV
 o4-mini-2025-04-16_high,0.0625,0.0625,2025-04-16,OpenAI,United States of America,,"We can’t make a precise estimate, but seems unlikely to exceed 10^25 FLOP. We think active parameter count is 10-30B. This would require >55T tokens to reach 10^25 FLOP at the large size, i.e. well beyond 10x overtraining relative to Chinchilla.",0.03530829267912701,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/WgEkfyLvjHYXfPje5Z2CPX.eval,2025-07-01T17:05:06.108Z,WgEkfyLvjHYXfPje5Z2CPX
-grok-3-beta,0.0,0.0,2025-04-09,xAI,United States of America,3.5e+26,"Estimate based on a cluster of 80,000 H100s per the xai website and an estimated training time of approximately three months.
+grok-3-beta,0.0,0.0,2025-04-09,xAI,United States of America,2.3e+26,"Estimate based on a cluster of 80,000 H100s per the xai website and an estimated training time of approximately three months.
 
-Full estimate here: https://docs.google.com/document/d/1MIUFviULJ3YI_XjyzL8cwG0cBRANKNxVEB4DrUcFiNs/edit?usp=sharing",0.0,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/ZyHLq7azxVkZJZRLTj3kMB.eval,2025-07-01T17:05:01.787Z,ZyHLq7azxVkZJZRLTj3kMB
+Full estimate here: https://docs.google.com/document/d/1e-HcHcN2pOqsI52yaBGwMs5shpcEApfpjw-Mlsk5_c4/edit?tab=t.0",0.0,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/ZyHLq7azxVkZJZRLTj3kMB.eval,2025-07-01T17:05:01.787Z,ZyHLq7azxVkZJZRLTj3kMB
 claude-sonnet-4-20250514,0.0,0.0,2025-05-22,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,0.0,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/XMYUtk8tkqDFgohY8iYfmy.eval,2025-07-01T17:04:25.401Z,XMYUtk8tkqDFgohY8iYfmy
 gemini-2.5-deep-think-2025-08-01-webapp,0.104,0.104,2025-08-01,"Google,Google DeepMind",United States of America,,,0.044,,,,manual_gemini_2.5_deep_think_run_frontiermath_tier_4

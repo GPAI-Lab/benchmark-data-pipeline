@@ -7,6 +7,7 @@ claude-fable-5-2_unknown,0.8009999999999999,2026-11-09,Anthropic,United States o
 gpt-6.3-astra_unknown,0.799,2026-12-11,OpenAI,United States of America,,,GPT-6.3 Astra,4.6,0.8890000000000001,3.2,,recXMA7Ua1pKiGU5E
 gemini-4-hydrogen_unknown,0.78,2026-11-12,Google DeepMind,United States of America,,,Gemini 4 Hydrogen,4.8,0.84,4.0,,recfzAt5lQ5OslWod
 claude-sonnet-5-5_max,0.755,2026-09-28,Anthropic,United States of America,,,Sonnet 5.5 [claude-sonnet-5-5],4.7,0.8370000000000001,3.6,,recwsmBXqLEgJjkrE
+deepseek-v4.1-flash-1214_max,0.74,2026-12-14,DeepSeek,China,,,DeepSeek-V4.1-Flash-1214,5.1,0.831,3.8,,recm981NxGcSoidiO
 claude-opus-5-5_max,0.735,2026-09-22,Anthropic,United States of America,,,Opus 5.5 [claude-opus-5-5],4.9,0.813,4.0,,rec6TErVzXnuNRUoV
 gpt-6.2-astra_max,0.7220000000000001,2026-11-17,OpenAI,United States of America,,,GPT-6.2 Astra,5.2,0.8390000000000001,3.6,,recsqgjVWEICCIkzD
 grok-4.7_unknown,0.7000000000000001,2026-09-21,xAI,United States of America,,,Grok 4.7,5.1,0.804,4.0,,recMu2uHBeJH8IVe8
@@ -28,10 +29,12 @@ gemini-3.8-flash_unknown,0.643,2026-09-02,Google DeepMind,United States of Ameri
 muse-ember-1.0_unknown,0.643,2026-11-09,Meta AI,United States of America,,,Muse Ember,5.1,0.757,4.1,,reclu4axVayI25ZYs
 claude-fable-5,0.636,2026-06-09,Anthropic,United States of America,,,Fable 5,5.3,0.745,4.3,,reckaD0wz9XOvArFA
 qwen3.8-max_unknown,0.633,2026-08-02,Alibaba,China,,,Qwen3.8-Max,4.9,0.743,4.0,,reclUBETu0CNAWUZa
+glm-5.4_unknown,0.62,2026-11-23,Z.ai (Zhipu AI),China,,,GLM-5.4,5.0,0.735,4.1,,recPEKsncHtLC1frb
 gpt-6.1-sol_max,0.6,2026-09-29,OpenAI,United States of America,,,GPT-6.1 Sol,5.6,0.7320000000000001,4.6,,reciOAOiuYHbbtCcU
 claude-fable-5-1_high,0.5970000000000001,2026-09-01,Anthropic,United States of America,,,Fable 5.1 (High),5.6,0.718,4.6,,recNL6V1sB2zRy2vL
 muse-spark-1.3_unknown,0.5860000000000001,2026-09-02,Meta AI,United States of America,,,Muse Spark 1.3 [muse-spark-1-3],5.5,0.7040000000000001,4.4,,reczj4OgICoiocuwT
 gpt-5.6-terra_max,0.5820000000000001,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Terra,5.3,0.718,4.2,,recIl7G6eKw5AFuMv
+Ergo,0.5720000000000001,2026-12-01,Amazon,United States of America,,,Ergo 1.0,5.4,0.701,4.6,,recKoE4xoLn7vcCxF
 glm-5.3_unknown,0.5660000000000001,2026-08-14,Z.ai (Zhipu AI),China,,,GLM-5.3,5.1,0.662,4.3,,recXcmZluX6NVmdiN
 grok-4.5_unknown,0.562,2026-07-08,xAI,United States of America,,,Grok 4.5,5.4,0.705,4.3,,rececsj9bbRs6VG4W
 claude-haiku-5-5_max,0.561,2026-10-07,Anthropic,United States of America,,,Haiku 5.5,5.2,0.6829999999999999,4.4,,recuIVFmW80Eh5kgM
@@ -76,11 +79,10 @@ muse-spark-1.3_max,0.47600000000000003,2026-09-02,Meta AI,United States of Ameri
 qwen3.8-27b,0.47500000000000003,2026-08-14,Alibaba,China,,,Qwen 3.8 27B,4.9,0.622,4.3,,recfGdLMX8buaQjoL
 deepseek-v4-pro-0813_unknown,0.473,2026-08-13,DeepSeek,China,9.702e+24,From https://api-docs.deepseek.com/news/news260813/: built on the DeepSeek-V4-Pro (Preview) model structure with a DSpark speculative-decoding module; agent-focused post-training upgrades. Pre-training compute carried over from DeepSeek-V4-Pro (6 * 49e9 active parameters * 33e12 tokens = 9.702E24).,DeepSeek-V4-Pro-0813,5.6,0.623,4.9,,recZWJ893wBDvmzR7
 gemini-3.6-flash_unknown,0.469,2026-07-21,Google DeepMind,United States of America,,,Gemini 3.6 Flash,5.2,0.634,4.4,,recrKr7XmbXXZO8qD
-inkling-2-small_unknown,0.46799999999999997,2026-11-05,Thinking Machines,United States of America,2.13418e+23,"Pre-training: 
-12554000000000 tokens * 17e9 active parameters = 2.13418e+23 FLOP.
-
-
-
+inkling-2-small_unknown,0.46799999999999997,2026-11-05,Thinking Machines,United States of America,1.280508e+24,"Using 6 * active params * data:
+Thinking Machines discloses four pre-training phases: 8.4T + 3.8T + 320B + 34B = 12.554T tokens.
+6 * 17e9 active params * 12.554e12 tokens = 1.28e24 FLOP
+Main RL run not included; disclosed as over 4e23 FLOP.
 Hardware quantity is at least 2048, which was the count used for the RL run.",Inkling 2 Small,5.1,0.609,4.4,,rec6D5ti8hKJGhrEb
 claude-opus-4-6_max,0.46299999999999997,2026-02-05,Anthropic,United States of America,,,Opus 4.6,5.5,0.618,4.8,,recfKa2RdTGFZh3gQ
 muse-spark-1.2,0.454,2026-08-05,Meta AI,United States of America,,,Muse Spark 1.2,5.0,0.598,4.5,,recu1kljfh6r4IOhx
@@ -90,7 +92,7 @@ gpt-6-luna_max,0.443,2026-09-22,OpenAI,United States of America,,,GPT-6 Luna,5.5
 claude-sonnet-4-6_high,0.43,2026-02-17,Anthropic,United States of America,,,Sonnet 4.6,5.5,0.5760000000000001,4.9,,recNKXGqIBBG6Q12j
 gpt-5.6-luna_unknown,0.43,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Luna,5.4,0.578,4.9,,recjiuLSNycx2dtn8
 glm-5.1,0.409,2026-04-07,Z.ai (Zhipu AI),China,,,GLM-5.1,5.4,0.568,4.6,,recB78P8U9128Kwmw
-deepseek-v4.1-flash_unknown,0.395,2026-09-09,DeepSeek,China,4.32e+24,"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP
+deepseek-v4.1-flash_max,0.395,2026-09-09,DeepSeek,China,4.32e+24,"(Pre-training) - 6 * 16e9 active parameters * 45e12 tokens = 4.32e+24 FLOP
 ",DeepSeek-V4.1-Flash,4.9,0.505,4.7,,recnwdMkLlog5SyR5
 MiniMax-M3,0.37700000000000006,2026-06-01,MiniMax,China,,,MiniMax-M3,4.9,0.535,4.5,,recddMEKJx52F4GnA
 kimi-k2.7-code,0.376,2026-06-12,Moonshot,China,,,Kimi K2.7 Code,4.8,0.534,4.4,,recc9OBbGet6i61HC

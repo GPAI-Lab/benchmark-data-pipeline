@@ -1,4 +1,5 @@
 Model version,mean_score,Best score (across scorers),Release date,Organization,Country,Training compute (FLOP),Training compute notes,stderr,Log viewer,Logs,Started at,id
+gpt-ada_max,0.368,0.368,2026-12-21,OpenAI,United States of America,,,0.059,,,2026-12-21T17:02:29.188Z,hcPYPf7MxEajbsGKC8CZAJ
 gpt-6.3-astra_max,0.3088235294117647,0.3088235294117647,2026-12-11,OpenAI,United States of America,,,0.05644328246764861,,,2026-12-12T10:02:51.000Z,01a269b4-94cd-723a-b0c3-a95c32da48f7
 gpt-6.2-sol_max,0.11764705882352941,0.11764705882352941,2026-11-17,OpenAI,United States of America,,,0.03936174147754152,,,2026-11-27T21:12:38.000Z,g62sol-max-bloom68-7rz0k9uqp1959ugo
 gpt-6.1-terra_max,0.014705882352941176,0.014705882352941176,2026-10-26,OpenAI,United States of America,,,0.014705882352941176,,,2026-11-27T14:01:11.000Z,gpt61terra-max-bloom68-nr8hceuxgxgjuec9
@@ -23,6 +24,6 @@ claude-opus-5_max,0.0,0.0,2026-07-24,Anthropic,United States of America,,,0.0,,,
 gpt-6-astra_max,0.029411764705882353,0.029411764705882353,2026-09-03,OpenAI,United States of America,9.4e+26,"per OpenAI and affiliates (e.g. Nvidia), 6 Astra was trained on at least 100,000 GB200s in Abilene, Texas (so 100,000 in ""Hardware quantity"" is a lower bound/underestimate).
 
 This suggests around 9e26 FLOP (corresponding to ~100k GB200s over 90 days at 25% FP8 MFU). See more detailed estimate in this notebook, yielding a CI of ~[5e26, 2e27] FLOP.
-https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",0.0206414713705158,,,2026-08-28T16:33:49.000Z,bloom68-ultima-e1dhs43ykrmakree
+https://colab.research.google.com/drive/1DRlugIQs-_zoV66AJT1gQg6I1-NX7NqN ",0.0206414713705158,,,2026-08-28T16:33:49.000Z,bloom68-gpt6astra-e1dhs43ykrmakree
 claude-fable-5_max,0.0,0.0,2026-06-09,Anthropic,United States of America,,,0.0,,,2026-08-28T16:33:06.000Z,bloom68-fable-vn2l2xoe9902k9rt
 gpt-5.6-sol_max,0.0,0.0,2026-07-09,OpenAI,United States of America,,,0.0,,,2026-08-28T15:05:09.000Z,bloom68-sol-jx4yy8n4naukwwge

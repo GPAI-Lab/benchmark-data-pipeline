@@ -64,11 +64,13 @@ Compute = 390 TFLOP/s * 2.38 million hours = 3.342e24 FLOP
 (This value is higher than the compute implied by parameters and tokens, and suggests utilization may have been lower for Maverick than for Behemoth.)",0.52,3650,583,0.0,,,,,,,,,,,,,,,,0.5,2942.0,3580.0,463.0,0.02,,GeoBench leaderboard,https://geobench.org/,recZ3e3Hb3wbvXFIV
 claude-opus-4-20250514_32K,None,2915,2025-05-22,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,0.49,3626,596,0.0,,,,,,,,,,,,,,,,,,,,,"Thinking token budget was 31,448. Rounded to 32k to reference existing model version.",GeoBench leaderboard,https://geobench.org/,rec9ARZdPBfnWVjCp
 Llama-3.2-90B-Vision-Instruct,None,2798,2024-09-24,Meta AI,United States of America,,,0.52,3529,646,0.07,,,,,,,,,,,,,,,,,,,,,,GeoBench leaderboard,https://geobench.org/,recuaxYkSjCYJAD6e
-grok-4-0709,None,2719,2025-07-09,xAI,United States of America,5.0000000000001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
+grok-4-0709,None,2719,2025-07-09,xAI,United States of America,3.00001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
 
-2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4)
-1.1 * (grok3/1.01) in the low case
-The geometric mean is (rounded to one sig fig): 5e26
+2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4) = 4.6e26 FLOP
+1.1 * (grok3/1.01) in the low case = 2.53e26
+The geometric mean of these is 3.4e26
+
+Recording this as 3e26 (rounding to one sig fig since this estimation method is speculative).
 ",0.45,3543,639,0.0,,,,,,,,,,,,,,,,,,,,,,https://geobench.org/,https://geobench.org/,reckc8skUG0WI9i4f
 claude-3-5-haiku-20241022,None,2507,2024-10-22,Anthropic,United States of America,,,0.34,2862,1035,0.0,0.36,2528.0,3130.0,928.0,0.0,,,,,,,,,,,,,,,,,GeoBench leaderboard,https://geobench.org/,recno5e6hTQGMAJmt
 claude-sonnet-4-20250514,None,2468,2025-05-22,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,0.37,2791,1091,0.0,,,,,,,,,,,,,,,,,,,,,,GeoBench leaderboard,https://geobench.org/,recc6aFqMfrhbx2q0

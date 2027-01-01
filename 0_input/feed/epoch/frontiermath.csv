@@ -80,11 +80,13 @@ gpt-5-mini-2025-08-07_high,0.27241379310344827,0.27241379310344827,2025-08-07,Op
 o4-mini-2025-04-16_medium,0.1896551724137931,0.1896551724137931,2025-04-16,OpenAI,United States of America,,"We can’t make a precise estimate, but seems unlikely to exceed 10^25 FLOP. We think active parameter count is 10-30B. This would require >55T tokens to reach 10^25 FLOP at the large size, i.e. well beyond 10x overtraining relative to Chinchilla.",0.023060480732052885,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/XPCVZtFEC6BYKAwhLauMSD.eval,2025-11-13T15:54:51.979Z,XPCVZtFEC6BYKAwhLauMSD
 o4-mini-2025-04-16_high,0.2482758620689655,0.2482758620689655,2025-04-16,OpenAI,United States of America,,"We can’t make a precise estimate, but seems unlikely to exceed 10^25 FLOP. We think active parameter count is 10-30B. This would require >55T tokens to reach 10^25 FLOP at the large size, i.e. well beyond 10x overtraining relative to Chinchilla.",0.02541251077219606,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/Z7hiWJnEkkLmQXviEiTdHt.eval,2025-11-13T15:54:49.087Z,Z7hiWJnEkkLmQXviEiTdHt
 gpt-5-mini-2025-08-07_medium,0.20344827586206896,0.20344827586206896,2025-08-07,OpenAI,United States of America,,,0.023680184210831092,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/VPHGtT9EdPS6YxbzDAt98q.eval,2025-11-13T15:54:46.227Z,VPHGtT9EdPS6YxbzDAt98q
-grok-4-0709,0.19655172413793104,0.19655172413793104,2025-07-09,xAI,United States of America,5.0000000000001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
+grok-4-0709,0.19655172413793104,0.19655172413793104,2025-07-09,xAI,United States of America,3.00001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
 
-2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4)
-1.1 * (grok3/1.01) in the low case
-The geometric mean is (rounded to one sig fig): 5e26
+2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4) = 4.6e26 FLOP
+1.1 * (grok3/1.01) in the low case = 2.53e26
+The geometric mean of these is 3.4e26
+
+Recording this as 3e26 (rounding to one sig fig since this estimation method is speculative).
 ",0.023375906908472147,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/oN54TKXxcn9gofYBASTVCY.eval,2025-11-13T15:54:39.607Z,oN54TKXxcn9gofYBASTVCY
 gpt-5-2025-08-07_medium,0.27241379310344827,0.27241379310344827,2025-08-07,OpenAI,United States of America,6.6e+25,"Fairly speculative, possibly around 6e25 [CI: 2e25 to 2e26] FLOP. See document below for details
 
@@ -106,9 +108,9 @@ gpt-4.1-mini-2025-04-14,0.04482758620689655,0.04482758620689655,2025-04-14,OpenA
 gpt-4.1-2025-04-14,0.05517241379310345,0.05517241379310345,2025-04-14,OpenAI,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,0.013430381628597847,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/NPeiYpjbscreYnFkHPvcNB.eval,2025-04-14T22:40:01.283Z,NPeiYpjbscreYnFkHPvcNB
 grok-3-mini-beta_low,0.027586206896551724,0.027586206896551724,2025-04-09,xAI,United States of America,,,0.009634354634513523,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/9FTMS2t6Ksm43CduHeqtJr.eval,2025-04-10T20:30:21.697Z,9FTMS2t6Ksm43CduHeqtJr
 grok-3-mini-beta_high,0.05862068965517241,0.05862068965517241,2025-04-09,xAI,United States of America,,,0.013818435156390344,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/Z83F6bJ7Ne5rXaXwgR2xWT.eval,2025-04-10T18:02:17.992Z,Z83F6bJ7Ne5rXaXwgR2xWT
-grok-3-beta,0.03793103448275862,0.03793103448275862,2025-04-09,xAI,United States of America,3.5e+26,"Estimate based on a cluster of 80,000 H100s per the xai website and an estimated training time of approximately three months.
+grok-3-beta,0.03793103448275862,0.03793103448275862,2025-04-09,xAI,United States of America,2.3e+26,"Estimate based on a cluster of 80,000 H100s per the xai website and an estimated training time of approximately three months.
 
-Full estimate here: https://docs.google.com/document/d/1MIUFviULJ3YI_XjyzL8cwG0cBRANKNxVEB4DrUcFiNs/edit?usp=sharing",0.011237029601999628,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/DzjFQArKFTZHioQVwKYVtX.eval,2025-04-10T17:57:03.446Z,DzjFQArKFTZHioQVwKYVtX
+Full estimate here: https://docs.google.com/document/d/1e-HcHcN2pOqsI52yaBGwMs5shpcEApfpjw-Mlsk5_c4/edit?tab=t.0",0.011237029601999628,,https://epoch-benchmarks-production-private.s3.us-east-2.amazonaws.com/inspect_ai_logs/DzjFQArKFTZHioQVwKYVtX.eval,2025-04-10T17:57:03.446Z,DzjFQArKFTZHioQVwKYVtX
 Llama-4-Maverick-17B-128E-Instruct-FP8,0.006896551724137931,0.006896551724137931,2025-04-05,Meta AI,United States of America,2.244000000001e+24,"22T training tokens per model card:
 
 https://github.com/meta-llama/llama-models/blob/main/models/llama4/MODEL_CARD.md   

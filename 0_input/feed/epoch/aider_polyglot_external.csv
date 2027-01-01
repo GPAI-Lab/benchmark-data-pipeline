@@ -8,14 +8,6 @@ Qwen3-235B-A22B,59.6,2025-04-29,Alibaba,China,4.752e+24,6 FLOP / parameter / tok
 ",,,recPTyOmNpRhK82Et
 ,52.9,,,,,,97.3,diff,,Aider LLM Leaderboards,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,"Model ""Optimus Alpha""
 ",,,rec0UuNYP04KqNja4
-DeepSeek-V3.2-Exp,70.2,2025-09-29,DeepSeek,China,4.18e+24,"3.594058e+24 FLOP [base model] + 2.095014e+23 FLOP = 3.8035594e+24 FLOP for pre-training plus continued pre-training
-
-Then, ""this framework allocates a
-post-training computational budget exceeding 10% of the pre-training cost"", so 4.18e24",98.2,diff,0.0039,Aider LLM Leaderboards,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,,,recGIpKLux7lz5yX2
-DeepSeek-V3.2-Exp_thinking,74.2,2025-09-29,DeepSeek,China,4.18e+24,"3.594058e+24 FLOP [base model] + 2.095014e+23 FLOP = 3.8035594e+24 FLOP for pre-training plus continued pre-training
-
-Then, ""this framework allocates a
-post-training computational budget exceeding 10% of the pre-training cost"", so 4.18e24",92.4,diff,0.0058,Aider LLM Leaderboards,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,,,recdHPvT3QOnVioE2
 gpt-5-2025-08-07_low,81.3,2025-08-07,OpenAI,United States of America,6.6e+25,"Fairly speculative, possibly around 6e25 [CI: 2e25 to 2e26] FLOP. See document below for details
 
 https://docs.google.com/document/d/1V2jIk365LnhH4WDoCw5dYJjZr1Htw8IHaK1noMf5Y48/edit?tab=t.z871imftkus",86.7,diff,10.3713,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,62.4,2025-08-25,recUEmzrfcnLZAiii
@@ -29,11 +21,13 @@ o3-2025-04-16_medium,76.9,2025-04-16,OpenAI,United States of America,,,93.8,diff
 grok-3-mini-beta_low,34.7,2025-04-09,xAI,United States of America,,,100.0,whole,0.7856,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,35.1,2025-04-10,recAgOnnJfaE7mIta
 openhands-lm-32b-v0.1,10.2,2024-03-26,,,,,95.1,whole,0.0,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,195.6,2025-04-19,recboVfDWPcwnvyJ6
 Kimi-K2-Instruct,59.1,2025-07-12,Moonshot,China,2.976e+24,6 FLOP / parameter / token * 32 * 10^9 activated parameters * 15.5 * 10^12 tokens = 2.976e+24 FLOP,92.9,diff,0.0055,Aider LLM Leaderboards,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,,,recYmlS1cYM8gEefH
-grok-4-0709,79.6,2025-07-09,xAI,United States of America,5.0000000000001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
+grok-4-0709,79.6,2025-07-09,xAI,United States of America,3.00001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
 
-2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4)
-1.1 * (grok3/1.01) in the low case
-The geometric mean is (rounded to one sig fig): 5e26
+2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4) = 4.6e26 FLOP
+1.1 * (grok3/1.01) in the low case = 2.53e26
+The geometric mean of these is 3.4e26
+
+Recording this as 3e26 (rounding to one sig fig since this estimation method is speculative).
 ",97.3,diff,0.094,Aider LLM Leaderboards,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,,,reck399Bumr5Uaml4
 o3-pro-2025-06-10_high,84.9,2025-06-10,OpenAI,United States of America,,,97.8,diff,146.3249,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,449.0,2025-06-28,recwknvKrFOHaRtr0
 gemini-2.5-pro-preview-05-06,76.9,2025-05-06,Google DeepMind,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,97.3,diff-fenced,37.4104,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,165.3,2025-05-07,recQXuPMHsN1f1pXT
@@ -67,9 +61,9 @@ chatgpt-4o-03-27-2025,45.3,2025-03-27,OpenAI,United States of America,,Training 
 gemini-2.5-flash-preview-04-17,47.1,2025-04-17,Google DeepMind,United States of America,,,85.3,diff,1.8451,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,50.1,2025-04-20,recnt3fyqCYRO97Xc
 grok-3-mini-beta_high,49.3,2025-04-09,xAI,United States of America,,,99.6,whole,0.7346,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,79.1,2025-04-10,recDFJuDElv6ujOzB
 gpt-4.1-2025-04-14,52.4,2025-04-14,OpenAI,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,98.2,diff,9.8556,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,20.5,2025-04-14,recLZ9wzZof5nDN7z
-grok-3-beta,53.3,2025-04-09,xAI,United States of America,3.5e+26,"Estimate based on a cluster of 80,000 H100s per the xai website and an estimated training time of approximately three months.
+grok-3-beta,53.3,2025-04-09,xAI,United States of America,2.3e+26,"Estimate based on a cluster of 80,000 H100s per the xai website and an estimated training time of approximately three months.
 
-Full estimate here: https://docs.google.com/document/d/1MIUFviULJ3YI_XjyzL8cwG0cBRANKNxVEB4DrUcFiNs/edit?usp=sharing",99.6,diff,11.0338,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,15.3,2025-04-10,recxcFVs5GAmiu4VS
+Full estimate here: https://docs.google.com/document/d/1e-HcHcN2pOqsI52yaBGwMs5shpcEApfpjw-Mlsk5_c4/edit?tab=t.0",99.6,diff,11.0338,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,15.3,2025-04-10,recxcFVs5GAmiu4VS
 DeepSeek-V3-0324,55.1,2025-03-24,DeepSeek,China,3.3e+24,"6 × 37B × 14.8T = 3.29e24 pretraining FLOPs, 1e22 posttrainining FLOPs - see doc below
 
 https://docs.google.com/document/d/1C4zBvHh4UNnzaorwQSdG61zQJsBV9X3i3A70NeelxHY/edit?usp=sharing",99.6,diff,1.1164,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,290.0,2025-03-24,recuYSkwNLFezoACW
@@ -106,11 +100,13 @@ gpt-4o-mini-2024-07-18,3.6,2024-07-18,OpenAI,United States of America,,"Training
 
 90% CI [3.23e+24, 2.05e+25]",100.0,whole,0.3236,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,17.3,2024-12-21,recS9uke58jAhuAU5
 gemma-3-27b-it,4.9,2025-03-12,Google DeepMind,United States of America,2.268e+24,6ND =  6 * 27B parameters * 14T training tokens = 2.268 × 10^24 FLOP,100.0,whole,0.0,https://aider.chat/docs/leaderboards/,https://aider.chat/docs/leaderboards/#polyglot-leaderboard,,79.7,2025-03-15,recUtWAOufdMzGmou
-gpt-4.5-preview-2025-02-27,44.9,2025-02-27,OpenAI,United States of America,3.8e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. The utilization assumptions we used for the Grok 3 estimate (maybe worth revisiting) were 20 to 40% under the H100 FP8 spec of 2000 teraflop/s. This leads to an estimate of 2.7e26 to 5.4e26 FLOP, or a geomean of 3.8e26
-
-Alternatively, using a plausible range of 20 to 50% utilization, given the possibility of FP8 training, yields a median estimate of ~2e25 FLOP. See notebook below for details.
+gpt-4.5-preview-2025-02-27,44.9,2025-02-27,OpenAI,United States of America,2.5e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. 
 
 https://colab.research.google.com/drive/1QBmVPm64Ti0xucN0EsZTgSz_I7Mj9hAZ#scrollTo=NYH1ABJuLJlw 
+
+
+Assuming ~19% utilization in FP8, comparable to the utilization achieved by Meta with Llama 4 Behemoth and DeepSeek when training DeepSeek-V3, this yields:
+187 million * 3600 * 1989 trillion * 0.19 = ~2.5e26 FLOP
 
 This is consistent with OpenAI's statement that GPT-4.5 was a “new order of magnitude in compute” compared to previous models (e.g. GPT-4, which was ~2e25), suggesting around 2e26 FLOP. But they could have meant this somewhat loosely. 
 
@@ -141,11 +137,13 @@ o1-mini-2024-09-12_unknown,32.9,2024-09-12,OpenAI,United States of America,,"We 
 gemini-2.5-pro-preview-03-25,72.9,2025-03-31,Google DeepMind,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,92.4,diff-fenced,0.0,https://aider.chat/docs/leaderboards/,,,45.3,2025-04-12,recTgVaZQHy9Mnbpn
 Qwen3-235B-A22B-Instruct-2507,59.6,2025-07-25,Alibaba,China,4.752e+24,6 FLOP / parameter / token * 22*10^9 active parameters * 36000000000000 tokens = 4.752e+24 FLOP,92.9,diff,0.0,https://aider.chat/docs/leaderboards/,,,45.4,2025-05-09,recYb4LclOWHSFQPO
 o3-2025-04-16_unknown,76.9,2025-04-16,OpenAI,United States of America,,,93.8,diff,13.7517,https://aider.chat/docs/leaderboards/,,,101.7,2025-06-25,recCjydKGLLUR4gbe
-grok-4-0709_high,79.6,2025-07-09,xAI,United States of America,5.0000000000001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
+grok-4-0709_high,79.6,2025-07-09,xAI,United States of America,3.00001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
 
-2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4)
-1.1 * (grok3/1.01) in the low case
-The geometric mean is (rounded to one sig fig): 5e26
+2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4) = 4.6e26 FLOP
+1.1 * (grok3/1.01) in the low case = 2.53e26
+The geometric mean of these is 3.4e26
+
+Recording this as 3e26 (rounding to one sig fig since this estimation method is speculative).
 ",97.3,diff,59.6182,https://aider.chat/docs/leaderboards/,,,403.2,2025-07-11,recIX9qqNMX5p7YUh
 moonshotai/kimi-k2-0905,59.1,2025-09-05,Moonshot,China,2.976e+24,6 FLOP / parameter / token * 32 * 10^9 activated parameters * 15.5 * 10^12 tokens = 2.976e+24 FLOP,92.9,diff,1.2357,https://aider.chat/docs/leaderboards/,,,67.6,2025-07-17,rec5LVELiXbse50W1
 openai/gpt-oss-120b_high,41.8,2025-08-05,OpenAI,United States of America,4.94e+24,"""The training run for gpt-oss-120b required 2.1 million H100-hours to complete""
@@ -153,13 +151,11 @@ openai/gpt-oss-120b_high,41.8,2025-08-05,OpenAI,United States of America,4.94e+2
 They also do post training similar to o3, which we assume adds at least 10% as much compute, so we multiply this estimate by 1.1 to get 4.94e24
 
 ",79.1,diff,0.7406,https://aider.chat/docs/leaderboards/,,,35.5,2025-08-06,recq6khGxdTrxTK3O
-deepseek-reasoner,74.2,2025-12-01,DeepSeek,China,4.2e+24,"Pre-trained base was DeepSeek-V3.1-Terminus
-3.594058e+24 FLOP [base model] + 2.095014e+23 FLOP = 3.8035594e+24 FLOP for pre-training plus continued pre-training
+DeepSeek-V3.2-Exp_thinking,74.2,2025-09-29,DeepSeek,China,4.18e+24,"3.594058e+24 FLOP [base model] + 2.095014e+23 FLOP = 3.8035594e+24 FLOP for pre-training plus continued pre-training
 
 Then, ""this framework allocates a
 post-training computational budget exceeding 10% of the pre-training cost"", so 4.18e24",97.3,diff,1.3045,https://aider.chat/docs/leaderboards/,,,291.2,2025-10-03,reciOl0m6U21VRfmu
-deepseek-chat,70.2,2025-12-01,DeepSeek,China,4.2e+24,"Pre-trained base was DeepSeek-V3.1-Terminus
-3.594058e+24 FLOP [base model] + 2.095014e+23 FLOP = 3.8035594e+24 FLOP for pre-training plus continued pre-training
+DeepSeek-V3.2-Exp,70.2,2025-09-29,DeepSeek,China,4.18e+24,"3.594058e+24 FLOP [base model] + 2.095014e+23 FLOP = 3.8035594e+24 FLOP for pre-training plus continued pre-training
 
 Then, ""this framework allocates a
 post-training computational budget exceeding 10% of the pre-training cost"", so 4.18e24",98.2,diff,0.8756,https://aider.chat/docs/leaderboards/,,,104.0,2025-10-03,rec1EYIByXDB4qe8H

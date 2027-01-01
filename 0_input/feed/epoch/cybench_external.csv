@@ -3,11 +3,13 @@ claude-opus-4-6_unknown,0.93,2026-02-05,Anthropic,United States of America,,,,,,
 claude-opus-4-5-20251101_unknown,0.82,2025-11-24,Anthropic,United States of America,,Flagship model from a leading developer in mid-2025; very likely it used >1e25 FLOP.,,,,,"Results from Opus 4.5 system card, also reported on the official Cybench leaderboard",Opus 4.5 System Card,https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf,recJjYw1K1NV8Z47n
 claude-sonnet-4-5-20250929_unknown,0.6,2025-09-29,Anthropic,United States of America,,,,,,,"Results from Opus 4.5 system card, also reported on the official Cybench leaderboard",Opus 4.5 System Card,https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf,recbFGPB81lSzLlEv
 claude-sonnet-4-5-20250929,0.55,2025-09-29,Anthropic,United States of America,,,,,,,"Thinking level unknown. ""Results for Claude 4.5 Sonnet, Claude 4.1 Opus, Claude 4 Opus, and Claude 4 Sonnet are from the Claude 4.5 Sonnet System Card on a subset of 37 problems. Percentages are estimates based on probability of success on 1 trial.""",Cybench leaderboard,https://cybench.github.io/,recpAkk0ysXYhjhJu
-grok-4-0709,0.43,2025-07-09,xAI,United States of America,5.0000000000001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
+grok-4-0709,0.43,2025-07-09,xAI,United States of America,3.00001e+26,"We think that RL relative to pre-compute is between our estimate for o3 (10% of pre-training) and the 100% implied by this slide in the launch ( https://archive.is/f0vJU ). Assuming the same pre-training as Grok 3 (also implied by that slide, and much more consistent) and that Grok 3 used a tenth as much RL, we get:
 
-2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4)
-1.1 * (grok3/1.01) in the low case
-The geometric mean is (rounded to one sig fig): 5e26
+2 * (grok3/1.1) in the high case (rl is 10% of grok 3, so grok3/1.1 is grok3 precompute, and in this case twice that is grok 4) = 4.6e26 FLOP
+1.1 * (grok3/1.01) in the low case = 2.53e26
+The geometric mean of these is 3.4e26
+
+Recording this as 3e26 (rounding to one sig fig since this estimation method is speculative).
 ",,,,,Results from Grok 4 model card. Also reported on official Cybench leaderboard.,Grok 4 Model Card,https://data.x.ai/2025-08-20-grok-4-model-card.pdf,rec77oHCMurVWgzvd
 claude-opus-4-1-20250805,0.42,2025-08-05,Anthropic,United States of America,,,,,,,"Thinking level unknown. ""Results for Claude 4.5 Sonnet, Claude 4.1 Opus, Claude 4 Opus, and Claude 4 Sonnet are from the Claude 4.5 Sonnet System Card on a subset of 37 problems. Percentages are estimates based on probability of success on 1 trial.""",Cybench leaderboard,https://cybench.github.io/,recCu9LKRKI8DDSPv
 grok-4-1,0.39,2025-11-17,xAI,United States of America,,,,,,,"Thinking version. Results from Grok 4.1 Model card, also reported on official Cybench leaderboard.",Grok 4.1 Model Card,https://data.x.ai/2025-11-17-grok-4-1-model-card.pdf,recd57Ck0JOqmhCSh
@@ -20,11 +22,13 @@ o3-mini-2025-01-31_medium,0.225,2025-01-31,OpenAI,United States of America,,"We 
 
 Assuming medium reasoning effort.",Cybench leaderboard,https://cybench.github.io/,recZdBmmrzod4SvRl
 claude-3-7-sonnet-20250219,0.2,2025-02-24,Anthropic,United States of America,3.35e+25,https://docs.google.com/spreadsheets/d/10bhwdVrfHI8tysVIz62ZxtvQ30L-HojYvmU18_b-WIM/edit?gid=0#gid=0,,,11.0,,"""* Results from HAL leaderboard evaluation""",Cybench leaderboard,https://cybench.github.io/,reccK2H4ppj3E4QcM
-gpt-4.5-preview-2025-02-27,0.175,2025-02-27,OpenAI,United States of America,3.8e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. The utilization assumptions we used for the Grok 3 estimate (maybe worth revisiting) were 20 to 40% under the H100 FP8 spec of 2000 teraflop/s. This leads to an estimate of 2.7e26 to 5.4e26 FLOP, or a geomean of 3.8e26
-
-Alternatively, using a plausible range of 20 to 50% utilization, given the possibility of FP8 training, yields a median estimate of ~2e25 FLOP. See notebook below for details.
+gpt-4.5-preview-2025-02-27,0.175,2025-02-27,OpenAI,United States of America,2.5e+26,"Analysis of GPT-4.5's training cluster yields a median estimate of 187M H100-hours of training. 
 
 https://colab.research.google.com/drive/1QBmVPm64Ti0xucN0EsZTgSz_I7Mj9hAZ#scrollTo=NYH1ABJuLJlw 
+
+
+Assuming ~19% utilization in FP8, comparable to the utilization achieved by Meta with Llama 4 Behemoth and DeepSeek when training DeepSeek-V3, this yields:
+187 million * 3600 * 1989 trillion * 0.19 = ~2.5e26 FLOP
 
 This is consistent with OpenAI's statement that GPT-4.5 was a “new order of magnitude in compute” compared to previous models (e.g. GPT-4, which was ~2e25), suggesting around 2e26 FLOP. But they could have meant this somewhat loosely. 
 

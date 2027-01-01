@@ -217,7 +217,7 @@ grok-4.6_low,0.0571428571428571,2026-08-12,xAI,United States of America,,,Grok 4
 Inkling_xhigh,0.0542857142857143,2026-07-15,Thinking Machines,United States of America,1.1e+25,6ND = 6 * 41e9 active parameters * 45e12 tokens = 1.1e25 FLOP,Inkling (Xhigh),,recGBFX27sL04thDg
 qwen3.8-27b_xhigh,0.0542857142857143,2026-08-14,Alibaba,China,,,Qwen3.8 27B (Xhigh),,recqtkPIAwJWQVvzb
 gpt-5.6-sol_none,0.0514285714285714,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Sol (Non-reasoning),,recYXEB0E6azp3wh8
-gpt-5.1-2025-11-13_unknown,0.0485714285714286,2025-11-13,OpenAI,United States of America,,"Almost certainly > 1e25
+gpt-5.1-2025-11-13_high,0.0485714285714286,2025-11-13,OpenAI,United States of America,,"Almost certainly > 1e25
 ",GPT-5.1 (high),,rec8GXNpcmctYJZAg
 gpt-5.6-luna_medium,0.0485714285714286,2026-07-09,OpenAI,United States of America,,,GPT-5.6 Luna (Medium),,recv0na0ZTNy7xqng
 gpt-6.1-terra_none,0.0485714285714286,2026-10-26,OpenAI,United States of America,,,GPT-6.1 Terra (Non-reasoning),,recFxC4rih5HgvTod
@@ -280,7 +280,7 @@ They also do post training similar to o3, which we assume adds at least 10% as m
 ",gpt-oss-120b (High),,rectdzekfUNTNey9b
 claude-sonnet-4-5-20250929_unknown,0.0114285714285714,2025-09-29,Anthropic,United States of America,,,Claude 4.5 Sonnet (Reasoning),,recYX0ACbZcdRLldF
 glm-4.6,0.0114285714285714,2025-09-30,"Z.ai (Zhipu AI),Tsinghua University",China,4.42e+24,6 FLOP/parameter/token * 32000000000 active parameters [very likely assumption - everything else is reported to be same as at GLM 4.5] * 23000000000000 tokens = 4.42e24 FLOP,GLM-4.6 (Reasoning),,recT9rNeX9mC2KIk8
-claude-sonnet-5_high,0.0114285714285714,2026-06-30,Anthropic,United States of America,,,"Claude Sonnet 5 (Non-reasoning, High Effort)",,reck73uI9KSAsqlzi
+claude-sonnet-5,0.0114285714285714,2026-06-30,Anthropic,United States of America,,,"Claude Sonnet 5 (Non-reasoning, High Effort)",,reck73uI9KSAsqlzi
 gpt-6-luna_none,0.0114285714285714,2026-09-22,OpenAI,United States of America,,,GPT-6 Luna (Non-reasoning),,rec7PuqFcyNaY0M0K
 DeepSeek-R1,0.011000000000000001,2025-01-20,DeepSeek,China,3.3e+24,"Base model is DeepSeek-V3/R1-Zero (3.3e24). Post-training RL FLOP is likely a small fraction (around 2e22 FLOP, or <1%) of base FLOP. https://joshbuild.substack.com/p/deepseek-r1-zeros-rl-training-used 
 
@@ -394,7 +394,6 @@ devstral-small-2512,0.0,2025-12-09,Mistral AI,France,,,Devstral Small 2,,recqnbi
 mistral-medium-2604,0.0,2026-04-28,Mistral AI,France,,"Commentary from Mistral researcher - https://x.com/mertunsal2020/status/2049551864556143094?s=20 - says ""nowhere close to those flops"" in response to someone suggesting 2.3e25FLOPS was used",Mistral Medium 3.5,,rec145Hb8G6EopI7y
 nova-2.0-pro-preview_medium,0.0,2025-12-02,Amazon,United States of America,,,Nova 2.0 Pro Preview (Medium),,recQk3naCr3jtTWtY
 mistral-large-2512,0.0,2025-12-02,Mistral AI,France,,,Mistral Large 3,,recmTJMuwU1Hk5nk3
-grok-4.3_unknown,0.0,2026-04-17,xAI,United States of America,,,Grok 4.3 (Non-reasoning),,recpyQ2IiB91kvrNf
 solar-pro-3,0.0,2026-01-27,Upstage,South Korea,,,Solar Pro 3,,rec5S2focD5wAvXCh
 Phi-4-mini-instruct,0.0,2025-02-27,Microsoft,United States of America,9.9561596e+22,"6ND = 6 FLOP / token / parameter * 3800000000 parameters * 5000000000000 tokens = 1.14e+23 FLOP
 
@@ -407,7 +406,6 @@ granite-4.1-30b,0.0,2026-04-29,IBM,United States of America,2.7e+24,6 * 30e9 par
 mistral-small-2506,0.0,2025-06-20,Mistral AI,France,,"Likely to use >1e23 FLOP because Mistral Small 3 used about 1e24 FLOP. However, if this was continued pretraining (or new post-training), then not clear whether it would have used >1e23 FLOP.",Mistral Small 3.2,,rec9rP1j91BTUXIbd
 gemma-3-12b-it,0.0,2025-03-12,Google DeepMind,United States of America,8.64e+23,6ND = 6 * 12B parameters * 12T training tokens = 8.64 × 10^23 FLOP,Gemma 3 12B Instruct,,recEipNbGuHMCR5zw
 qwen/qwen3-235b-a22b-thinking-2507,0.0,2025-07-25,Alibaba,China,4.752e+24,6 FLOP / parameter / token * 22*10^9 active parameters * 36000000000000 tokens = 4.752e+24 FLOP,Qwen3 235B A22B 2507 (Reasoning),,recJhEv9yEFCgBq9r
-gpt-5-mini-2025-08-07_unknown,0.0,2025-08-07,OpenAI,United States of America,,,GPT-5 mini (high),,recf8XWekVD7VWo95
 nova-2.0-pro-preview_none,0.0,2025-12-02,Amazon,United States of America,,,Nova 2.0 Pro Preview (Non-reasoning),,rec3nGWaL1V4GC7Ox
 nova-2.0-pro-preview_low,0.0,2025-12-02,Amazon,United States of America,,,Nova 2.0 Pro Preview (Low),,recIrIlZAJIFqA05F
 gpt-5.5-instant,0.0,2026-05-05,OpenAI,United States of America,,,GPT-5.5 Instant (June 2026),,recTZz0IysSQlVQBG

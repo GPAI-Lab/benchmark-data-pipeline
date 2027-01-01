@@ -77,6 +77,7 @@ by 6ND: 6 * 23e9 active parameters * 23.8e12 tokens = 3.28e24 FLOP.
 
 RL
  ""To scale reinforcement learning, we deployed 10.5K NVIDIA GB300 GPUs for four weeks generating more than 100 million rollouts with a maximum context length of 256K tokens.""",reflection/Beam-1.0,,266.658,,https://www.vals.ai/benchmarks/proof_bench,
+inkling-2-mini_unknown,0.18,0.038610000000000005,,2026-11-20,Thinking Machines,United States of America,,,thinkingmachines/inkling-2-mini,,642.285,0.070564,https://www.vals.ai/benchmarks/proof_bench,
 muse-spark,0.17,0.037559999999999996,,2026-04-08,Meta AI,United States of America,,,meta/muse_spark,Meta,478.958,0.067086,https://www.vals.ai/benchmarks/proof_bench,"ProofBench v1.0-era value; model absent from the v1.1 board (vals.ai re-grade 2026-08-14, methodology changed) and not re-run. Not comparable to v1.1 rows. Annotated 2026-08-18."
 kimi-k2.6,0.16,0.03666,,2026-04-20,Moonshot,China,,,kimi/kimi-k2.6,Moonshot AI,1386.754,0.295811,https://www.vals.ai/benchmarks/proof_bench,"ProofBench v1.0-era value; model absent from the v1.1 board (vals.ai re-grade 2026-08-14, methodology changed) and not re-run. Not comparable to v1.1 rows. Annotated 2026-08-18."
 mimo-v2.5,0.16,0.03685,,,Xiaomi Corp,China,4.32e+24,"MiMo-V2.5 is a 310B-parameter Sparse MoE model (15B active) trained on 48T tokens
